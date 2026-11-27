@@ -1,0 +1,2430 @@
+{
+  "project": "KontrolaSlibů · pracovní název PublicControl",
+  "schema_version": "2.0",
+  "data_updated": "2026-11-27",
+  "last_external_review": "2026-11-27",
+  "last_automatic_check": null,
+  "status": "testovaci_verze",
+  "publication_rule": "Položka je veřejně schválená pouze s review_state=schvaleno a redaktorským potvrzením. Ostatní se zobrazují výslovně jako pracovní v testovací verzi.",
+  "items": [
+    {
+      "id": "PC-2026-001",
+      "title": "EET 2.0: zákon přijat, hlavní účinnost od ledna 2027",
+      "category": "Sliby a výroky",
+      "topic": "Finance",
+      "date": "2026-10-07",
+      "status": "Přijatý zákon",
+      "emphasis": "standard",
+      "excerpt": "ANO v programu prosazovalo EET 2.0. Zákon č. 180/2026 Sb. byl vyhlášen; povinnost evidence má začít 1. ledna 2027. Nejde zatím o prokázaný efekt na výběr daní.",
+      "fact": "Finanční správa informuje o přijetí zákona a termínu zavedení EET 2.0.",
+      "analysis": "Rozlišovat schválení zákona, jeho účinnost a následné skutečné rozpočtové výsledky.",
+      "uncertainty": "Skutečný výnos, náklady podnikatelů a míra omezení šedé ekonomiky nejsou dosud změřeny.",
+      "sources": [
+        {
+          "label": "Finanční správa – zákon vyhlášen",
+          "url": "https://eet.gov.cz/cs/informacni-servis/2026/zakon-o-evidenci-trzeb-byl-vyhlasen-ve-sbirce-zako-1346"
+        },
+        {
+          "label": "ANO – program 2025, s. 4",
+          "url": "https://www.anobudelip.cz/file/edee/ke-stazeni/volebni-program-2025.pdf#page=4"
+        },
+        {
+          "label": "e-Sbírka – 180/2026 Sb.",
+          "url": "https://e-sbirka.gov.cz/sb/2026/180?zalozka=text"
+        }
+      ],
+      "checked_on": "",
+      "publication_tier": "DEMO – redakčně vybraný záznam",
+      "evidence_type": "Zdroje uvedeny v detailu",
+      "party": "",
+      "institution": "",
+      "document_ids": [],
+      "company": "",
+      "company_id": "",
+      "source_count": 2,
+      "review_state": "pracovni",
+      "display_checked_at": "2026-11-20 (nejpozději v původní sadě)",
+      "warning": "Procesní stav ověřte v primárním zdroji; jde o pracovní evidenci."
+    },
+    {
+      "id": "PC-2026-002",
+      "title": "Program Motoristů a EET: důležitý rozpor k ověření",
+      "category": "Sliby a výroky",
+      "topic": "Finance",
+      "date": "2026-10-07",
+      "status": "Podmíněný slib – vyžaduje srovnání",
+      "emphasis": "standard",
+      "excerpt": "Motoristé v programu uvádějí, že nepodporují návrat povinné EET, a při jejím prosazení požadují výjimku pro drobné podnikatele s obratem do 5 milionů Kč. EET 2.0 byla přijata.",
+      "fact": "Program Motoristů obsahuje podmíněný závazek k výjimce při obnovení EET a zákon o EET byl přijat.",
+      "analysis": "Motoristé v programu odmítali EET, současně však počítali s výjimkou pro malé podnikatele, pokud by byla znovu zavedena. Pro označení za porušení slibu je nutné nejprve porovnat přesné zákonné výjimky a obratové limity; sama existence EET na to nestačí.",
+      "uncertainty": "Bez dokončené kontroly rozsahu výjimek a hlasování neoznačujeme slib za porušený.",
+      "sources": [
+        {
+          "label": "Motoristé – volební program 2025",
+          "url": "https://motoristesobe.cz/wp-content/uploads/Volebni_program-2025_MOTORISTE-SOBE.pdf"
+        },
+        {
+          "label": "Finanční správa – EET 2.0",
+          "url": "https://eet.gov.cz/cs/pro-media/tiskove-zpravy/2026/snemovna-prehlasovala-senat-a-stvrdila-zavedeni-ee-1306"
+        }
+      ],
+      "checked_on": "2026-11-19",
+      "publication_tier": "DEMO – redakčně vybraný záznam",
+      "evidence_type": "Zdroje uvedeny v detailu",
+      "party": "",
+      "institution": "",
+      "document_ids": [],
+      "company": "",
+      "company_id": "",
+      "source_count": 2,
+      "review_state": "pracovni",
+      "display_checked_at": "2026-11-19",
+      "warning": "Procesní stav ověřte v primárním zdroji; jde o pracovní evidenci."
+    },
+    {
+      "id": "PC-2026-003",
+      "title": "Zemědělské dotace na rok 2027: vláda schválila rámec",
+      "category": "Vláda a zákony",
+      "topic": "Zemědělství",
+      "date": "2026-11-09",
+      "status": "Schválený rámec",
+      "emphasis": "standard",
+      "excerpt": "Vláda schválila programy národních dotací pro rok 2027 ve výši 3,95 miliardy Kč pro zemědělce, potravináře a rybníkáře. Nejde o dotaci přidělenou jediné společnosti.",
+      "fact": "Rámec 3,95 miliardy Kč uvedlo Ministerstvo zemědělství.",
+      "analysis": "V dalším kroku je třeba sledovat jednotlivé dotační tituly, podmínky a skutečné příjemce podle IČO.",
+      "uncertainty": "Schválení dotačních programů ještě neznamená, že konkrétní společnost Agrofertu dotaci získala. Příjemci, výše a data výplat musí být doloženy samostatně v registrech.",
+      "sources": [
+        {
+          "label": "MZe – tisková zpráva",
+          "url": "https://mze.gov.cz/public/portal/mze/tiskovy-servis/tiskove-zpravy/ministerstvo-zemedelstvi-v-roce-2027-posili-zemedelstvi-narodnimi-podporami-ve-vysi-temer-4-miliardy-korun"
+        },
+        {
+          "label": "Vláda – výsledky jednání 9. 11. 2026",
+          "url": "https://vlada.gov.cz/cz/media-centrum/aktualne/vysledky-jednani-vlady-9--listopadu-2026-229921/"
+        }
+      ],
+      "evidence_type": "Vládní programový rámec, nikoli výplatní doklad",
+      "checked_on": "2026-11-19",
+      "publication_tier": "DEMO – redakčně vybraný záznam",
+      "party": "",
+      "institution": "",
+      "document_ids": [],
+      "company": "",
+      "company_id": "",
+      "source_count": 2,
+      "review_state": "pracovni",
+      "display_checked_at": "2026-11-19",
+      "warning": "Procesní stav ověřte v primárním zdroji; jde o pracovní evidenci."
+    },
+    {
+      "id": "PC-2026-004",
+      "title": "SynBiol, Hartenberg a FutureLife: veřejný seznam vazeb",
+      "category": "Peníze a vliv",
+      "topic": "Vlastnictví",
+      "date": "2026-10-14",
+      "status": "Doložený dokument",
+      "emphasis": "standard",
+      "excerpt": "Ministerstvo pro místní rozvoj zveřejnilo přehled společností obsahující skupinové vazby FutureLife → Hartenberg Holding → SynBiol a dalších zdravotnických společností.",
+      "fact": "Dokument MMR přiřazuje společnosti podle identifikátorů a skupinových vazeb; jde o stav popisovaný v dokumentu.",
+      "analysis": "Korektní ověření aktuálního ovládání vyžaduje registrní dokumenty k rozhodnému datu a případná rozhodnutí úřadů.",
+      "uncertainty": "Seznam sám neprokazuje nezákonnou dotaci ani aktuálního konečného skutečného majitele.",
+      "sources": [
+        {
+          "label": "MMR – seznam firem, 14. 10. 2026",
+          "url": "https://www.mmr.gov.cz/getmedia/715b3fb2-9d1a-4aed-8ccf-8c9d4c793621/MMR-72826-2026-31-ze-dne-14-10-2026.pdf.aspx?ext=.pdf"
+        }
+      ],
+      "checked_on": "",
+      "publication_tier": "DEMO – redakčně vybraný záznam",
+      "evidence_type": "Zdroje uvedeny v detailu",
+      "party": "",
+      "institution": "",
+      "document_ids": [],
+      "company": "",
+      "company_id": "",
+      "source_count": 1,
+      "review_state": "pracovni",
+      "display_checked_at": "2026-11-20 (nejpozději v původní sadě)",
+      "warning": "Procesní stav ověřte v primárním zdroji; jde o pracovní evidenci."
+    },
+    {
+      "id": "PC-2026-005",
+      "title": "Šedá ekonomika: velký odhad neznamená daňový výnos",
+      "category": "Ověřovna",
+      "topic": "Předvolební výroky",
+      "date": "2025-09-16",
+      "status": "Výrok k prověření",
+      "emphasis": "attention",
+      "excerpt": "V kampani ANO zazníval odhad až jednoho bilionu korun šedé ekonomiky. Dva biliony jako slib přímého příjmu rozpočtu zatím doloženy nebyly.",
+      "fact": "Český rozhlas ve zprávě z 16. září 2025 zmiňuje odhad šedé ekonomiky a slib lepšího výběru daní.",
+      "analysis": "Objem nepozorované ekonomiky nelze směšovat s možným výběrem daní; daňový výnos vyžaduje zvláštní výpočet.",
+      "uncertainty": "Pro doslovnou citaci a vyhodnocení účinku je nutné získat původní výrok a metodiku odhadu.",
+      "sources": [
+        {
+          "label": "Český rozhlas – předvolební ekonomické sliby",
+          "url": "https://www.irozhlas.cz/ekonomika/kdybychom-vybirali-dane-jako-nemci-mame-v-rozpoctu-o-80-miliard-vic-ale-zdaleka_2509160900_jaf"
+        }
+      ],
+      "checked_on": "",
+      "publication_tier": "DEMO – redakčně vybraný záznam",
+      "evidence_type": "Zdroje uvedeny v detailu",
+      "party": "",
+      "institution": "",
+      "document_ids": [],
+      "company": "",
+      "company_id": "",
+      "source_count": 1,
+      "review_state": "pracovni",
+      "display_checked_at": "2026-11-20 (nejpozději v původní sadě)",
+      "warning": "Procesní stav ověřte v primárním zdroji; jde o pracovní evidenci."
+    },
+    {
+      "id": "PC-2026-006",
+      "title": "Zdravotní pojištění: parlamentní tisk 235",
+      "category": "Vláda a zákony",
+      "topic": "Zdravotnictví",
+      "date": "2026-11-04",
+      "status": "Legislativní sledování",
+      "emphasis": "standard",
+      "excerpt": "Tisk 235 se týká úpravy pojistného na veřejné zdravotní pojištění. Jeho konkrétní parlamentní historii lze sledovat přímo na stránce Poslanecké sněmovny.",
+      "fact": "Oficiální historie tisku je vedena pod identifikátorem 235 v 10. volebním období.",
+      "analysis": "Pro sledování zdravotnických firem oddělujeme obecný fiskální dopad předpisu od konkrétních úhrad poskytovatelům.",
+      "uncertainty": "Zde bez úplné kontroly navazujících kroků neoznačujeme zákon za definitivně účinný ani nedovozujeme dopad na FutureLife.",
+      "sources": [
+        {
+          "label": "Poslanecká sněmovna – tisk 235",
+          "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=235"
+        }
+      ],
+      "checked_on": "",
+      "publication_tier": "DEMO – redakčně vybraný záznam",
+      "evidence_type": "Zdroje uvedeny v detailu",
+      "party": "",
+      "institution": "",
+      "document_ids": [],
+      "company": "",
+      "company_id": "",
+      "source_count": 1,
+      "review_state": "pracovni",
+      "display_checked_at": "2026-11-20 (nejpozději v původní sadě)",
+      "warning": "Procesní stav ověřte v primárním zdroji; jde o pracovní evidenci."
+    },
+    {
+      "id": "PC-2026-007",
+      "title": "Motoristé: před volbami odmítali financování ČT a ČRo ze státního rozpočtu",
+      "category": "Sliby a výroky",
+      "topic": "Média a kultura",
+      "date": "2026-04-16",
+      "status": "Doložený programový rozpor",
+      "emphasis": "attention",
+      "excerpt": "Program Motoristů 2025 výslovně odmítal přímé financování ČT a ČRo ze státního rozpočtu. Poslanec Motoristů 16. dubna 2026 ve Sněmovně podpořil právě takový způsob financování, který byl přijat do vládního programu.",
+      "fact": "Oficiální volební program Motoristů výslovně odmítá přímé financování ČT a ČRo ze státního rozpočtu. Ve stenozáznamu Sněmovny z 16. 4. 2026 zástupce Motoristů uvádí, že strana ctí programové prohlášení vlády a podpoří nahrazení poplatků platbou ze státního rozpočtu.",
+      "analysis": "Jde o přímý věcný rozpor mezi programovým postojem a pozdějším vládním postupem. Nezaměňovat s automaticky prokázaným porušením zákona. Součástí slibu bylo také přehodnocení rozšířených poplatků, nikoli zachování konkrétního modelu beze změn.",
+      "uncertainty": "Rozpor v politické pozici je doložen; jednotlivá jmenovitá hlasování a aktuální konečný legislativní stav je třeba vyhodnocovat zvlášť.",
+      "promise": "Motoristé 2025: „Nechceme, aby veřejnoprávní média byla financována přímo ze státního rozpočtu – tím by se stala vládními.“",
+      "government": "Vládní program 5. 1. 2026: „Zrušíme poplatky za veřejnoprávní média“; červnový vládní návrh přechází na příspěvek ze státního rozpočtu.",
+      "observed": "16. 4. 2026: Ve Sněmovně představitel Motoristů deklaroval podporu vládnímu závazku nahradit poplatky financováním ze státního rozpočtu.",
+      "sources": [
+        {
+          "label": "Motoristé – oficiální program 2025, kapitola Veřejnoprávní média",
+          "url": "https://motoristesobe.cz/program2025"
+        },
+        {
+          "label": "PSP – stenozáznam 16. 4. 2026, 15. schůze",
+          "url": "https://www.psp.cz/eknih/2025ps/stenprot/015schuz/bqbs/b00100000.htm"
+        },
+        {
+          "label": "Vláda – schválení návrhu 15. 6. 2026",
+          "url": "https://vlada.gov.cz/cz/media-centrum/aktualne/vlada-andreje-babise-schvalila-navrh-na-zmenu-financovani-ceske-televize-a-ceskeho-rozhlasu-227533/"
+        }
+      ],
+      "evidence_type": "Výslovné předvolební stanovisko versus pozdější veřejná deklarace",
+      "source_status": "Primární zdroje, stanovisko a stenozáznam",
+      "party": "Motoristé sobě",
+      "document_ids": [
+        "program Motoristů 2025",
+        "stenozáznam PSP 15. schůze, 16. 4. 2026",
+        "PSP tisk 231"
+      ],
+      "checked_on": "2026-11-19",
+      "publication_tier": "DEMO – redakčně vybraný záznam",
+      "institution": "",
+      "company": "",
+      "company_id": "",
+      "source_count": 3,
+      "review_state": "pracovni",
+      "display_checked_at": "2026-11-19",
+      "warning": "Procesní stav ověřte v primárním zdroji; jde o pracovní evidenci."
+    },
+    {
+      "id": "PC-2026-008",
+      "title": "Financování ČT a ČRo: vládní návrh a sněmovní tisk 231",
+      "category": "Vláda a zákony",
+      "topic": "Média a kultura",
+      "date": "2026-10-24",
+      "status": "Návrh podán Sněmovně",
+      "emphasis": "standard",
+      "excerpt": "Vláda 15. června schválila přechod na příspěvek ze státního rozpočtu a návrh byl 19. června předložen Sněmovně jako tisk 231. Prokázané schválení návrhu vládou není totéž jako účinnost zákona.",
+      "fact": "Vláda 15. 6. 2026 schválila návrh zákona o změně financování ČT a ČRo; Poslanecká sněmovna jej eviduje jako tisk 231, podaný 19. 6. 2026.",
+      "analysis": "Důležité rozlišit návrh vlády, schválení zákona Parlamentem, vyhlášení a datum, kdy by zanikla povinnost poplatky odvádět.",
+      "uncertainty": "Zde ověřen hlavně vládní návrh a identita tisku. Aktuální úplný parlamentní průběh a účinné konečné znění vyžadují samostatnou kontrolu.",
+      "sources": [
+        {
+          "label": "Vláda – 15. 6. 2026",
+          "url": "https://vlada.gov.cz/cz/media-centrum/aktualne/vlada-andreje-babise-schvalila-navrh-na-zmenu-financovani-ceske-televize-a-ceskeho-rozhlasu-227533/"
+        },
+        {
+          "label": "PSP – sněmovní tisk 231",
+          "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=231"
+        }
+      ],
+      "document_ids": [
+        "PSP tisk 231",
+        "OVA 449/26"
+      ],
+      "checked_on": "2026-11-19",
+      "evidence_type": "Vládní schválení a podání návrhu",
+      "publication_tier": "DEMO – redakčně vybraný záznam",
+      "party": "",
+      "institution": "",
+      "company": "",
+      "company_id": "",
+      "source_count": 2,
+      "review_state": "pracovni",
+      "display_checked_at": "2026-11-19",
+      "warning": "Procesní stav ověřte v primárním zdroji; jde o pracovní evidenci."
+    },
+    {
+      "id": "PC-2026-009",
+      "title": "Motoristé chtěli změnit poplatky i osvobodit zdravotnická zařízení",
+      "category": "Sliby a výroky",
+      "topic": "Média a kultura",
+      "date": "2025-10-03",
+      "status": "Slib k následné kontrole",
+      "emphasis": "standard",
+      "excerpt": "Předvolební program požadoval zrušení nového zákona o poplatcích, změnu poplatkového modelu a osvobození lůžkových zdravotnických a pobytových sociálních zařízení včetně jejich klientů. To je nutné oddělit od výslovného odmítnutí přímého financování ČT a ČRo státem.",
+      "fact": "Tyto požadavky jsou uvedeny ve stejné části oficiálního volebního programu Motoristů z roku 2025.",
+      "analysis": "Jedno téma může obsahovat několik oddělených slibů, z nichž některé lze plnit i při změně celkového způsobu financování. Kontrola musí každý posoudit zvlášť.",
+      "uncertainty": "Dosud nebylo detailně porovnáno, zda návrh zákona naplňuje jednotlivé požadavky u zdravotnických a sociálních zařízení.",
+      "sources": [
+        {
+          "label": "Motoristé – program 2025, Veřejnoprávní média",
+          "url": "https://motoristesobe.cz/program2025"
+        },
+        {
+          "label": "PSP – tisk 231",
+          "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=231"
+        }
+      ],
+      "checked_on": "",
+      "publication_tier": "DEMO – redakčně vybraný záznam",
+      "evidence_type": "Zdroje uvedeny v detailu",
+      "party": "",
+      "institution": "",
+      "document_ids": [],
+      "company": "",
+      "company_id": "",
+      "source_count": 2,
+      "review_state": "pracovni",
+      "display_checked_at": "2026-11-20 (nejpozději v původní sadě)",
+      "warning": "Procesní stav ověřte v primárním zdroji; jde o pracovní evidenci."
+    },
+    {
+      "id": "PC-2026-010",
+      "title": "Asistovaná reprodukce: platný zákon vyžaduje žádost ženy a muže",
+      "category": "Peníze a vliv",
+      "topic": "Zdravotnictví",
+      "date": "2026-11-01",
+      "status": "Právní výchozí stav",
+      "emphasis": "standard",
+      "excerpt": "Pravidla asistované reprodukce nyní vycházejí ze zákona č. 373/2011 Sb., který pro umělé oplodnění vyžaduje společnou písemnou žádost ženy a muže. Změna této podmínky by mohla rozšířit okruh klientek poskytovatelů reprodukční medicíny včetně firem ve skupině FutureLife.",
+      "fact": "Aktuální znění § 6 zákona č. 373/2011 Sb. podmiňuje umělé oplodnění společnou žádostí ženy a muže.",
+      "analysis": "Změna zákonného pravidla může mít hospodářský význam, ale není zde doložena žádná částka, výsadní postavení ani protiprávní jednání související s konkrétní klinikou.",
+      "uncertainty": "Stav zamýšlené novely, konečné znění, úhrady a individuální dopady na kliniky vyžadují samostatné sledování.",
+      "sources": [
+        {
+          "label": "e-Sbírka – zákon č. 373/2011 Sb.",
+          "url": "https://e-sbirka.gov.cz/eli/cz/sb/2011/373"
+        },
+        {
+          "label": "MZ – legislativní newsletter 11/2026",
+          "url": "https://mzd.gov.cz/wp-content/uploads/2026/10/Legislativni-newsletter-11-2026.pdf"
+        }
+      ],
+      "source_status": "Zákon a MZ legislativní přehled",
+      "checked_on": "2026-11-19",
+      "publication_tier": "DEMO – redakčně vybraný záznam",
+      "evidence_type": "Zdroje uvedeny v detailu",
+      "party": "",
+      "institution": "",
+      "document_ids": [],
+      "company": "",
+      "company_id": "",
+      "source_count": 2,
+      "review_state": "pracovni",
+      "display_checked_at": "2026-11-19",
+      "warning": "Procesní stav ověřte v primárním zdroji; jde o pracovní evidenci."
+    },
+    {
+      "id": "PC-2026-011",
+      "title": "ANO: změna financování ČT a ČRo je vládním závazkem",
+      "category": "Sliby a výroky",
+      "topic": "Média a kultura",
+      "date": "2026-06-15",
+      "status": "Vládní návrh schválen",
+      "emphasis": "standard",
+      "excerpt": "Na rozdíl od předvolebního postoje Motoristů hnutí ANO zrušení poplatků a financování veřejnoprávních médií ze státního rozpočtu v programu prosazovalo. Vláda 15. června schválila návrh zákona, ale dokončené zrušení poplatků tím ještě prokázáno není.",
+      "fact": "Návrh na nové financování schválila vláda 15. 6. 2026, na základě programového prohlášení z ledna 2026.",
+      "analysis": "Zásadní je stejnou vládní aktivitu přiřadit rozdílně k závazkům jednotlivých koaličních stran: u ANO jde o postup směrem k programu, u Motoristů o rozpor s předvolebním odmítnutím přímého rozpočtového financování.",
+      "uncertainty": "Bez dokončeného legislativního procesu a účinnosti nejde tvrdit, že je slib plně realizován.",
+      "sources": [
+        {
+          "label": "ANO – volební program 2025",
+          "url": "https://www.anobudelip.cz/file/edee/ke-stazeni/volebni-program-2025.pdf#page=31"
+        },
+        {
+          "label": "Vláda – změna financování médií 15. 6. 2026",
+          "url": "https://vlada.gov.cz/cz/media-centrum/aktualne/vlada-andreje-babise-schvalila-navrh-na-zmenu-financovani-ceske-televize-a-ceskeho-rozhlasu-227533/"
+        }
+      ],
+      "checked_on": "",
+      "publication_tier": "DEMO – redakčně vybraný záznam",
+      "evidence_type": "Zdroje uvedeny v detailu",
+      "party": "",
+      "institution": "",
+      "document_ids": [],
+      "company": "",
+      "company_id": "",
+      "source_count": 2,
+      "review_state": "pracovni",
+      "display_checked_at": "2026-11-20 (nejpozději v původní sadě)",
+      "warning": "Procesní stav ověřte v primárním zdroji; jde o pracovní evidenci."
+    },
+    {
+      "id": "PC-2026-012",
+      "title": "Digitalizace zdravotnictví: kabinet schválil návrh změn",
+      "category": "Vláda a zákony",
+      "topic": "Zdravotnictví",
+      "date": "2026-11-09",
+      "status": "Vládou schválený návrh",
+      "emphasis": "standard",
+      "party": "Vláda ANO a Motoristů",
+      "institution": "Ministerstvo zdravotnictví",
+      "evidence_type": "Usnesení vlády a vládní tisková zpráva",
+      "document_ids": [
+        "novela zákona č. 325/2021 Sb.",
+        "jednání vlády 9. 11. 2026"
+      ],
+      "excerpt": "Vláda projednala a schválila návrh novely elektronizace zdravotnictví. Jde o konkrétní postup směrem k digitalizaci, nikoli o hotové zavedení všech elektronických služeb.",
+      "fact": "Výsledky jednání vlády z 9. 11. 2026 a tisková konference uvádějí schválení novely zákona o elektronizaci zdravotnictví.",
+      "analysis": "Na plnění slibů modernizace zdravotnictví lze doložit posun. Dopady na konkrétní soukromé poskytovatele závisí na finálním znění, zavedení a technické implementaci.",
+      "uncertainty": "Dohledat sněmovní tisk, jeho projednání, konečnou účinnost a skutečné nasazení jednotlivých služeb.",
+      "checked_on": "2026-11-19",
+      "sources": [
+        {
+          "label": "Vláda – výsledky jednání 9. 11. 2026",
+          "url": "https://vlada.gov.cz/cz/media-centrum/aktualne/vysledky-jednani-vlady-9--listopadu-2026-229921/"
+        },
+        {
+          "label": "Vláda – tisková konference 9. 11. 2026",
+          "url": "https://vlada.gov.cz/vanoce/cz/media-centrum/tiskove-konference/tiskova-konference-po-jednani-vlady--9--listopadu-2026-229981/"
+        }
+      ],
+      "publication_tier": "DEMO – redakčně vybraný záznam",
+      "company": "",
+      "company_id": "",
+      "source_count": 2,
+      "review_state": "pracovni",
+      "display_checked_at": "2026-11-19",
+      "warning": "Procesní stav ověřte v primárním zdroji; jde o pracovní evidenci."
+    },
+    {
+      "id": "PC-2026-013",
+      "title": "Zdravotnictví: vládní investiční rámec 68,62 miliardy Kč",
+      "category": "Vláda a zákony",
+      "topic": "Zdravotnictví",
+      "date": "2026-11-09",
+      "status": "Schválený investiční rámec",
+      "emphasis": "standard",
+      "institution": "Vláda ČR / Ministerstvo zdravotnictví",
+      "evidence_type": "Tisková zpráva vlády s rozpočtovým rámcem",
+      "document_ids": [
+        "investiční období 2028–2034"
+      ],
+      "excerpt": "Vláda představila a schválila investiční rámec pro roky 2028–2034 v celkovém objemu 68,62 miliardy korun. Nejde o částku přidělenou konkrétnímu poskytovateli.",
+      "fact": "Podle oznámení vlády jde o 26,4 mld. Kč strategických investic, 36 mld. Kč významných investic a 6,18 mld. Kč investic do psychiatrie.",
+      "analysis": "Ve vztahu k privátním zdravotnickým skupinám je třeba prověřit případné programy, oprávněné žadatele a následné rozhodnutí. Samotné vyhlášení rámce neprokazuje veřejnou podporu FutureLife.",
+      "uncertainty": "Zatím nejsou přiřazeny konkrétní projekty, příjemci, podmínky ani uskutečněné výplaty.",
+      "checked_on": "2026-11-19",
+      "sources": [
+        {
+          "label": "Vláda – schválení strategických investic, 9. 11. 2026",
+          "url": "https://vlada.gov.cz/cz/media-centrum/aktualne/vlada-schvalila-strategicke-investice-do-zdravotnictvi-nebo-navrh-na-posileni-ochrany-domacnosti-pred-vysokymi-cenami-energii-229987/"
+        }
+      ],
+      "publication_tier": "DEMO – redakčně vybraný záznam",
+      "party": "",
+      "company": "",
+      "company_id": "",
+      "source_count": 1,
+      "review_state": "pracovni",
+      "display_checked_at": "2026-11-19",
+      "warning": "Procesní stav ověřte v primárním zdroji; jde o pracovní evidenci."
+    },
+    {
+      "id": "PC-2026-014",
+      "title": "Úhradová vyhláška 2027: změny pravidel pro platby za zdravotní služby",
+      "category": "Peníze a vliv",
+      "topic": "Zdravotnictví",
+      "date": "2026-10-26",
+      "status": "Vyhlášeno ve Sbírce",
+      "emphasis": "standard",
+      "institution": "Ministerstvo zdravotnictví",
+      "evidence_type": "Oficiální oznámení MZ",
+      "document_ids": [
+        "úhradová vyhláška 2027",
+        "205/2026 Sb."
+      ],
+      "excerpt": "Ministerstvo 26. října oznámilo podpis úhradové vyhlášky 2027. Pro její dopad na kliniky a laboratoře jsou podstatné jednotlivé segmenty, výkony a smlouvy s pojišťovnami.",
+      "fact": "Úhradová vyhláška pro rok 2027 byla vydána jako 205/2026 Sb. (30. října 2026); její parametry se vztahují k úhradám v roce 2027. Náklad či výnos konkrétní kliniky není z vyhlášky bez dalších dat zjistitelný.",
+      "analysis": "Vyhláška může být relevantní pro GENNET Lab, ISCARE a další poskytovatele, ale ze souhrnných údajů nelze vyvodit žádný konkrétní příjem ani zvýhodnění těchto společností.",
+      "uncertainty": "Dohledat vyhlášené znění, smluvní úhradové dodatky podle IČZ, vykázané objemy péče a skutečné úhrady jednotlivých subjektů.",
+      "checked_on": "2026-11-19",
+      "sources": [
+        {
+          "label": "MZ – podpis úhradové vyhlášky, 26. 10. 2026",
+          "url": "https://mzd.gov.cz/tiskove-centrum-mz/ministr-vojtech-podepsal-uhradovou-vyhlasku-pro-rok-2027-prioritou-je-financni-stabilita-dostupnejsi-pece-a-podpora-regionalnich-nemocnic/"
+        },
+        {
+          "label": "e-Sbírka – vyhláška 205/2026 Sb.",
+          "url": "https://e-sbirka.gov.cz/sb/2026/205?zalozka=text"
+        }
+      ],
+      "publication_tier": "DEMO – redakčně vybraný záznam",
+      "party": "",
+      "company": "",
+      "company_id": "",
+      "source_count": 1,
+      "review_state": "pracovni",
+      "display_checked_at": "2026-11-19",
+      "warning": "Procesní stav ověřte v primárním zdroji; jde o pracovní evidenci."
+    },
+    {
+      "id": "PC-2026-015",
+      "title": "ISCARE: zveřejněné smlouvy s VZP jsou doložitelná fakta",
+      "category": "Peníze a vliv",
+      "topic": "Zdravotnictví",
+      "date": "2026-01-02",
+      "status": "Smluvní dokumentace zveřejněna",
+      "emphasis": "standard",
+      "institution": "VZP ČR",
+      "company": "ISCARE a.s.",
+      "company_id": "61858366",
+      "evidence_type": "Registr smluv zdravotních služeb VZP",
+      "document_ids": [
+        "IČO 61858366",
+        "IČZ 07995021"
+      ],
+      "excerpt": "VZP eviduje smlouvy a dodatky poskytovatele ISCARE a.s. U konkrétního IČZ jde o segment lékáren; záznam nesmí být mylně prezentován jako úhrada za reprodukční medicínu.",
+      "fact": "Web VZP uvádí ISCARE a.s., IČO 61858366, zařízení IČZ 07995021, segment lékárny a mimo jiné smluvní dokument zveřejněný 2. 1. 2026.",
+      "analysis": "Smlouva dokládá existenci smluvního vztahu s pojišťovnou, nikoli konkrétní uhrazenou částku, veřejnou zakázku nebo střet zájmů. Poskytovatel může mít více IČZ s různými segmenty péče.",
+      "uncertainty": "Porovnat dokumentaci dalších IČZ, jednotlivé sazby a reálné výplaty; přiřazení ke skupině vyžaduje samostatný vlastnický zdroj.",
+      "checked_on": "2026-11-19",
+      "sources": [
+        {
+          "label": "VZP – ISCARE a.s., IČO 61858366, IČZ 07995021",
+          "url": "https://www.vzp.cz/poskytovatele/smluvni-vztahy/smlouvy-s-poskytovateli-zdravotnich-sluzeb/61858366/07995021"
+        }
+      ],
+      "publication_tier": "DEMO – redakčně vybraný záznam",
+      "party": "",
+      "source_count": 1,
+      "review_state": "pracovni",
+      "display_checked_at": "2026-11-19",
+      "warning": "Procesní stav ověřte v primárním zdroji; jde o pracovní evidenci."
+    },
+    {
+      "id": "PC-2026-016",
+      "title": "Jak doložit, kdo skutečně dostal zemědělskou dotaci?",
+      "category": "Peníze a vliv",
+      "topic": "Zemědělství",
+      "date": "2026-11-19",
+      "status": "Kontrolní metodika",
+      "emphasis": "standard",
+      "institution": "SZIF",
+      "evidence_type": "Oficiální veřejný registr příjemců",
+      "document_ids": [
+        "seznam příjemců dotací SZIF"
+      ],
+      "excerpt": "Pro vazby Agrofertu na zemědělské dotace je rozhodující registr příjemců SZIF, nikoli pouze vládní oznámení o celkové alokaci prostředků.",
+      "fact": "SZIF zveřejňuje informace o příjemcích veřejných prostředků z evropských i národních zdrojů, včetně druhů a výše vyplacených dotací; nabízí vyhledávání i otevřená data.",
+      "analysis": "Párování podle IČO, roku, programu a data výplaty umožní zjišťovat částky u konkrétních podniků. Samotné členství ve skupině Agrofert nestačí ke stanovení částky nebo právní kvalifikaci.",
+      "uncertainty": "Dosud není provedena úplná extrakce a výpočet výplat pro všechny sledované společnosti a programy.",
+      "checked_on": "2026-11-19",
+      "sources": [
+        {
+          "label": "SZIF – veřejný seznam příjemců dotací",
+          "url": "https://szif.gov.cz/cs/seznam-prijemcu-dotaci/"
+        }
+      ],
+      "publication_tier": "DEMO – redakčně vybraný záznam",
+      "party": "",
+      "company": "",
+      "company_id": "",
+      "source_count": 1,
+      "review_state": "pracovni",
+      "display_checked_at": "2026-11-19",
+      "warning": "Procesní stav ověřte v primárním zdroji; jde o pracovní evidenci."
+    },
+    {
+      "id": "PC-2026-017",
+      "title": "Motoristé: dva různé závazky o veřejnoprávních médiích",
+      "category": "Ověřovna",
+      "topic": "Média a kultura",
+      "date": "2025-10-03",
+      "status": "Programová analýza",
+      "emphasis": "standard",
+      "party": "Motoristé sobě",
+      "institution": "Ministerstvo kultury",
+      "evidence_type": "Volební program – textový rozbor",
+      "document_ids": [
+        "program Motoristů 2025",
+        "PSP tisk 231"
+      ],
+      "excerpt": "Motoristé před volbami odmítali přímé financování ČT a ČRo státem, ale současně chtěli změnit poplatkový zákon. Tyto dvě věty nejsou totožným slibem a musí se vyhodnocovat odděleně.",
+      "fact": "Program na jedné straně výslovně odmítá financování ze státního rozpočtu, na druhé požaduje zrušení nového zákona o poplatcích a přiměřenější model.",
+      "analysis": "Změna jednoho z prvků poplatkové úpravy nemůže automaticky vymazat rozpor v jiné, výslovné programové větě. Naopak odmítnutí rozpočtového financování neznamená slib navždy ponechat každou položku starého poplatkového zákona.",
+      "uncertainty": "Přesné posouzení jednotlivých novelizačních bodů a všech poslaneckých hlasování náleží oddělenému legislativnímu záznamu.",
+      "checked_on": "2026-11-19",
+      "sources": [
+        {
+          "label": "Motoristé – oficiální program 2025",
+          "url": "https://motoristesobe.cz/program2025"
+        },
+        {
+          "label": "PSP – historie tisku 231",
+          "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=231"
+        }
+      ],
+      "publication_tier": "DEMO – redakčně vybraný záznam",
+      "company": "",
+      "company_id": "",
+      "source_count": 2,
+      "review_state": "pracovni",
+      "display_checked_at": "2026-11-19",
+      "warning": "Procesní stav ověřte v primárním zdroji; jde o pracovní evidenci."
+    },
+    {
+      "id": "PC-2026-018",
+      "title": "Tvrzení vlády o splněných cílech nejsou nezávislým auditem",
+      "category": "Ověřovna",
+      "topic": "Ekonomika",
+      "date": "2026-06-15",
+      "status": "Tvrzení zainteresované strany",
+      "emphasis": "standard",
+      "institution": "Úřad vlády",
+      "evidence_type": "Tisková zpráva – výrok předsedy vlády",
+      "document_ids": [
+        "tisková zpráva vlády 15. 6. 2026"
+      ],
+      "excerpt": "Premiér v červnu vyjmenoval vládní úspěchy včetně snížení cen energií, zlepšení daňového výběru a přijetí EET. Každé číslo a výsledek potřebují samostatný kontrolní záznam.",
+      "fact": "Vládní tisková zpráva z 15. 6. 2026 obsahuje výčet úspěchů, který zazněl v premiérově hodnocení prvního půlroku.",
+      "analysis": "Tisková zpráva dokládá, co vláda tvrdí; sama nedokazuje nezávisle kauzalitu mezi vládním opatřením a pozorovaným ekonomickým jevem. U jednotlivých tvrzení je třeba doplnit ČSÚ, MF, ERÚ a další data.",
+      "uncertainty": "Výrok je zatím ve frontě k ověření; bez časových řad a metodiky není vhodné uvádět splnění v číslech.",
+      "checked_on": "2026-11-19",
+      "sources": [
+        {
+          "label": "Vláda – tisková zpráva, 15. 6. 2026",
+          "url": "https://vlada.gov.cz/cz/media-centrum/aktualne/vlada-andreje-babise-schvalila-navrh-na-zmenu-financovani-ceske-televize-a-ceskeho-rozhlasu-227533/"
+        }
+      ],
+      "publication_tier": "DEMO – redakčně vybraný záznam",
+      "party": "",
+      "company": "",
+      "company_id": "",
+      "source_count": 1,
+      "review_state": "pracovni",
+      "display_checked_at": "2026-11-19",
+      "warning": "Procesní stav ověřte v primárním zdroji; jde o pracovní evidenci."
+    },
+    {
+      "id": "PC-2026-020",
+      "title": "Hartenberg veřejně uvádí Andreje Babiše a Jozefa Janova mezi skutečnými majiteli",
+      "category": "Peníze a vliv",
+      "topic": "Vlastnictví",
+      "date": "2026-11-19",
+      "status": "Vlastní prohlášení firmy",
+      "emphasis": "standard",
+      "excerpt": "Na stránce Hartenberg Capital jsou Andrej Babiš a Jozef Janov jmenováni jako skuteční majitelé Hartenberg Holding.",
+      "fact": "Jde o tvrzení přímo na firemním webu; Hartenberg Holding je oddělenou strukturou od skupiny Agrofert.",
+      "analysis": "Takové přiznání vazby je důležitým podkladem, ale nelze je zaměnit za čerstvý úřední výpis ani odvodit automaticky ovládání každého jednotlivého poskytovatele.",
+      "uncertainty": "Neověřená aktuálnost všech mezistupňů struktury a rozsah konkrétních majetkových práv.",
+      "sources": [
+        {
+          "label": "Hartenberg Capital – About, shareholders structure",
+          "url": "https://www.hartenbergcapital.com/about"
+        },
+        {
+          "label": "MMR – seznam skupinových vazeb",
+          "url": "https://www.mmr.gov.cz/getmedia/715b3fb2-9d1a-4aed-8ccf-8c9d4c793621/MMR-72826-2026-31-ze-dne-14-10-2026.pdf.aspx?ext=.pdf"
+        }
+      ],
+      "checked_on": "2026-11-19",
+      "publication_tier": "DEMO – zdrojově doložené dílčí zjištění; před veřejným spuštěním opět ověřit",
+      "evidence_type": "Oficiální zdroj / vyjádření společnosti",
+      "company": "Hartenberg Holding, s.r.o.",
+      "company_id": "01801261",
+      "document_ids": [
+        "IČO 01801261"
+      ],
+      "source_count": 2,
+      "review_state": "pracovni",
+      "display_checked_at": "2026-11-19",
+      "warning": "Procesní stav ověřte v primárním zdroji; jde o pracovní evidenci."
+    },
+    {
+      "id": "PC-2026-021",
+      "title": "VZP zveřejňuje smluvní dokumenty ISCARE pro lůžkovou péči",
+      "category": "Peníze a vliv",
+      "topic": "Zdravotnictví",
+      "date": "2026-06-03",
+      "status": "Smlouva zveřejněna",
+      "emphasis": "standard",
+      "excerpt": "VZP má veřejnou kartu ISCARE a.s., IČO 61858366, IČZ 09628000, segment lůžková péče; na kartě jsou dokumenty zveřejněné v březnu a červnu 2026.",
+      "fact": "Existuje veřejně dohledatelná smluvní dokumentace konkrétního zdravotnického zařízení, včetně uvedení segmentu péče.",
+      "analysis": "Smlouva není totožná s částkou vyplacené úhrady ani automaticky nedokládá výhodu pro poskytovatele.",
+      "uncertainty": "Vlastní úhrady, konkrétní výkony, cenová srovnatelnost a případné změny v roce 2027.",
+      "sources": [
+        {
+          "label": "VZP – ISCARE lůžková péče IČZ 09628000",
+          "url": "https://www.vzp.cz/poskytovatele/smluvni-vztahy/smlouvy-s-poskytovateli-zdravotnich-sluzeb/61858366/09628000"
+        }
+      ],
+      "checked_on": "2026-11-19",
+      "publication_tier": "DEMO – zdrojově doložené dílčí zjištění; před veřejným spuštěním opět ověřit",
+      "evidence_type": "Oficiální zdroj / vyjádření společnosti",
+      "company": "ISCARE a.s.",
+      "company_id": "61858366",
+      "document_ids": [
+        "IČZ 09628000"
+      ],
+      "source_count": 1,
+      "review_state": "pracovni",
+      "display_checked_at": "2026-11-19",
+      "warning": "Procesní stav ověřte v primárním zdroji; jde o pracovní evidenci."
+    },
+    {
+      "id": "PC-2026-022",
+      "title": "GENNET: smluvní poskytovatel vedený u VZP",
+      "category": "Peníze a vliv",
+      "topic": "Zdravotnictví",
+      "date": "2026-11-19",
+      "status": "Smluvní registr",
+      "emphasis": "standard",
+      "excerpt": "VZP vede u GENNET, s.r.o. veřejnou kartu smluvního zdravotnického zařízení pod IČO 27080234 a IČZ 54027000.",
+      "fact": "Podložená je existence konkrétního registru smlouvy.",
+      "analysis": "Je třeba oddělit zdravotnického poskytovatele od mateřské skupiny, jednotlivé odbornosti a tok úhrad.",
+      "uncertainty": "Chybí časové srovnání smluvních podmínek a údaj o skutečně vyplacených úhradách.",
+      "sources": [
+        {
+          "label": "VZP – GENNET IČZ 54027000",
+          "url": "https://www.vzp.cz/poskytovatele/smluvni-vztahy/smlouvy-s-poskytovateli-zdravotnich-sluzeb/27080234/54027000"
+        }
+      ],
+      "checked_on": "2026-11-19",
+      "publication_tier": "DEMO – zdrojově doložené dílčí zjištění; před veřejným spuštěním opět ověřit",
+      "evidence_type": "Oficiální zdroj / vyjádření společnosti",
+      "company": "GENNET, s.r.o.",
+      "company_id": "27080234",
+      "document_ids": [
+        "IČZ 54027000"
+      ],
+      "source_count": 1,
+      "review_state": "pracovni",
+      "display_checked_at": "2026-11-19",
+      "warning": "Procesní stav ověřte v primárním zdroji; jde o pracovní evidenci."
+    },
+    {
+      "id": "PC-2026-023",
+      "title": "Příjemci zemědělských dotací: kontrola podle IČO, roku a titulu",
+      "category": "Peníze a vliv",
+      "topic": "Zemědělství",
+      "date": "2026-11-19",
+      "status": "Dostupný registr",
+      "emphasis": "standard",
+      "excerpt": "SZIF publikuje seznamy příjemců evropských a národních podpor, obsahující typy a výše výplat; od fiskálního roku 2022 rozšířil exporty o IČO.",
+      "fact": "Je dostupný primární zdroj pro kontrolu konkrétních plateb a vratek.",
+      "analysis": "Částky lze uvádět teprve po řádné extrakci a přiřazení jednotlivému IČO; částka alokovaná v rozpočtu není platbou Agrofertu.",
+      "uncertainty": "Úplný souhrn plateb za roky 2025–2026 podle sledovaných IČO zatím není sestaven.",
+      "sources": [
+        {
+          "label": "SZIF – seznam příjemců dotací",
+          "url": "https://szif.gov.cz/cs/seznam-prijemcu-dotaci/"
+        }
+      ],
+      "checked_on": "2026-11-19",
+      "publication_tier": "DEMO – zdrojově doložené dílčí zjištění; před veřejným spuštěním opět ověřit",
+      "evidence_type": "Oficiální zdroj / vyjádření společnosti",
+      "company": "AGROFERT, a.s.",
+      "company_id": "26185610",
+      "document_ids": [
+        "SZIF příjemci podle IČO"
+      ],
+      "source_count": 1,
+      "review_state": "pracovni",
+      "display_checked_at": "2026-11-19",
+      "warning": "Procesní stav ověřte v primárním zdroji; jde o pracovní evidenci."
+    },
+    {
+      "id": "PC-2026-024",
+      "title": "Chemické firmy Agrofertu: dopady cen energií a regulace vyžadují model",
+      "category": "Peníze a vliv",
+      "topic": "Průmysl",
+      "date": "2026-11-19",
+      "status": "Doložené působení firem",
+      "emphasis": "standard",
+      "excerpt": "Agrofert zveřejňuje mezi svými společnostmi v chemickém průmyslu mimo jiné Lovochemii a další firmy.",
+      "fact": "Doloženo je zařazení firem do odvětví a skupinová souvislost, nikoli jejich finanční výhoda ze změn regulace.",
+      "analysis": "Přímý dopad emisních a energetických změn by vyžadoval konkrétní spotřebu, produkci a náklady v časových řadách.",
+      "uncertainty": "Bez podnikových a regulačních dat není možné vyčíslit změnu zisku nebo úsporu.",
+      "sources": [
+        {
+          "label": "Agrofert – chemické společnosti",
+          "url": "https://www.agrofert.cz/chemie/spolecnosti-z-oboru"
+        },
+        {
+          "label": "MMR – přehled vazeb",
+          "url": "https://www.mmr.gov.cz/getmedia/715b3fb2-9d1a-4aed-8ccf-8c9d4c793621/MMR-72826-2026-31-ze-dne-14-10-2026.pdf.aspx?ext=.pdf"
+        }
+      ],
+      "checked_on": "2026-11-19",
+      "publication_tier": "DEMO – zdrojově doložené dílčí zjištění; před veřejným spuštěním opět ověřit",
+      "evidence_type": "Oficiální zdroj / vyjádření společnosti",
+      "company": "Lovochemie, a.s.",
+      "company_id": "49100262",
+      "document_ids": [],
+      "source_count": 2,
+      "review_state": "pracovni",
+      "display_checked_at": "2026-11-19",
+      "warning": "Procesní stav ověřte v primárním zdroji; jde o pracovní evidenci."
+    },
+    {
+      "id": "PC-2026-025",
+      "title": "Evidence skutečných majitelů není od prosince 2025 veřejně přístupná",
+      "category": "Peníze a vliv",
+      "topic": "Vlastnictví",
+      "date": "2026-11-19",
+      "status": "Omezený veřejný přístup",
+      "emphasis": "standard",
+      "excerpt": "Oficiální nápověda evidence upozorňuje, že zápisy nejsou od prosince 2025 nepřihlášeným uživatelům veřejně dostupné.",
+      "fact": "Omezení ověřitelnosti skutečného majitele z veřejných rejstříků je objektivní limit projektu.",
+      "analysis": "Rozlišujeme vlastnictví deklarované společností, historické státní seznamy a aktuální ověřený stav; žádný z těchto zdrojů automaticky nenahrazuje ostatní.",
+      "uncertainty": "Aktuální skuteční majitelé všech firem nejsou nezávisle přezkoumáni.",
+      "sources": [
+        {
+          "label": "Ministerstvo spravedlnosti – evidence skutečných majitelů, nápověda",
+          "url": "https://esm.justice.cz/ias/issm/napoveda"
+        },
+        {
+          "label": "Ministerstvo spravedlnosti – obchodní rejstřík",
+          "url": "https://www.or.justice.cz/ias/ui/rejstrik"
+        }
+      ],
+      "checked_on": "2026-11-19",
+      "publication_tier": "DEMO – zdrojově doložené dílčí zjištění; před veřejným spuštěním opět ověřit",
+      "evidence_type": "Oficiální zdroj / vyjádření společnosti",
+      "company": "SynBiol, a.s.",
+      "company_id": "26014343",
+      "document_ids": [],
+      "source_count": 2,
+      "review_state": "pracovni",
+      "display_checked_at": "2026-11-19",
+      "warning": "Procesní stav ověřte v primárním zdroji; jde o pracovní evidenci."
+    },
+    {
+      "id": "PC-2026-025B",
+      "title": "ISCARE: smluvní hodnota 1,65 mil. Kč není vyplacenou dotací",
+      "category": "Peníze a vliv",
+      "topic": "Zdravotnictví",
+      "date": "2026-05-04",
+      "status": "Zveřejněná smluvní hodnota",
+      "emphasis": "standard",
+      "company": "ISCARE a.s.",
+      "company_id": "61858366",
+      "excerpt": "Registr smluv uvádí dodatek zveřejněný 4. 5. 2026 s hodnotou 1 650 000 Kč bez DPH. Předmět odkazuje na příspěvek na stravování studentů; samotná zapsaná hodnota neprokazuje platbu ze státního rozpočtu ve prospěch ISCARE.",
+      "fact": "Registr smluv v seznamu smluv s ISCARE (IČO 61858366) uvádí Fakultní nemocnici Královské Vinohrady, dodatek č. 1 ke smlouvě o spolupráci a hodnotu 1 650 000 Kč bez DPH.",
+      "analysis": "Směr finančního plnění a skutečné úhrady musí vycházet z textu smlouvy a dokladů o platbě. Částku nelze přičíst ke státní podpoře pro ISCARE.",
+      "uncertainty": "Neověřen bankovní převod, skutečná úhrada ani úplná ekonomická bilance smlouvy.",
+      "evidence_type": "Hodnota zveřejněné smlouvy – NE platba",
+      "checked_on": "2026-11-19",
+      "sources": [
+        {
+          "label": "Registr smluv – ISCARE (IČO 61858366)",
+          "url": "https://smlouvy.gov.cz/vyhledavani?party_idnum=61858366"
+        },
+        {
+          "label": "Detail dodatku smlouvy",
+          "url": "https://smlouvy.gov.cz/smlouva/37824769"
+        }
+      ],
+      "publication_tier": "DEMO – nepublikováno produkčně",
+      "party": "",
+      "institution": "",
+      "document_ids": [],
+      "source_count": 2,
+      "review_state": "pracovni",
+      "display_checked_at": "2026-11-19",
+      "warning": "Procesní stav ověřte v primárním zdroji; jde o pracovní evidenci."
+    },
+    {
+      "id": "PC-2026-026",
+      "title": "ISCARE: smlouva v registru s hodnotou 9 mil. Kč z roku 2023",
+      "category": "Peníze a vliv",
+      "topic": "Zdravotnictví",
+      "date": "2023-11-08",
+      "status": "Historická smluvní hodnota",
+      "emphasis": "standard",
+      "company": "ISCARE a.s.",
+      "company_id": "61858366",
+      "excerpt": "V registru smluv se nachází smlouva Všeobecné fakultní nemocnice o péči o pacienty s cévními komplikacemi, zveřejněná 8. 11. 2023, s evidovanou hodnotou 9 000 000 Kč bez DPH. Nejde o nový vládní výdaj roku 2026.",
+      "fact": "Veřejný registr smluv zobrazuje smluvní vztah, zveřejnění 8. 11. 2023 a evidovanou hodnotu 9 mil. Kč.",
+      "analysis": "Slouží jako historická základna smluvních vztahů soukromého poskytovatele s veřejnou nemocnicí; neprokazuje skutečně uhrazenou sumu ani vazbu na rozhodnutí současné vlády.",
+      "uncertainty": "Není doložen skutečný objem odebrané péče, směr a realizace všech plateb.",
+      "evidence_type": "Historická smluvní hodnota – NE platba",
+      "checked_on": "2026-11-19",
+      "sources": [
+        {
+          "label": "Registr smluv – detail smlouvy",
+          "url": "https://smlouvy.gov.cz/smlouva/26409939"
+        },
+        {
+          "label": "Registr smluv – vyhledání dle IČO",
+          "url": "https://smlouvy.gov.cz/vyhledavani?party_idnum=61858366"
+        }
+      ],
+      "publication_tier": "DEMO – nepublikováno produkčně",
+      "party": "",
+      "institution": "",
+      "document_ids": [],
+      "source_count": 2,
+      "review_state": "pracovni",
+      "display_checked_at": "2026-11-19",
+      "warning": "Procesní stav ověřte v primárním zdroji; jde o pracovní evidenci."
+    },
+    {
+      "id": "PC-2026-027",
+      "title": "MZe: SZIF obnovil administraci žádostí skupiny Agrofert v květnu 2026",
+      "category": "Peníze a vliv",
+      "topic": "Zemědělství",
+      "date": "2026-06-30",
+      "status": "Stanovisko ministerstva",
+      "emphasis": "attention",
+      "company": "AGROFERT, a.s.",
+      "company_id": "26185610",
+      "excerpt": "Ministerstvo zemědělství ve zveřejněné odpovědi podle zákona 106/1999 Sb. uvedlo, že administrace žádostí firem Agrofertu byla obnovena 9. května 2026 po právním posouzení změny struktury k 20. únoru 2026. Jde o postup úřadu, nikoli doklad výplaty konkrétní dotace.",
+      "fact": "MZe uvádí data 9. 12. 2025 (pozastavení), 20. 2. 2026 (změna), 9. 5. 2026 (obnovení administrace) a informování DG AGRI.",
+      "analysis": "Posouzení SZIF a průběžný postoj evropských orgánů je nutno dokumentovat odděleně. Změna způsobilosti podle stanoviska úřadu sama nezaručuje, že je pravomocně rozhodnutý celý spor o střet zájmů.",
+      "uncertainty": "Neznáme z tohoto dokumentu seznam konkrétních vyplacených podpor, částky ani konečné právní rozhodnutí ve všech řízeních.",
+      "evidence_type": "Stanovisko úřadu – NE platba",
+      "checked_on": "2026-11-19",
+      "sources": [
+        {
+          "label": "MZe – odpovědi podle zákona č. 106, červen 2026",
+          "url": "https://mze.gov.cz/public/portal/mze/ministerstvo-zemedelstvi/povinne-zverejnovane-informace/informace-podle-zakona-c-106-1999-sb/poskytnute-informace/poskytnute-informace-na-zadosti-o-poskytnuti-informace-podle-zakona-c-106-1999-sb-za-mesic-cerven-2026"
+        }
+      ],
+      "publication_tier": "DEMO – nepublikováno produkčně",
+      "party": "",
+      "institution": "",
+      "document_ids": [],
+      "source_count": 1,
+      "review_state": "pracovni",
+      "display_checked_at": "2026-11-19",
+      "warning": "Procesní stav ověřte v primárním zdroji; jde o pracovní evidenci."
+    },
+    {
+      "id": "PC-2026-028",
+      "title": "SZIF publikuje vyplacené dotace podle příjemců; jednotlivé firmy je nutné spárovat přes IČO",
+      "category": "Peníze a vliv",
+      "topic": "Zemědělství",
+      "date": "2026-11-19",
+      "status": "Identifikovaný primární datový zdroj",
+      "emphasis": "standard",
+      "excerpt": "SZIF poskytuje otevřená data o příjemcích dotací. Od fiskálního roku 2022 obsahují CSV soubory IČO a další údaje pro přesné přiřazení k jednotlivým firmám; záporné hodnoty jsou vratky.",
+      "fact": "SZIF uvádí, že seznam zahrnuje skutečně vyplacené dotace z EU a národních zdrojů a že otevřené CSV umožňuje párování podle IČO.",
+      "analysis": "Každou částku je nutné doložit rokem, fiskálním obdobím, dotačním opatřením, zdrojem financování a případnými opravami. Skupinové sumy nelze tvořit bez kontroly propojených IČO a duplicit.",
+      "uncertainty": "Konkrétní CSV ještě nejsou stažena a normalizována do této webové verze; žádné nové individuální částky proto nezveřejňujeme.",
+      "evidence_type": "Metodika primárních dat – zatím bez vyčíslení",
+      "checked_on": "2026-11-19",
+      "sources": [
+        {
+          "label": "SZIF – příjemci dotací EU",
+          "url": "https://szif-novy.gov.cz/seznam-prijemcu-dotaci-z-fondu-eu"
+        },
+        {
+          "label": "SZIF – příjemci národních dotací",
+          "url": "https://szif-novy.gov.cz/seznam-prijemcu-dotaci-z-narodnich-zdroju"
+        }
+      ],
+      "publication_tier": "DEMO – nepublikováno produkčně",
+      "party": "",
+      "institution": "",
+      "document_ids": [],
+      "source_count": 2,
+      "review_state": "pracovni",
+      "display_checked_at": "2026-11-19",
+      "warning": "Procesní stav ověřte v primárním zdroji; jde o pracovní evidenci."
+    },
+    {
+      "id": "PC-2026-029",
+      "title": "Novela střetu zájmů: tisk 221 může změnit pravidla pro zakázky a dotace",
+      "category": "Co se chystá",
+      "topic": "Střet zájmů",
+      "date": "2026-06-08",
+      "status": "Projednávání návrhu",
+      "emphasis": "attention",
+      "excerpt": "Čtyři koaliční poslanci předložili novelu zákona o střetu zájmů (tisk 221). Návrh mění rozsah omezení dotací, investičních pobídek a veřejných zakázek pro společnosti propojené s veřejnými funkcionáři. Vláda zaujala neutrální stanovisko.",
+      "fact": "Podle oficiální historie tisku 221 byl návrh předložen 8. 6. 2026; vláda zaslala 30. 6. neutrální stanovisko. Návrh mění mj. zákony č. 159/2006, 134/2016, 252/1997 a 256/2000 Sb.",
+      "analysis": "Důležité je srovnání současných § 4b a 4c se zamýšlenou úpravou, definice skutečného majitele, určení příslušného úřadu, přechodná ustanovení a slučitelnost s pravidly EU. Relevantní mohou být Agrofert a další společnosti, jen pokud jsou splněny příslušné právní podmínky. Návrh není automaticky výhodou ani důkazem protiprávnosti.",
+      "uncertainty": "Není zde potvrzen výsledek prvního čtení ani konečné znění. Není doložen konkrétní nově získaný finanční prospěch. Je nutné porovnat další změny textu a stav v PSP.",
+      "evidence_type": "Sněmovní tisk a odůvodnění; stanovisko vlády",
+      "checked_on": "2026-11-19",
+      "party": "ANO, SPD, Motoristé sobě (předkladatelé)",
+      "institution": "Poslanecká sněmovna",
+      "document_ids": [
+        "PSP 10. období: 221/0",
+        "221/1 stanovisko vlády",
+        "OVA 482/26"
+      ],
+      "company": "AGROFERT, a.s.",
+      "company_id": "26185610",
+      "publication_tier": "PRACOVNÍ – právní obsah k druhé kontrole",
+      "sources": [
+        {
+          "label": "PSP – historie sněmovního tisku 221",
+          "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=221"
+        },
+        {
+          "label": "PSP – tisk 221/0",
+          "url": "https://www.psp.cz/sqw/text/tiskt.sqw?CT=221&CT1=0&O=10"
+        },
+        {
+          "label": "e-Sbírka – dosavadní zákon 159/2006 Sb.",
+          "url": "https://e-sbirka.gov.cz/sb/2006/159"
+        },
+        {
+          "label": "Transparency International – kritika návrhu",
+          "url": "https://www.transparency.cz/vladni-poslanci-chteji-pomoci-premieru-babisovi-novelou-zakona-o-stretu-zajmu-jedna-se-o-frontalni-utok-na-protikorupcni-legislativu/"
+        }
+      ],
+      "source_count": 4,
+      "review_state": "pracovni",
+      "display_checked_at": "2026-11-19",
+      "warning": "Procesní stav ověřte v primárním zdroji; jde o pracovní evidenci."
+    },
+    {
+      "id": "PC-2026-030",
+      "title": "Novela trestního řádu: omezení pokynů odvolacích soudů a souvislost s Čapím hnízdem",
+      "category": "Co se chystá",
+      "topic": "Justice",
+      "date": "2026-10-26",
+      "status": "Návrh schválený vládou",
+      "emphasis": "attention",
+      "excerpt": "Vláda 26. 10. 2026 schválila návrh ministra spravedlnosti. Jedním z opatření má být výslovné omezení pokynů odvolacího soudu k hodnocení důkazů soudem prvního stupně. Novela bývá spojována s řízením Čapí hnízdo; konkrétní právní dopad je sporný.",
+      "fact": "Vláda uvedla novelu trestního řádu mezi schválenými materiály 26. 10. 2026. Ministr Tejc na tiskové konferenci popsal záměr změny. ČTK zveřejnila navrhovanou formulaci omezení pokynů o skutkových zjištěních.",
+      "analysis": "Ministerstvo argumentuje ochranou nezávislosti rozhodování nalézacího soudu a modernizací trestního procesu. Kritici upozorňují na možný vliv na probíhající trestní řízení. Přímý dopad vyžaduje znalost konečného znění, účinnosti, přechodných ustanovení a rozhodnutí soudů.",
+      "uncertainty": "Není ověřeno, zda změna dopadne na konkrétní fázi kauzy Čapí hnízdo; nelze tvrdit, že novela automaticky ruší rozhodnutí či zajišťuje beztrestnost. V aktuálním exportu neuvádíme nepotvrzené číslo sněmovního tisku.",
+      "evidence_type": "Schválení návrhu vládou; ministerská argumentace; právní otázka bez konečného závěru",
+      "checked_on": "2026-11-19",
+      "party": "Vláda ČR",
+      "institution": "Ministerstvo spravedlnosti; vláda",
+      "document_ids": [
+        "Vláda: jednání 26. 10. 2026",
+        "Novelizační předpis 141/1961 Sb."
+      ],
+      "company": "",
+      "company_id": "",
+      "publication_tier": "PRACOVNÍ – právní obsah k druhé kontrole",
+      "sources": [
+        {
+          "label": "Vláda – výsledky jednání 26. 10. 2026",
+          "url": "https://vlada.gov.cz/cz/media-centrum/aktualne/vysledky-jednani-vlady-26--rijna-2026-229527/"
+        },
+        {
+          "label": "Vláda – tisková konference ministra Tejce",
+          "url": "https://vlada.gov.cz/vanoce/cz/media-centrum/tiskove-konference/tiskova-konference-po-jednani-vlady--26--rijna-2026-229549/"
+        },
+        {
+          "label": "Ministerstvo spravedlnosti – tisková zpráva 26. 10. 2026",
+          "url": "https://msp.gov.cz/web/msp/tiskove-zpravy/-/clanek/novela-trestn%C3%ADho-%C5%99%C3%A1du-p%C5%99in%C3%A1%C5%A1%C3%AD-modernizaci-trestn%C3%ADho-%C5%99%C3%ADzen%C3%AD-posiluje-ochranu-oznamovatel%C5%AF-trestn%C3%A9-%C4%8Dinnosti-a-zvy%C5%A1uje-efektivitu-justice"
+        },
+        {
+          "label": "Česká justice – rozbor navrhovaného textu",
+          "url": "https://www.ceska-justice.cz/2026/10/novela-trestniho-radu-odvolaci-soudy/"
+        }
+      ],
+      "source_count": 4,
+      "review_state": "pracovni",
+      "display_checked_at": "2026-11-19",
+      "warning": "Procesní stav ověřte v primárním zdroji; jde o pracovní evidenci."
+    },
+    {
+      "id": "PC-2026-031",
+      "title": "Čapí hnízdo: soudní kauzu je třeba oddělit od přípravy zákona",
+      "category": "Peníze a vliv",
+      "topic": "Justice",
+      "date": "2026-08-31",
+      "status": "Soudní řízení – historický kontext",
+      "emphasis": "standard",
+      "excerpt": "Vrchní soud v Praze 31. 8. 2026 potvrdil odsouzení Jany Nagyové v souvislosti s dotační kauzou. Řízení vůči Andreji Babišovi je podle dostupných zpráv přerušené kvůli poslanecké imunitě. Jde o samostatný soudní případ, nikoli důkaz účelu připravované novely.",
+      "fact": "ČTK dne 31. 8. 2026 informovala o rozhodnutí vrchního soudu ve věci Jany Nagyové a o pozastavení řízení vůči Babišovi po rozhodnutí Sněmovny o nevydání ke stíhání.",
+      "analysis": "Tento právní kontext je vhodné propojit na návrh trestního řádu. Skutečný procesní dopad změny by posuzovaly soudy v příslušném řízení.",
+      "uncertainty": "Případné následné opravné prostředky a jejich aktuální procesní stav je potřeba ověřit před zveřejněním. Nelze přenášet závěry z jedné obžalované osoby automaticky na druhou.",
+      "evidence_type": "Agenturní zpráva o soudním rozhodnutí; soudní dokument nebyl získán",
+      "checked_on": "2026-11-19",
+      "party": "",
+      "institution": "Vrchní soud v Praze",
+      "document_ids": [
+        "Soudní rozhodnutí 31. 8. 2026 – spisová značka k dohledání"
+      ],
+      "company": "",
+      "company_id": "",
+      "publication_tier": "PRACOVNÍ – právní obsah k druhé kontrole",
+      "sources": [
+        {
+          "label": "ČTK / České noviny – rozhodnutí o Janě Nagyové 31. 8. 2026",
+          "url": "https://www.ceskenoviny.cz/zpravy/soud-zacal-projednavat-odvolani-nagyove-v-kauze-capi-hnizdo/2867860"
+        }
+      ],
+      "source_count": 1,
+      "review_state": "pracovni",
+      "display_checked_at": "2026-11-19",
+      "warning": "Procesní stav ověřte v primárním zdroji; jde o pracovní evidenci."
+    },
+    {
+      "id": "PC-2026-032",
+      "title": "EU přerušila refundaci přibližně 77 mil. Kč spojených s Agrofertem",
+      "category": "Peníze a vliv",
+      "topic": "Dotace, refundace a vymáhání",
+      "date": "2026-09-07",
+      "status": "Dočasně přerušená refundace",
+      "emphasis": "yellow",
+      "excerpt": "SZIF oznámil přerušení lhůty pro proplacení 3,18 milionu eur z výkazu za 2. čtvrtletí 2026. Zatím nejde o konečné vyloučení z evropského financování.",
+      "fact": "Podle SZIF se opatření vztahuje k vykázaným výdajům souvisejícím s Agrofertem. SZIF ve své následné analýze uvádí dva investiční projekty a převahu neprojektových podpor.",
+      "analysis": "Vystavuje české veřejné finance nejistotě ohledně evropské refundace, nikoli automaticky prokázané konečné škodě. Pro sledování stát–EU je nutné vyžadovat rozhodnutí, výsledek přezkumu a případnou finanční opravu.",
+      "uncertainty": "Není doložen konečný výsledek řízení EK ani přiřazení celé sumy k jednotlivým příjemcům a výplatám.",
+      "sources": [
+        {
+          "label": "SZIF – analýza přerušení refundace",
+          "url": "https://szif-novy.gov.cz/szif-zverejnuje-vysledky-analyzy-pozastavenych-plateb-a-dalsi-postup-vuci-evropske-komisi"
+        },
+        {
+          "label": "ČT24 – procesní povaha opatření",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/evropska-komise-docasne-pozastavila-proplaceni-casti-dotaci-firmam-agrofertu-377350"
+        }
+      ],
+      "checked_on": "2026-11-19",
+      "publication_tier": "PRACOVNÍ – zdrojovaná verze, před veřejným schválením",
+      "evidence_type": "Primární tisková zpráva nebo úřední odpověď; u soudního stavu mediální zpráva",
+      "party": "",
+      "institution": "",
+      "document_ids": [],
+      "company": "AGROFERT, a.s.",
+      "company_id": "26185610",
+      "source_count": 2,
+      "review_state": "pracovni",
+      "display_checked_at": "2026-11-19",
+      "warning": "Procesní stav ověřte v primárním zdroji; jde o pracovní evidenci."
+    },
+    {
+      "id": "PC-2026-033",
+      "title": "PGRLF žaluje 28 podniků Agrofertu o vrácení podpor za 22 mil. Kč",
+      "category": "Peníze a vliv",
+      "topic": "Dotace, refundace a vymáhání",
+      "date": "2026-07-20",
+      "status": "Soudní vymáhání – žaloby podány",
+      "emphasis": "yellow",
+      "excerpt": "PGRLF podal žaloby proti 28 podnikům historicky spojeným s Agrofertem, žádá souhrnně 22 mil. Kč za podpory z let 2017–2021.",
+      "fact": "PGRLF výslovně potvrdil předchozí výzvy k dobrovolnému vrácení a následné žaloby.",
+      "analysis": "Jedná se o soudně uplatňovaný nárok; nepřičítat ho k 77 mil. Kč přerušené refundace jako jeden souvislý dluh. Jde o jiné období a odlišný typ podpory a řízení.",
+      "uncertainty": "Stav jednotlivých žalob, pravomocná rozhodnutí, odpor či odvolání, uhrazené částky a soudní náklady nebyly souhrnně potvrzeny.",
+      "sources": [
+        {
+          "label": "PGRLF – oficiální oznámení z 20. 7. 2026",
+          "url": "https://www.pgrlf.cz/2026/07/20/pgrlf-pristoupil-k-soudnimu-vymahani-podpory-u-28-spolecnosti-z-koncernu-agrofert/"
+        }
+      ],
+      "checked_on": "2026-11-19",
+      "publication_tier": "PRACOVNÍ – zdrojovaná verze, před veřejným schválením",
+      "evidence_type": "Primární tisková zpráva nebo úřední odpověď; u soudního stavu mediální zpráva",
+      "party": "",
+      "institution": "",
+      "document_ids": [],
+      "company": "AGROFERT, a.s.",
+      "company_id": "26185610",
+      "source_count": 1,
+      "review_state": "pracovni",
+      "display_checked_at": "2026-11-19",
+      "warning": "Procesní stav ověřte v primárním zdroji; jde o pracovní evidenci."
+    },
+    {
+      "id": "PC-2026-034",
+      "title": "První platební rozkazy v kauzách PGRLF – skutečné vrácení zatím neprokázáno",
+      "category": "Peníze a vliv",
+      "topic": "Dotace, refundace a vymáhání",
+      "date": "2026-09-01",
+      "status": "Nepravomocný/procesní soudní krok – ověřit",
+      "emphasis": "standard",
+      "excerpt": "ČT24 informovala o vydání platebních rozkazů u tří podniků, mj. ZEOS Brnířov (225 450 Kč). Samotný platební rozkaz nemusí být pravomocný.",
+      "fact": "Mediální reportáž uvádí první platební rozkazy v části kauz PGRLF.",
+      "analysis": "Pro finální výsledek musí následovat kontrola doručení, případného odporu, právní moci a skutečného zaplacení.",
+      "uncertainty": "Přesné datum vydání každého příkazu, zbývající částky a procesní stav nejsou doloženy původními soudními spisy.",
+      "sources": [
+        {
+          "label": "ČT24 – první platební rozkazy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/soudy-zacinaji-rozhodovat-o-zalobach-rolnickeho-fondu-na-firmy-z-agrofertu-376971"
+        }
+      ],
+      "checked_on": "2026-11-19",
+      "publication_tier": "PRACOVNÍ – zdrojovaná verze, před veřejným schválením",
+      "evidence_type": "Primární tisková zpráva nebo úřední odpověď; u soudního stavu mediální zpráva",
+      "party": "",
+      "institution": "",
+      "document_ids": [],
+      "company": "AGROFERT, a.s.",
+      "company_id": "26185610",
+      "source_count": 1,
+      "review_state": "pracovni",
+      "display_checked_at": "2026-11-19",
+      "warning": "Procesní stav ověřte v primárním zdroji; jde o pracovní evidenci."
+    },
+    {
+      "id": "PC-2026-035",
+      "title": "SZIF v lednu 2026 sdělil, že ještě nezahájil správní řízení o vrácení podpor",
+      "category": "Peníze a vliv",
+      "topic": "Dotace, refundace a vymáhání",
+      "date": "2026-01-06",
+      "status": "Historický stav – nikoli současný výsledek",
+      "emphasis": "standard",
+      "excerpt": "V odpovědi podle zákona 106/1999 Sb. ze 6. ledna 2026 SZIF uvedl, že tehdy žádné řízení o vrácení dotací Agrofertu nezahájil.",
+      "fact": "SZIF zároveň odmítl uvést obecnou celkovou částku vymáhaných podpor a odkázal na individuální řízení.",
+      "analysis": "Stav ze začátku roku slouží k porovnání s pozdějším postupem, nikoli jako důkaz, že SZIF nezačal jednat ani později.",
+      "uncertainty": "K 19. 11. 2026 je třeba novější úřední odpovědí potvrdit počet řízení, uplatněné nároky, právní moc a inkaso.",
+      "sources": [
+        {
+          "label": "SZIF – odpověď z 6. 1. 2026",
+          "url": "https://szif.gov.cz/cs/CmDocument?rid=%2Fapa_anon%2Fcs%2Fdokumenty_ke_stazeni%2Fsystemova_navigace%2Finformace_a_aktuality%2Fzadosti_o_informace%2Fseznam_podanych_zadosti_o_informace%2F1736253839432%2F1754312610737%2F1770046025295.pdf"
+        }
+      ],
+      "checked_on": "2026-11-19",
+      "publication_tier": "PRACOVNÍ – zdrojovaná verze, před veřejným schválením",
+      "evidence_type": "Primární tisková zpráva nebo úřední odpověď; u soudního stavu mediální zpráva",
+      "party": "",
+      "institution": "",
+      "document_ids": [],
+      "company": "AGROFERT, a.s.",
+      "company_id": "26185610",
+      "source_count": 1,
+      "review_state": "pracovni",
+      "display_checked_at": "2026-11-19",
+      "warning": "Procesní stav ověřte v primárním zdroji; jde o pracovní evidenci."
+    },
+    {
+      "id": "PC-2026-036",
+      "title": "Komise v červenci proplatila jiný vykázaný soubor podpor včetně Agrofertu",
+      "category": "Peníze a vliv",
+      "topic": "Dotace, refundace a vymáhání",
+      "date": "2026-07-09",
+      "status": "Refundace potvrzena SZIF",
+      "emphasis": "standard",
+      "excerpt": "SZIF potvrdil proplacení všech způsobilých výdajů z květnového výkazu včetně výdajů některých společností Agrofertu.",
+      "fact": "Jde o jiný report plateb než zářijové přerušení proplacení výdajů za druhé čtvrtletí.",
+      "analysis": "Přehled musí uvádět také kladně uzavřená proplacení, aby nevyvolával nesprávný dojem, že EU neproplácí veškeré dotace skupiny.",
+      "uncertainty": "Nejsou zde doloženy individuální částky na jednotlivé společnosti.",
+      "sources": [
+        {
+          "label": "SZIF – zpráva o proplacení ze dne 9. 7. 2026",
+          "url": "https://szif-novy.gov.cz/evropska-komise-uznala-a-proplatila-vydaje-vykazane-ceskou-republikou-za-zemedelske-podpory-1"
+        }
+      ],
+      "checked_on": "2026-11-19",
+      "publication_tier": "PRACOVNÍ – zdrojovaná verze, před veřejným schválením",
+      "evidence_type": "Primární tisková zpráva nebo úřední odpověď; u soudního stavu mediální zpráva",
+      "party": "",
+      "institution": "",
+      "document_ids": [],
+      "company": "AGROFERT, a.s.",
+      "company_id": "26185610",
+      "source_count": 1,
+      "review_state": "pracovni",
+      "display_checked_at": "2026-11-19",
+      "warning": "Procesní stav ověřte v primárním zdroji; jde o pracovní evidenci."
+    },
+    {
+      "id": "PC-2026-037",
+      "title": "MZe: mezi doporučenými investičními žádostmi jsou i projekty Agrofertu",
+      "category": "Co se chystá",
+      "topic": "Zemědělské dotace",
+      "date": "2026-11-19",
+      "status": "Žádosti doporučeny, nikoliv vyplaceny",
+      "excerpt": "Ministerstvo zemědělství oznámilo doporučené žádosti o dotace; mezi projekty označilo i žadatele ze skupiny Agrofert. Schválení a vyplacení konkrétních prostředků je další procesní krok.",
+      "fact": "Ministerstvo zemědělství ve zprávě z 19. listopadu 2026 uvádí výběr doporučených žádostí. Pro investice do výroby potravin zmiňuje rámec 2,3 mld. Kč a pro mladé zemědělce 0,5 mld. Kč. Výslovně přiznává, že mezi doporučenými projekty jsou i společnosti z koncernu Agrofert.",
+      "analysis": "Sledovat konkrétní seznam doporučených žádostí a pozdější rozhodnutí podle IČO, dotačního titulu, přiznané výše a výplaty. Nezaměňovat celkovou alokaci programu s finančním příjmem Agrofertu. Jde o rozhodnutí/proces MZe a SZIF, nikoliv důkaz zvýhodnění.",
+      "uncertainty": "Konkrétní jména žadatelů, částky jejich žádostí, skutečná rozhodnutí o poskytnutí, případné výplaty, střet zájmů u jednotlivých případů.",
+      "evidence_type": "Oficiální ministerské oznámení; primární zdroj",
+      "document_ids": [
+        "MZe tisková zpráva 19. 11. 2026"
+      ],
+      "company": "Agrofert – společnosti ze skupiny",
+      "company_id": "",
+      "sources": [
+        {
+          "label": "MZe – doporučené žádosti 19. 11. 2026",
+          "url": "https://mze.gov.cz/public/portal/mze/tiskovy-servis/tiskove-zpravy/mladi-zemedelci-dostanou-0-5-miliardy-korun-na-investice-do-vyroby-potravin-pujdou-2-3-miliardy"
+        }
+      ],
+      "emphasis": "",
+      "review_state": "pracovni",
+      "display_checked_at": "2026-11-20 (nejpozději v původní sadě)",
+      "warning": "Procesní stav ověřte v primárním zdroji; jde o pracovní evidenci."
+    },
+    {
+      "id": "PC-2026-038",
+      "title": "MZe: mezi doporučenými žádostmi jsou také projekty podniků Agrofertu",
+      "category": "Co se chystá",
+      "topic": "Zemědělství",
+      "date": "2026-11-19",
+      "status": "Doporučené žádosti",
+      "emphasis": "attention",
+      "excerpt": "MZe oznámilo doporučení investičních žádostí v programu SZP. Celkových 2,3 mld. Kč se vztahuje k programu, nikoliv k dotacím pro Agrofert.",
+      "fact": "MZe zveřejnilo 19. listopadu 2026 seznam doporučených žádostí, mezi nimi projekty podniků Agrofertu.",
+      "analysis": "Doporučení není konečným rozhodnutím ani dokladem o výplatě.",
+      "uncertainty": "Konkrétní firmy, čísla rozhodnutí a skutečné vyplacené částky je třeba individuálně ověřit.",
+      "sources": [
+        {
+          "label": "Ministerstvo zemědělství – tisková zpráva 19. 11. 2026",
+          "url": "https://mze.gov.cz/public/portal/mze/tiskovy-servis/tiskove-zpravy/mladi-zemedelci-dostanou-0-5-miliardy-korun-na-investice-do-vyroby-potravin-pujdou-2-3-miliardy"
+        }
+      ],
+      "review_state": "pracovni",
+      "display_checked_at": "2026-11-27 (zdroj 19. 11.)",
+      "publication_tier": "pracovni",
+      "institution": "MZe / SZIF",
+      "party": "",
+      "company": "Agrofert – konkrétní žadatelé neurčeni",
+      "company_id": "",
+      "document_ids": []
+    }
+  ],
+  "companies": [
+    {
+      "id": "F-001",
+      "name": "AGROFERT, a.s.",
+      "ico": "26185610",
+      "group": "Agrofert",
+      "parent_id": "",
+      "focus": "Zemědělství, potravinářství, chemický průmysl; posuzovat pouze konkrétní programy a příjemce.",
+      "relationship_date": "2026-10-02",
+      "relationship_label": "Skupinová vazba uváděná MMR",
+      "relationship_status": "historický veřejný podklad, ne nezávislé potvrzení současného skutečného majitele",
+      "sources": [
+        {
+          "label": "MMR – skupinový seznam ke dni 2. 10. 2026",
+          "url": "https://www.mmr.gov.cz/getmedia/715b3fb2-9d1a-4aed-8ccf-8c9d4c793621/MMR-72826-2026-31-ze-dne-14-10-2026.pdf.aspx?ext=.pdf"
+        },
+        {
+          "label": "Ministerstvo spravedlnosti – veřejný rejstřík (ověřit podle IČO)",
+          "url": "https://www.or.justice.cz/ias/ui/rejstrik"
+        }
+      ],
+      "relationship_note": "Dokumenty k uvedenému datu, nikoli průkaz aktuálního skutečného majitele."
+    },
+    {
+      "id": "F-002",
+      "name": "Lovochemie, a.s.",
+      "ico": "49100262",
+      "group": "Agrofert",
+      "parent_id": "F-001",
+      "focus": "Chemie / hnojiva: energetické náklady, emisní regulace a investiční opatření.",
+      "relationship_date": "2026-10-02",
+      "relationship_label": "Skupinová vazba uváděná MMR",
+      "relationship_status": "historický veřejný podklad, ne nezávislé potvrzení současného skutečného majitele",
+      "sources": [
+        {
+          "label": "MMR – skupinový seznam ke dni 2. 10. 2026",
+          "url": "https://www.mmr.gov.cz/getmedia/715b3fb2-9d1a-4aed-8ccf-8c9d4c793621/MMR-72826-2026-31-ze-dne-14-10-2026.pdf.aspx?ext=.pdf"
+        },
+        {
+          "label": "Ministerstvo spravedlnosti – veřejný rejstřík (ověřit podle IČO)",
+          "url": "https://www.or.justice.cz/ias/ui/rejstrik"
+        }
+      ],
+      "relationship_note": "Dokumenty k uvedenému datu, nikoli průkaz aktuálního skutečného majitele."
+    },
+    {
+      "id": "F-003",
+      "name": "DEZA, a.s.",
+      "ico": "00011835",
+      "group": "Agrofert",
+      "parent_id": "F-001",
+      "focus": "Chemie: ceny energií, emisní náklady, průmyslové povolování.",
+      "relationship_date": "2026-10-02",
+      "relationship_label": "Skupinová vazba uváděná MMR",
+      "relationship_status": "historický veřejný podklad, ne nezávislé potvrzení současného skutečného majitele",
+      "sources": [
+        {
+          "label": "MMR – skupinový seznam ke dni 2. 10. 2026",
+          "url": "https://www.mmr.gov.cz/getmedia/715b3fb2-9d1a-4aed-8ccf-8c9d4c793621/MMR-72826-2026-31-ze-dne-14-10-2026.pdf.aspx?ext=.pdf"
+        },
+        {
+          "label": "Ministerstvo spravedlnosti – veřejný rejstřík (ověřit podle IČO)",
+          "url": "https://www.or.justice.cz/ias/ui/rejstrik"
+        }
+      ],
+      "relationship_note": "Dokumenty k uvedenému datu, nikoli průkaz aktuálního skutečného majitele."
+    },
+    {
+      "id": "F-004",
+      "name": "PRECHEZA a.s.",
+      "ico": "26872307",
+      "group": "Agrofert",
+      "parent_id": "F-001",
+      "focus": "Chemie: energetická a ekologická regulace.",
+      "relationship_date": "2026-10-02",
+      "relationship_label": "Skupinová vazba uváděná MMR",
+      "relationship_status": "historický veřejný podklad, ne nezávislé potvrzení současného skutečného majitele",
+      "sources": [
+        {
+          "label": "MMR – skupinový seznam ke dni 2. 10. 2026",
+          "url": "https://www.mmr.gov.cz/getmedia/715b3fb2-9d1a-4aed-8ccf-8c9d4c793621/MMR-72826-2026-31-ze-dne-14-10-2026.pdf.aspx?ext=.pdf"
+        },
+        {
+          "label": "Ministerstvo spravedlnosti – veřejný rejstřík (ověřit podle IČO)",
+          "url": "https://www.or.justice.cz/ias/ui/rejstrik"
+        }
+      ],
+      "relationship_note": "Dokumenty k uvedenému datu, nikoli průkaz aktuálního skutečného majitele."
+    },
+    {
+      "id": "F-005",
+      "name": "Kostelecké uzeniny a.s.",
+      "ico": "46900411",
+      "group": "Agrofert",
+      "parent_id": "F-001",
+      "focus": "Potravinářství: ověřovat konkrétní dotace na zpracování produkce.",
+      "relationship_date": "2026-10-02",
+      "relationship_label": "Skupinová vazba uváděná MMR",
+      "relationship_status": "historický veřejný podklad, ne nezávislé potvrzení současného skutečného majitele",
+      "sources": [
+        {
+          "label": "MMR – skupinový seznam ke dni 2. 10. 2026",
+          "url": "https://www.mmr.gov.cz/getmedia/715b3fb2-9d1a-4aed-8ccf-8c9d4c793621/MMR-72826-2026-31-ze-dne-14-10-2026.pdf.aspx?ext=.pdf"
+        },
+        {
+          "label": "Ministerstvo spravedlnosti – veřejný rejstřík (ověřit podle IČO)",
+          "url": "https://www.or.justice.cz/ias/ui/rejstrik"
+        }
+      ],
+      "relationship_note": "Dokumenty k uvedenému datu, nikoli průkaz aktuálního skutečného majitele."
+    },
+    {
+      "id": "F-006",
+      "name": "SynBiol, a.s.",
+      "ico": "26014343",
+      "group": "SynBiol",
+      "parent_id": "",
+      "focus": "Skupinová vazba na investiční holding; neplést s Agrofertem.",
+      "relationship_date": "2026-10-02",
+      "relationship_label": "Skupinová vazba uváděná MMR",
+      "relationship_status": "historický veřejný podklad, ne nezávislé potvrzení současného skutečného majitele",
+      "sources": [
+        {
+          "label": "MMR – skupinový seznam ke dni 2. 10. 2026",
+          "url": "https://www.mmr.gov.cz/getmedia/715b3fb2-9d1a-4aed-8ccf-8c9d4c793621/MMR-72826-2026-31-ze-dne-14-10-2026.pdf.aspx?ext=.pdf"
+        },
+        {
+          "label": "Ministerstvo spravedlnosti – veřejný rejstřík (ověřit podle IČO)",
+          "url": "https://www.or.justice.cz/ias/ui/rejstrik"
+        }
+      ],
+      "relationship_note": "Dokumenty k uvedenému datu, nikoli průkaz aktuálního skutečného majitele."
+    },
+    {
+      "id": "F-007",
+      "name": "Hartenberg Holding, s.r.o.",
+      "ico": "01801261",
+      "group": "SynBiol",
+      "parent_id": "F-006",
+      "focus": "Investiční holding; jeho vlastní web výslovně uvádí skutečné majitele.",
+      "relationship_date": "2026-10-02",
+      "relationship_label": "Skupinová vazba uváděná MMR",
+      "relationship_status": "historický veřejný podklad, ne nezávislé potvrzení současného skutečného majitele",
+      "sources": [
+        {
+          "label": "MMR – skupinový seznam ke dni 2. 10. 2026",
+          "url": "https://www.mmr.gov.cz/getmedia/715b3fb2-9d1a-4aed-8ccf-8c9d4c793621/MMR-72826-2026-31-ze-dne-14-10-2026.pdf.aspx?ext=.pdf"
+        },
+        {
+          "label": "Ministerstvo spravedlnosti – veřejný rejstřík (ověřit podle IČO)",
+          "url": "https://www.or.justice.cz/ias/ui/rejstrik"
+        },
+        {
+          "label": "Hartenberg – vlastní prohlášení o majitelích",
+          "url": "https://www.hartenbergcapital.com/about"
+        }
+      ],
+      "relationship_note": "Dokumenty k uvedenému datu, nikoli průkaz aktuálního skutečného majitele."
+    },
+    {
+      "id": "F-008",
+      "name": "FutureLife a.s.",
+      "ico": "02625067",
+      "group": "FutureLife",
+      "parent_id": "F-007",
+      "focus": "Zdravotnické investice, zejména reprodukční medicína; vazby posuzovat dle data.",
+      "relationship_date": "2026-10-02",
+      "relationship_label": "Skupinová vazba uváděná MMR",
+      "relationship_status": "historický veřejný podklad, ne nezávislé potvrzení současného skutečného majitele",
+      "sources": [
+        {
+          "label": "MMR – skupinový seznam ke dni 2. 10. 2026",
+          "url": "https://www.mmr.gov.cz/getmedia/715b3fb2-9d1a-4aed-8ccf-8c9d4c793621/MMR-72826-2026-31-ze-dne-14-10-2026.pdf.aspx?ext=.pdf"
+        },
+        {
+          "label": "Ministerstvo spravedlnosti – veřejný rejstřík (ověřit podle IČO)",
+          "url": "https://www.or.justice.cz/ias/ui/rejstrik"
+        }
+      ],
+      "relationship_note": "Dokumenty k uvedenému datu, nikoli průkaz aktuálního skutečného majitele."
+    },
+    {
+      "id": "F-009",
+      "name": "GENNET, s.r.o.",
+      "ico": "27080234",
+      "group": "FutureLife",
+      "parent_id": "F-008",
+      "focus": "Poskytování zdravotní péče; doložené smlouvy VZP, skutečné úhrady bez doložení.",
+      "relationship_date": "2026-10-02",
+      "relationship_label": "Skupinová vazba uváděná MMR",
+      "relationship_status": "historický veřejný podklad, ne nezávislé potvrzení současného skutečného majitele",
+      "sources": [
+        {
+          "label": "MMR – skupinový seznam ke dni 2. 10. 2026",
+          "url": "https://www.mmr.gov.cz/getmedia/715b3fb2-9d1a-4aed-8ccf-8c9d4c793621/MMR-72826-2026-31-ze-dne-14-10-2026.pdf.aspx?ext=.pdf"
+        },
+        {
+          "label": "Ministerstvo spravedlnosti – veřejný rejstřík (ověřit podle IČO)",
+          "url": "https://www.or.justice.cz/ias/ui/rejstrik"
+        },
+        {
+          "label": "VZP – GENNET",
+          "url": "https://www.vzp.cz/poskytovatele/smluvni-vztahy/smlouvy-s-poskytovateli-zdravotnich-sluzeb/27080234/54027000"
+        }
+      ],
+      "relationship_note": "Dokumenty k uvedenému datu, nikoli průkaz aktuálního skutečného majitele."
+    },
+    {
+      "id": "F-010",
+      "name": "Reprofit International s.r.o.",
+      "ico": "27677851",
+      "group": "FutureLife",
+      "parent_id": "F-008",
+      "focus": "Reprodukční medicína; připravovaná úprava přístupu k asistované reprodukci.",
+      "relationship_date": "2026-10-02",
+      "relationship_label": "Skupinová vazba uváděná MMR",
+      "relationship_status": "historický veřejný podklad, ne nezávislé potvrzení současného skutečného majitele",
+      "sources": [
+        {
+          "label": "MMR – skupinový seznam ke dni 2. 10. 2026",
+          "url": "https://www.mmr.gov.cz/getmedia/715b3fb2-9d1a-4aed-8ccf-8c9d4c793621/MMR-72826-2026-31-ze-dne-14-10-2026.pdf.aspx?ext=.pdf"
+        },
+        {
+          "label": "Ministerstvo spravedlnosti – veřejný rejstřík (ověřit podle IČO)",
+          "url": "https://www.or.justice.cz/ias/ui/rejstrik"
+        }
+      ],
+      "relationship_note": "Dokumenty k uvedenému datu, nikoli průkaz aktuálního skutečného majitele."
+    },
+    {
+      "id": "F-011",
+      "name": "ISCARE a.s.",
+      "ico": "61858366",
+      "group": "FutureLife",
+      "parent_id": "F-008",
+      "focus": "Poskytovatel zdravotních služeb; VZP eviduje jednotlivá zdravotnická zařízení a segmenty.",
+      "relationship_date": "2026-10-02",
+      "relationship_label": "Skupinová vazba uváděná MMR",
+      "relationship_status": "historický veřejný podklad, ne nezávislé potvrzení současného skutečného majitele",
+      "sources": [
+        {
+          "label": "MMR – skupinový seznam ke dni 2. 10. 2026",
+          "url": "https://www.mmr.gov.cz/getmedia/715b3fb2-9d1a-4aed-8ccf-8c9d4c793621/MMR-72826-2026-31-ze-dne-14-10-2026.pdf.aspx?ext=.pdf"
+        },
+        {
+          "label": "Ministerstvo spravedlnosti – veřejný rejstřík (ověřit podle IČO)",
+          "url": "https://www.or.justice.cz/ias/ui/rejstrik"
+        },
+        {
+          "label": "VZP – ISCARE, segment lůžková péče",
+          "url": "https://www.vzp.cz/poskytovatele/smluvni-vztahy/smlouvy-s-poskytovateli-zdravotnich-sluzeb/61858366/09628000"
+        }
+      ],
+      "relationship_note": "Dokumenty k uvedenému datu, nikoli průkaz aktuálního skutečného majitele."
+    },
+    {
+      "id": "F-012",
+      "name": "GENNET Lab s.r.o.",
+      "ico": "63072343",
+      "group": "FutureLife",
+      "parent_id": "F-009",
+      "focus": "Diagnostika; pro úhrady je nutné doložit konkrétní odbornost a výkon.",
+      "relationship_date": "2026-10-02",
+      "relationship_label": "Skupinová vazba uváděná MMR",
+      "relationship_status": "historický veřejný podklad, ne nezávislé potvrzení současného skutečného majitele",
+      "sources": [
+        {
+          "label": "MMR – skupinový seznam ke dni 2. 10. 2026",
+          "url": "https://www.mmr.gov.cz/getmedia/715b3fb2-9d1a-4aed-8ccf-8c9d4c793621/MMR-72826-2026-31-ze-dne-14-10-2026.pdf.aspx?ext=.pdf"
+        },
+        {
+          "label": "Ministerstvo spravedlnosti – veřejný rejstřík (ověřit podle IČO)",
+          "url": "https://www.or.justice.cz/ias/ui/rejstrik"
+        }
+      ],
+      "relationship_note": "Dokumenty k uvedenému datu, nikoli průkaz aktuálního skutečného majitele."
+    },
+    {
+      "id": "F-013",
+      "name": "VIDIA-DIAGNOSTIKA, spol. s r.o.",
+      "ico": "41194811",
+      "group": "FutureLife",
+      "parent_id": "F-008",
+      "focus": "Laboratorní diagnostika; nelze odvozovat objem plateb ze samotné existence firmy.",
+      "relationship_date": "2026-10-02",
+      "relationship_label": "Skupinová vazba uváděná MMR",
+      "relationship_status": "historický veřejný podklad, ne nezávislé potvrzení současného skutečného majitele",
+      "sources": [
+        {
+          "label": "MMR – skupinový seznam ke dni 2. 10. 2026",
+          "url": "https://www.mmr.gov.cz/getmedia/715b3fb2-9d1a-4aed-8ccf-8c9d4c793621/MMR-72826-2026-31-ze-dne-14-10-2026.pdf.aspx?ext=.pdf"
+        },
+        {
+          "label": "Ministerstvo spravedlnosti – veřejný rejstřík (ověřit podle IČO)",
+          "url": "https://www.or.justice.cz/ias/ui/rejstrik"
+        }
+      ],
+      "relationship_note": "Dokumenty k uvedenému datu, nikoli průkaz aktuálního skutečného majitele."
+    },
+    {
+      "id": "F-014",
+      "name": "Pro Diagnostika a.s.",
+      "ico": "07886454",
+      "group": "FutureLife",
+      "parent_id": "F-008",
+      "focus": "Diagnostické služby; ověřovat smlouvy, výkony a úhrady odděleně.",
+      "relationship_date": "2026-10-02",
+      "relationship_label": "Skupinová vazba uváděná MMR",
+      "relationship_status": "historický veřejný podklad, ne nezávislé potvrzení současného skutečného majitele",
+      "sources": [
+        {
+          "label": "MMR – skupinový seznam ke dni 2. 10. 2026",
+          "url": "https://www.mmr.gov.cz/getmedia/715b3fb2-9d1a-4aed-8ccf-8c9d4c793621/MMR-72826-2026-31-ze-dne-14-10-2026.pdf.aspx?ext=.pdf"
+        },
+        {
+          "label": "Ministerstvo spravedlnosti – veřejný rejstřík (ověřit podle IČO)",
+          "url": "https://www.or.justice.cz/ias/ui/rejstrik"
+        }
+      ],
+      "relationship_note": "Dokumenty k uvedenému datu, nikoli průkaz aktuálního skutečného majitele."
+    },
+    {
+      "id": "F-015",
+      "name": "PENAM, a.s.",
+      "ico": "46967851",
+      "group": "Agrofert",
+      "parent_id": "F-001",
+      "focus": "Potravinářství; investiční podpora a potravinářská politika.",
+      "relationship_date": "2026-10-02",
+      "relationship_label": "Skupinová vazba uváděná MMR",
+      "relationship_status": "historický veřejný podklad, ne nezávislé potvrzení současného skutečného majitele",
+      "sources": [
+        {
+          "label": "MMR – skupinový seznam ke dni 2. 10. 2026",
+          "url": "https://www.mmr.gov.cz/getmedia/715b3fb2-9d1a-4aed-8ccf-8c9d4c793621/MMR-72826-2026-31-ze-dne-14-10-2026.pdf.aspx?ext=.pdf"
+        },
+        {
+          "label": "Ministerstvo spravedlnosti – veřejný rejstřík (ověřit podle IČO)",
+          "url": "https://www.or.justice.cz/ias/ui/rejstrik"
+        }
+      ],
+      "relationship_note": "Dokumenty k uvedenému datu, nikoli průkaz aktuálního skutečného majitele."
+    },
+    {
+      "id": "F-016",
+      "name": "Mlékárna Hlinsko, a.s.",
+      "ico": "48169188",
+      "group": "Agrofert",
+      "parent_id": "F-001",
+      "focus": "Potravinářství; podporované investice a regulace.",
+      "relationship_date": "2026-10-02",
+      "relationship_label": "Skupinová vazba uváděná MMR",
+      "relationship_status": "historický veřejný podklad, ne nezávislé potvrzení současného skutečného majitele",
+      "sources": [
+        {
+          "label": "MMR – skupinový seznam ke dni 2. 10. 2026",
+          "url": "https://www.mmr.gov.cz/getmedia/715b3fb2-9d1a-4aed-8ccf-8c9d4c793621/MMR-72826-2026-31-ze-dne-14-10-2026.pdf.aspx?ext=.pdf"
+        },
+        {
+          "label": "Ministerstvo spravedlnosti – veřejný rejstřík (ověřit podle IČO)",
+          "url": "https://www.or.justice.cz/ias/ui/rejstrik"
+        }
+      ],
+      "relationship_note": "Dokumenty k uvedenému datu, nikoli průkaz aktuálního skutečného majitele."
+    },
+    {
+      "id": "F-017",
+      "name": "OLMA, a.s.",
+      "ico": "47675730",
+      "group": "Agrofert",
+      "parent_id": "F-001",
+      "focus": "Mlékárenství; dotace a potravinářská politika.",
+      "relationship_date": "2026-10-02",
+      "relationship_label": "Skupinová vazba uváděná MMR",
+      "relationship_status": "historický veřejný podklad, ne nezávislé potvrzení současného skutečného majitele",
+      "sources": [
+        {
+          "label": "MMR – skupinový seznam ke dni 2. 10. 2026",
+          "url": "https://www.mmr.gov.cz/getmedia/715b3fb2-9d1a-4aed-8ccf-8c9d4c793621/MMR-72826-2026-31-ze-dne-14-10-2026.pdf.aspx?ext=.pdf"
+        },
+        {
+          "label": "Ministerstvo spravedlnosti – veřejný rejstřík (ověřit podle IČO)",
+          "url": "https://www.or.justice.cz/ias/ui/rejstrik"
+        }
+      ],
+      "relationship_note": "Dokumenty k uvedenému datu, nikoli průkaz aktuálního skutečného majitele."
+    },
+    {
+      "id": "F-018",
+      "name": "PREOL, a.s.",
+      "ico": "26311208",
+      "group": "Agrofert",
+      "parent_id": "F-001",
+      "focus": "Biopaliva/oleje; vliv evropské a národní energetické politiky.",
+      "relationship_date": "2026-10-02",
+      "relationship_label": "Skupinová vazba uváděná MMR",
+      "relationship_status": "historický veřejný podklad, ne nezávislé potvrzení současného skutečného majitele",
+      "sources": [
+        {
+          "label": "MMR – skupinový seznam ke dni 2. 10. 2026",
+          "url": "https://www.mmr.gov.cz/getmedia/715b3fb2-9d1a-4aed-8ccf-8c9d4c793621/MMR-72826-2026-31-ze-dne-14-10-2026.pdf.aspx?ext=.pdf"
+        },
+        {
+          "label": "Ministerstvo spravedlnosti – veřejný rejstřík (ověřit podle IČO)",
+          "url": "https://www.or.justice.cz/ias/ui/rejstrik"
+        }
+      ],
+      "relationship_note": "Dokumenty k uvedenému datu, nikoli průkaz aktuálního skutečného majitele."
+    },
+    {
+      "id": "F-019",
+      "name": "IVF Clinic a.s.",
+      "ico": "29358914",
+      "group": "FutureLife",
+      "parent_id": "F-010",
+      "focus": "Reprodukční medicína; konkrétní legislativní dopad bude záviset na finálním zákonu.",
+      "relationship_date": "2026-10-02",
+      "relationship_label": "Skupinová vazba uváděná MMR",
+      "relationship_status": "historický veřejný podklad, ne nezávislé potvrzení současného skutečného majitele",
+      "sources": [
+        {
+          "label": "MMR – skupinový seznam ke dni 2. 10. 2026",
+          "url": "https://www.mmr.gov.cz/getmedia/715b3fb2-9d1a-4aed-8ccf-8c9d4c793621/MMR-72826-2026-31-ze-dne-14-10-2026.pdf.aspx?ext=.pdf"
+        },
+        {
+          "label": "Ministerstvo spravedlnosti – veřejný rejstřík (ověřit podle IČO)",
+          "url": "https://www.or.justice.cz/ias/ui/rejstrik"
+        }
+      ],
+      "relationship_note": "Dokumenty k uvedenému datu, nikoli průkaz aktuálního skutečného majitele."
+    },
+    {
+      "id": "F-020",
+      "name": "Dům zdraví spol. s r.o.",
+      "ico": "46973460",
+      "group": "FutureLife",
+      "parent_id": "F-008",
+      "focus": "Zdravotní péče: ověřovat úhradové a smluvní dokumenty.",
+      "relationship_date": "2026-10-02",
+      "relationship_label": "Skupinová vazba uváděná MMR",
+      "relationship_status": "historický veřejný podklad, ne nezávislé potvrzení současného skutečného majitele",
+      "sources": [
+        {
+          "label": "MMR – skupinový seznam ke dni 2. 10. 2026",
+          "url": "https://www.mmr.gov.cz/getmedia/715b3fb2-9d1a-4aed-8ccf-8c9d4c793621/MMR-72826-2026-31-ze-dne-14-10-2026.pdf.aspx?ext=.pdf"
+        },
+        {
+          "label": "Ministerstvo spravedlnosti – veřejný rejstřík (ověřit podle IČO)",
+          "url": "https://www.or.justice.cz/ias/ui/rejstrik"
+        }
+      ],
+      "relationship_note": "Dokumenty k uvedenému datu, nikoli průkaz aktuálního skutečného majitele."
+    }
+  ],
+  "ministries": [
+    {
+      "id": "MZE",
+      "name": "Ministerstvo zemědělství",
+      "area": "Zemědělské dotace, SZIF, PGRLF, pravidla podpory",
+      "stage": "Aktivní sledování",
+      "cases": [
+        "PC-2026-003",
+        "PC-2026-027",
+        "PC-2026-032",
+        "PC-2026-033",
+        "PC-2026-037"
+      ],
+      "next": "Zjistit doporučené vs. schválené projekty, konkrétní IČO a výplaty; kontrolovat žaloby PGRLF a stav refundací EU.",
+      "url": "https://mze.gov.cz/"
+    },
+    {
+      "id": "MZD",
+      "name": "Ministerstvo zdravotnictví",
+      "area": "Úhradové podmínky, asistovaná reprodukce, smlouvy a zdravotnické skupiny",
+      "stage": "Aktivní sledování",
+      "cases": [
+        "PC-2026-010",
+        "PC-2026-012",
+        "PC-2026-013",
+        "PC-2026-014",
+        "PC-2026-021"
+      ],
+      "next": "Doplnit legislativní stav reprodukční medicíny, úhradový dopad podle typu výkonu a výkazy skutečně uhrazené péče.",
+      "url": "https://mzd.gov.cz/"
+    },
+    {
+      "id": "MF",
+      "name": "Ministerstvo financí",
+      "area": "EET, daně, veřejné finance, rozpočtové dopady",
+      "stage": "Aktivní sledování",
+      "cases": [
+        "PC-2026-001",
+        "PC-2026-002",
+        "PC-2026-005"
+      ],
+      "next": "Oddělit přijetí a účinnost zákona; ověřovat rozpočtové odhady a jejich metodiku.",
+      "url": "https://mf.gov.cz/"
+    },
+    {
+      "id": "MSP",
+      "name": "Ministerstvo spravedlnosti",
+      "area": "Trestní řád, soudní řízení a zákon o střetu zájmů",
+      "stage": "Aktivní sledování",
+      "cases": [
+        "PC-2026-029",
+        "PC-2026-030",
+        "PC-2026-031"
+      ],
+      "next": "Ověřit přesné znění tisků, přechodná ustanovení a procesní použitelnost; nevyvozovat dopad na konkrétní kauzu bez rozhodnutí soudu.",
+      "url": "https://msp.gov.cz/"
+    },
+    {
+      "id": "MMR",
+      "name": "Ministerstvo pro místní rozvoj",
+      "area": "Evidence propojených společností, veřejné zakázky a fondy EU",
+      "stage": "Aktivní sledování",
+      "cases": [
+        "PC-2026-004",
+        "PC-2026-020",
+        "PC-2026-025"
+      ],
+      "next": "Aktualizovat vlastnické vazby ke dni rozhodnutí a rozlišit účetní příjem od podepsané smlouvy či předběžného rizika.",
+      "url": "https://mmr.gov.cz/"
+    }
+  ],
+  "legal_cases": [
+    {
+      "id": "LEG-221",
+      "name": "Novela zákona o střetu zájmů",
+      "type": "Poslanecký návrh",
+      "proposer": "Radek Vondráček, David Pražák, Marie Pošarová, Filip Turek",
+      "step": "8. 6. 2026 – podání; 30. 6. 2026 – neutrální stanovisko vlády; doloženo zařazení k 1. čtení",
+      "next": "Kontrolovat aktuální projednání tisku 221, znění a pozměňovací návrhy; § 4b/4c a předpisy o dotacích",
+      "link": "https://www.psp.cz/sqw/historie.sqw?o=10&t=221",
+      "item_id": "PC-2026-029",
+      "status": "Není ověřeno konečné přijetí"
+    },
+    {
+      "id": "LEG-TR",
+      "name": "Novela trestního řádu – odvolací soudy",
+      "type": "Vládní návrh",
+      "proposer": "Ministerstvo spravedlnosti / vláda ČR",
+      "step": "26. 10. 2026 – vláda schválila návrh změny trestního řádu",
+      "next": "Zjistit číslo odpovídajícího tisku v PSP, aktualizovat ustanovení a přechodná pravidla, sledovat hlasování a možné dopady na probíhající řízení",
+      "link": "https://vlada.gov.cz/cz/media-centrum/aktualne/vysledky-jednani-vlady-26--rijna-2026-229527/",
+      "item_id": "PC-2026-030",
+      "status": "Není ověřena účinnost ani konkrétní soudní dopad"
+    }
+  ],
+  "finance": [
+    {
+      "id": "FIN-001",
+      "company": "ISCARE a.s.",
+      "ico": "61858366",
+      "date": "2026-05-04",
+      "value_czk": 1650000,
+      "value_type": "Hodnota dodatku smlouvy",
+      "counterparty": "Fakultní nemocnice Královské Vinohrady",
+      "direction": "NEOVĚŘEN",
+      "paid": "NE",
+      "year_context": "2026",
+      "source": "https://smlouvy.gov.cz/smlouva/37824769",
+      "caution": "Není doklad o výplatě ISCARE, předmět příspěvek na stravování studentů"
+    },
+    {
+      "id": "FIN-002",
+      "company": "ISCARE a.s.",
+      "ico": "61858366",
+      "date": "2023-11-08",
+      "value_czk": 9000000,
+      "value_type": "Hodnota historické smlouvy",
+      "counterparty": "Všeobecná fakultní nemocnice v Praze",
+      "direction": "NEOVĚŘEN",
+      "paid": "NE",
+      "year_context": "2023 – před současnou vládou",
+      "source": "https://smlouvy.gov.cz/smlouva/26409939",
+      "caution": "Historická smlouva, není doložená platba ani finanční přínos 2026"
+    }
+  ],
+  "refund": [
+    {
+      "id": "EU-2026-01",
+      "instituce": "EK / SZIF",
+      "datum": "2026-09-07",
+      "polozka": "Výdaje 2. čtvrtletí 2026 – Agrofert",
+      "castka": 3180000,
+      "mena": "EUR",
+      "typ_castky": "přerušená refundace ČR od EK",
+      "procesni_stav": "dočasné přerušení lhůty, NE konečné vyloučení",
+      "prijemce": "souhrn Agrofert; jednotliví příjemci neověřeni",
+      "vyplaceno_prijemci": "SZIF vykázal již hrazené výdaje, jednotlivé výplaty zde nezjištěny",
+      "vymahano_czk": "NEZJIŠTĚNO",
+      "vraceno_czk": "NEZJIŠTĚNO",
+      "zdroj": "https://szif-novy.gov.cz/szif-zverejnuje-vysledky-analyzy-pozastavenych-plateb-a-dalsi-postup-vuci-evropske-komisi",
+      "aktualizace": "2026-11-19",
+      "dalsi_kontrola": "konečné vyjádření EK, doklady jednotlivých plateb a finanční opravy"
+    },
+    {
+      "id": "PGRLF-2026-01",
+      "instituce": "PGRLF / soudy",
+      "datum": "2026-07-20",
+      "polozka": "Žaloby na 28 společností – podpory 2017–2021",
+      "castka": 22000000,
+      "mena": "CZK",
+      "typ_castky": "soudně požadovaná vratka, NE skutečně inkasovaná",
+      "procesni_stav": "žaloby podány; u některých firem platební rozkaz, bez potvrzení celkové právní moci",
+      "prijemce": "28 společností Agrofertu, jednotlivé IČO zvlášť ověřit",
+      "vyplaceno_prijemci": "historická poskytnutá podpora",
+      "vymahano_czk": "22000000",
+      "vraceno_czk": "NEZJIŠTĚNO",
+      "zdroj": "https://www.pgrlf.cz/2026/07/20/pgrlf-pristoupil-k-soudnimu-vymahani-podpory-u-28-spolecnosti-z-koncernu-agrofert/",
+      "aktualizace": "2026-11-19",
+      "dalsi_kontrola": "souhrn soudu, jednotlivé spisy, odpor, pravomoc, skutečné vratky"
+    },
+    {
+      "id": "PGRLF-2026-02",
+      "instituce": "PGRLF / okresní soud",
+      "datum": "2026-09-01",
+      "polozka": "ZEOS Brnířov – platební rozkaz",
+      "castka": 225450,
+      "mena": "CZK",
+      "typ_castky": "platební rozkaz, NE prokázaná platba",
+      "procesni_stav": "vydaný platební rozkaz dle ČT, možnost odporu",
+      "prijemce": "ZEOS Brnířov",
+      "vyplaceno_prijemci": "historická podpora",
+      "vymahano_czk": "225450 (součást 22 mil., NESČÍTAT)",
+      "vraceno_czk": "NEZJIŠTĚNO",
+      "zdroj": "https://ct24.ceskatelevize.cz/clanek/domaci/soudy-zacinaji-rozhodovat-o-zalobach-rolnickeho-fondu-na-firmy-z-agrofertu-376971",
+      "aktualizace": "2026-11-19",
+      "dalsi_kontrola": "datum rozhodnutí, spis, odpor, právní moc, platba"
+    },
+    {
+      "id": "SZIF-2026-01",
+      "instituce": "SZIF",
+      "datum": "2026-01-06",
+      "polozka": "Odpověď 106/1999 k řízením o vrácení 2017–2021",
+      "castka": "",
+      "mena": "CZK",
+      "typ_castky": "bez vyčíslení",
+      "procesni_stav": "k 6. 1. 2026 nebylo zahájeno žádné řízení",
+      "prijemce": "Agrofert – jednotlivé společnosti",
+      "vyplaceno_prijemci": "historické dotace",
+      "vymahano_czk": "k datu odpovědi 0 správních řízení",
+      "vraceno_czk": "NEZJIŠTĚNO",
+      "zdroj": "https://szif.gov.cz/cs/CmDocument?rid=%2Fapa_anon%2Fcs%2Fdokumenty_ke_stazeni%2Fsystemova_navigace%2Finformace_a_aktuality%2Fzadosti_o_informace%2Fseznam_podanych_zadosti_o_informace%2F1736253839432%2F1754312610737%2F1770046025295.pdf",
+      "aktualizace": "2026-11-19",
+      "dalsi_kontrola": "získat aktuální seznam řízení a hodnoty z rozhodnutí"
+    },
+    {
+      "id": "EK-2026-02",
+      "instituce": "EK / SZIF",
+      "datum": "2026-07-09",
+      "polozka": "Proplacení květnového výkazu včetně Agrofertu",
+      "castka": "",
+      "mena": "CZK",
+      "typ_castky": "refundace potvrzena, výše na Agrofert nezjištěna",
+      "procesni_stav": "proplaceno dle SZIF",
+      "prijemce": "Agrofert – dotčené společnosti nespecifikovány",
+      "vyplaceno_prijemci": "ano v rámci vykázaných způsobilých výdajů",
+      "vymahano_czk": "NE",
+      "vraceno_czk": "NE",
+      "zdroj": "https://szif-novy.gov.cz/evropska-komise-uznala-a-proplatila-vydaje-vykazane-ceskou-republikou-za-zemedelske-podpory-1",
+      "aktualizace": "2026-11-19",
+      "dalsi_kontrola": "konkrétní seznam podniků a výše proplacení"
+    }
+  ],
+  "articles": [
+    {
+      "id": "PUB-001",
+      "slug": "motoriste-ct-cro",
+      "title": "Motoristé před volbami odmítali financování ČT a ČRo ze státního rozpočtu. Koalice tento model prosazuje",
+      "summary": "Ve volebním programu 2025 Motoristé výslovně odmítli přímé státní financování veřejnoprávních médií. V dubnu 2026 jejich zástupci podpořili koaliční návrh financovat ČT a ČRo ze státního rozpočtu. Návrh dosud nelze označit za účinný zákon.",
+      "category": "Sliby a výroky",
+      "process_state": "Sněmovní tisk 231; doložené projednání v prvním čtení",
+      "evidence": [
+        "V programu 2025 Motoristé odmítali financování veřejnoprávních médií přímo ze státního rozpočtu. Jejich zástupce v dubnu 2026 vyjádřil podporu koaličnímu záměru. Jde o prokazatelnou změnu programového postoje, nikoliv důkaz trestného či jiného protiprávního jednání."
+      ],
+      "timeline": [
+        {
+          "date": "Před volbami 2025",
+          "text": "Motoristé v kapitole o kultuře napsali, že nechtějí financování veřejnoprávních médií přímo ze státního rozpočtu, protože by se podle nich stala vládními."
+        },
+        {
+          "date": "14. dubna 2026",
+          "text": "Koalice představila návrh přechodu z televizních a rozhlasových poplatků na financování ze státního rozpočtu. Ministr kultury Oto Klempíř vystupoval při představení návrhu."
+        },
+        {
+          "date": "Říjen–listopad 2026",
+          "text": "Vládní návrh je evidován jako sněmovní tisk 231. Pozdější zprávy poukazují na odklad plánovaného termínu; žádný dříve uvažovaný termín není automaticky účinností zákona."
+        },
+        {
+          "date": "24. 10. 2026",
+          "text": "Sněmovna projednávala návrh jako tisk 231 v prvním čtení; závěr dalšího průběhu je potřeba ověřit v živé historii."
+        }
+      ],
+      "unknown": [
+        "Zda a v jakém znění bude návrh přijat; zda zůstane zachováno přímé financování rozpočtem.",
+        "Jaké budou konečné částky a mechanismy zajištění nezávislosti ČT a ČRo."
+      ],
+      "sources": [
+        {
+          "name": "Motoristé sobě – volební program 2025",
+          "url": "https://motoristesobe.cz/wp-content/uploads/Volebni_program-2025_MOTORISTE-SOBE.pdf"
+        },
+        {
+          "name": "Poslanecká sněmovna – historie tisku 231",
+          "url": "https://public.psp.cz/sqw/historie.sqw?o=10&t=231"
+        },
+        {
+          "name": "ČT24 – vyjádření poslance Borise Šťastného",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/svoboda-verejnopravnich-medii-bude-zachovana-uvedl-stastny-372683"
+        },
+        {
+          "name": "Seznam Zprávy – oznámený odklad",
+          "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-ruseni-koncesionarskych-poplatku-se-odklada-315603"
+        },
+        {
+          "name": "PSP: vystoupení zástupce Motoristů 16. 4. 2026",
+          "url": "https://www.psp.cz/eknih/2025ps/stenprot/015schuz/s015016.htm"
+        }
+      ],
+      "last_checked": "2026-11-20",
+      "review_status": "publication_candidate",
+      "severity": "attention",
+      "legal_note": "Přezkoumání redakčního znění před ostrým zveřejněním je doporučeno.",
+      "updates": [
+        {
+          "date": "2026-11-20",
+          "note": "Převod původního článku do datové verze; kontrola procesního popisu."
+        }
+      ],
+      "review_state": "predpublikacni",
+      "display_last_check": "2026-11-20"
+    },
+    {
+      "id": "PUB-002",
+      "slug": "pgrlf-vymahani",
+      "title": "PGRLF požaduje vrácení podpor od 28 společností Agrofertu. Žaloby představují nárok přibližně 22 milionů Kč",
+      "summary": "Podpůrný a garanční rolnický a lesnický fond oznámil 20. července 2026 zahájení soudního vymáhání podpor poskytnutých v letech 2017–2021. Nárok se týká 28 společností, které podle fondu tehdy patřily do koncernu Agrofert, a v souhrnu činí 22 milionů Kč.",
+      "category": "Peníze a vliv",
+      "process_state": "Žaloby podány; inkaso nepotvrzeno",
+      "evidence": [
+        "Veřejný zájem spočívá v kontrole, zda úřad využívá dostupné zákonné prostředky a jak řízení končí. Je nutné zaznamenat také případná zamítnutí žalob, odvolání a náklady řízení, nikoli pouze kroky podporující nárok fondu."
+      ],
+      "timeline": [
+        {
+          "date": "2017–2021",
+          "text": "Období, za které fond zpochybňuje poskytnuté podpory v souvislosti s pravidly střetu zájmů."
+        },
+        {
+          "date": "20. července 2026",
+          "text": "PGRLF oznámil podání žalob po neúspěšných výzvách k dobrovolnému vrácení podpory."
+        },
+        {
+          "date": "K datu kontroly",
+          "text": "Celková žalovaná částka není dokladem o tom, že fond částku již získal. Výsledky jednotlivých soudních řízení musí být vedeny zvlášť."
+        }
+      ],
+      "unknown": [
+        "Seznam všech 28 žalob podle IČO, spisových značek a přesných částek.",
+        "Právní moc jednotlivých rozhodnutí a konkrétní již uhrazené či vymožené částky."
+      ],
+      "sources": [
+        {
+          "name": "PGRLF – oficiální zpráva o soudním vymáhání",
+          "url": "https://www.pgrlf.cz/2026/07/20/pgrlf-pristoupil-k-soudnimu-vymahani-podpory-u-28-spolecnosti-z-koncernu-agrofert/"
+        }
+      ],
+      "last_checked": "2026-11-20",
+      "review_status": "publication_candidate",
+      "severity": "normal",
+      "legal_note": "Přezkoumání redakčního znění před ostrým zveřejněním je doporučeno.",
+      "updates": [
+        {
+          "date": "2026-11-20",
+          "note": "Převod původního článku do datové verze; kontrola procesního popisu."
+        }
+      ],
+      "review_state": "predpublikacni",
+      "display_last_check": "2026-11-20"
+    },
+    {
+      "id": "PUB-003",
+      "slug": "ek-refundace-agrofert",
+      "title": "Evropská komise pozastavila refundaci 3,18 milionu eur související s Agrofertem. Nejde zatím o konečnou finanční opravu",
+      "summary": "Evropská komise v září 2026 přerušila lhůtu pro proplacení části výdajů vykázaných českými úřady za druhé čtvrtletí 2026. Dotčená částka činí 3,18 milionu eur, přibližně 77 milionů korun. Stále jde o procesní přerušení, nikoli prokázanou definitivní ztrátu státního rozpočtu.",
+      "category": "Peníze a vliv",
+      "process_state": "Dočasné přerušení refundace; konečný stav nepotvrzen",
+      "evidence": [
+        "Přerušení proplacení EU zatím neodpovídá ani konečnému zamítnutí výdajů, ani rozhodnutí, že konkrétní příjemce musí peníze vrátit. Vykazující stát a příjemce dotace jsou různé subjekty a jejich povinnosti se musí analyzovat odděleně."
+      ],
+      "timeline": [
+        {
+          "date": "7. září 2026",
+          "text": "SZIF informoval o dopise Evropské komise a přerušení refundace výdajů souvisejících se skupinou Agrofert."
+        },
+        {
+          "date": "18. září 2026",
+          "text": "SZIF zveřejnil vlastní analýzu dotčených plateb. Uvedl, že většina souvisí s neprojektovými podporami a komentoval dvě investiční položky."
+        },
+        {
+          "date": "K datu kontroly",
+          "text": "Veřejně doložená částka pozastavené refundace se nesmí sčítat s nároky PGRLF jako dvě nové ztráty státu bez rozlišení jejich předmětu."
+        }
+      ],
+      "unknown": [
+        "Konečný výsledek hodnocení Komise, případná finanční oprava a datum rozhodnutí.",
+        "Přesný soupis dotčených výplat podle IČO a případná řízení o vrácení."
+      ],
+      "sources": [
+        {
+          "name": "SZIF – výsledky analýzy pozastavených plateb",
+          "url": "https://szif-novy.gov.cz/szif-zverejnuje-vysledky-analyzy-pozastavenych-plateb-a-dalsi-postup-vuci-evropske-komisi"
+        },
+        {
+          "name": "ČT24 – výše a dočasný charakter pozastavení",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/evropska-komise-docasne-pozastavila-proplaceni-casti-dotaci-firmam-agrofertu-377350"
+        }
+      ],
+      "last_checked": "2026-11-20",
+      "review_status": "publication_candidate",
+      "severity": "attention",
+      "legal_note": "Přezkoumání redakčního znění před ostrým zveřejněním je doporučeno.",
+      "updates": [
+        {
+          "date": "2026-11-20",
+          "note": "Převod původního článku do datové verze; kontrola procesního popisu."
+        }
+      ],
+      "review_state": "predpublikacni",
+      "display_last_check": "2026-11-20"
+    },
+    {
+      "id": "PUB-004",
+      "slug": "novela-stret-zajmu-221",
+      "title": "Poslanecký návrh mění pravidla střetu zájmů u zakázek a dotací. Sněmovna jej vede jako tisk 221",
+      "summary": "Poslanci Radek Vondráček, David Pražák, Marie Pošarová a Filip Turek předložili 8. června 2026 návrh novely zákona o střetu zájmů a dalších souvisejících zákonů. Případ je důležitý pro pravidla účasti společností propojených s veřejnými funkcionáři ve veřejných zakázkách a čerpání podpor.",
+      "category": "Co se chystá",
+      "process_state": "Legislativní návrh; účinnost nepotvrzena",
+      "evidence": [
+        "Případ má být sledován paragraf po paragrafu. Změna zákonné definice nebo výjimky může ovlivnit právní postavení různých společností; samotný návrh ale nedokládá konkrétní neoprávněnou dotaci či úmysl zvýhodnit určitou firmu. Je nutné zveřejňovat také argumenty předkladatelů a výhrady jiných účastníků procesu."
+      ],
+      "timeline": [
+        {
+          "date": "8. června 2026",
+          "text": "Návrh předložen Poslanecké sněmovně jako tisk 221."
+        },
+        {
+          "date": "30. června 2026",
+          "text": "Stanovisko vlády k návrhu bylo podle historie tisku neutrální."
+        },
+        {
+          "date": "K datu kontroly",
+          "text": "Historie tisku dokládá legislativní návrh. Navrhovaný text se nesmí považovat za účinné právo."
+        }
+      ],
+      "unknown": [
+        "Aktuální konsolidovaný text po případných pozměňovacích návrzích a budoucí výsledek hlasování.",
+        "Aplikace na konkrétní dosud neuzavřená řízení a soulad s příslušnými pravidly EU."
+      ],
+      "sources": [
+        {
+          "name": "Poslanecká sněmovna – tisk 221 a historie",
+          "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=221"
+        },
+        {
+          "name": "Poslanecká sněmovna – přehled souvisejících předpisů",
+          "url": "https://www.psp.cz/sqw/text/tisky.sqw?idsb=17679"
+        }
+      ],
+      "last_checked": "2026-11-20",
+      "review_status": "publication_candidate",
+      "severity": "attention",
+      "legal_note": "Přezkoumání redakčního znění před ostrým zveřejněním je doporučeno.",
+      "updates": [
+        {
+          "date": "2026-11-20",
+          "note": "Převod původního článku do datové verze; kontrola procesního popisu."
+        }
+      ],
+      "review_state": "predpublikacni",
+      "display_last_check": "2026-11-20"
+    },
+    {
+      "id": "PUB-005",
+      "slug": "eet-2027",
+      "title": "EET 2.0 už má zákon. Hlavní povinnosti mají začít 1. ledna 2027, účinky na výběr daní zatím nelze měřit",
+      "summary": "Zavedení nové evidence tržeb bylo předvolebním tématem hnutí ANO. Zákon č. 180/2026 Sb. byl vyhlášen 7. října 2026. Finanční správa uvádí zahájení provozu EET 2.0 od 1. ledna 2027. Přijetí zákona ještě neprokazuje slibovaný hospodářský výsledek.",
+      "category": "Sliby a výroky",
+      "process_state": "Vyhlášeno 7. 10. 2026; hlavní účinnost 1. 1. 2027 (dělená účinnost)",
+      "evidence": [
+        "U slibu je možné odděleně hodnotit legislativní splnění (přijetí zákona) a empirický výsledek (výběr daní a administrativní náklady). Tyto údaje budou dostupné až po zavedení a následném vyhodnocení; samotný údaj o objemu šedé ekonomiky není odhadem potenciálních čistých příjmů."
+      ],
+      "timeline": [
+        {
+          "date": "18. února 2026",
+          "text": "Finanční správa uvádí veřejné představení EET 2.0."
+        },
+        {
+          "date": "7. října 2026",
+          "text": "Zákon o evidenci tržeb vyhlášen jako č. 180/2026 Sb."
+        },
+        {
+          "date": "1. ledna 2027",
+          "text": "Plánovaný začátek hlavní účinnosti a spuštění podle Finanční správy."
+        }
+      ],
+      "unknown": [
+        "Skutečné fiskální výnosy a výdaje na provoz systému po zahájení.",
+        "Výsledné zatížení jednotlivých skupin podnikatelů a praktický dopad výjimek."
+      ],
+      "sources": [
+        {
+          "name": "e-Sbírka – zákon 180/2026 Sb.",
+          "url": "https://e-sbirka.gov.cz/sb/2026/180?zalozka=text"
+        },
+        {
+          "name": "Poslanecká sněmovna – tisk 189",
+          "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=189"
+        },
+        {
+          "name": "Finanční správa – otázky k EET 2.0",
+          "url": "https://financnisprava.gov.cz/cs/financni-sprava/novinky/novinky-2026/nejcastejsi-otazky-k-eet-2-0"
+        },
+        {
+          "name": "Parlament: zákon č. 180/2026 Sb.",
+          "url": "https://www.psp.cz/sqw/sbirka.sqw?cz=180&r=2026"
+        }
+      ],
+      "last_checked": "2026-11-20",
+      "review_status": "publication_candidate",
+      "severity": "normal",
+      "legal_note": "Přezkoumání redakčního znění před ostrým zveřejněním je doporučeno.",
+      "updates": [
+        {
+          "date": "2026-11-20",
+          "note": "Převod původního článku do datové verze; kontrola procesního popisu."
+        }
+      ],
+      "review_state": "predpublikacni",
+      "display_last_check": "2026-11-20"
+    },
+    {
+      "id": "PUB-006",
+      "slug": "doporučene-dotace-listopad",
+      "title": "Mezi doporučenými investičními projekty jsou i podniky Agrofertu. Výběr zatím není dokladem výplaty",
+      "summary": "Ministerstvo zemědělství 19. listopadu 2026 oznámilo doporučené žádosti v osmém kole Strategického plánu SZP. Pro investice do výroby potravin uvedlo rámec 2,3 miliardy korun a výslovně uvedlo, že jsou mezi doporučenými projekty také podniky Agrofertu.",
+      "category": "Peníze a vliv",
+      "process_state": "Doporučené žádosti; platba nepotvrzena",
+      "evidence": [
+        "Pro sledování je důležité, kdo projde administrativní kontrolou, kdo podepíše dohodu, jaká částka bude přiznána a jaká následně skutečně vyplacena. Zpráva ministerstva uvádí, že velkým podnikům připadá 19 % potravinářských dotací z uvedeného rozdělení; bez seznamu projektů nelze tento podíl přiřazovat Agrofertu."
+      ],
+      "timeline": [
+        {
+          "date": "13. října až 3. listopadu 2026",
+          "text": "Podle ministerstva probíhal příjem žádostí v osmém kole."
+        },
+        {
+          "date": "19. listopadu 2026",
+          "text": "SZIF zveřejnil doporučené žádosti a Ministerstvo zemědělství jejich souhrn."
+        },
+        {
+          "date": "K datu kontroly",
+          "text": "Údaj 2,3 miliardy korun se vztahuje k dotacím do výroby potravin jako celku, nikoli k podílům Agrofertu. Doporučení projektu není platbou."
+        }
+      ],
+      "unknown": [
+        "Jména a IČO jednotlivých doporučených společností koncernu a částky jejich projektů.",
+        "Konečné dohody, skutečné platby a případné kontroly střetu zájmů."
+      ],
+      "sources": [
+        {
+          "name": "Ministerstvo zemědělství – tisková zpráva",
+          "url": "https://mze.gov.cz/public/portal/mze/tiskovy-servis/tiskove-zpravy/mladi-zemedelci-dostanou-0-5-miliardy-korun-na-investice-do-vyroby-potravin-pujdou-2-3-miliardy"
+        },
+        {
+          "name": "SZIF: přehled doporučených žádostí (vyhledání)",
+          "url": "https://szif.gov.cz/"
+        }
+      ],
+      "last_checked": "2026-11-20",
+      "review_status": "publication_candidate",
+      "severity": "attention",
+      "legal_note": "Přezkoumání redakčního znění před ostrým zveřejněním je doporučeno.",
+      "updates": [
+        {
+          "date": "2026-11-20",
+          "note": "Převod původního článku do datové verze; kontrola procesního popisu."
+        }
+      ],
+      "review_state": "predpublikacni",
+      "display_last_check": "2026-11-20"
+    },
+    {
+      "id": "PUB-007",
+      "slug": "futurelife-asistovana-reprodukce",
+      "title": "Návrh rozšiřuje přístup k asistované reprodukci. Co to může znamenat pro kliniky FutureLife?",
+      "summary": "Ministerstvo zdravotnictví v říjnovém legislativním přehledu potvrdilo návrh umožnit asistovanou reprodukci ženám bez mužského partnera. Skupina FutureLife provozuje kliniky reprodukční medicíny; případný ekonomický dopad na konkrétní firmy však zatím není vyčíslen.",
+      "category": "Zdravotnictví a firmy",
+      "process_state": "Návrh projednán pracovními komisemi LRV 26. a 30. 10. 2026",
+      "evidence": [
+        "Ministerský legislativní přehled popisuje věcný cíl návrhu. Jde o legislativní krok, nikoli již účinné právo.",
+        "Veřejné smluvní stránky VZP potvrzují smluvní dokumentaci pro GENNET (IČO 27080234) a ISCARE (IČO 61858366), nikoli platby konkrétně za reprodukční medicínu ani zisk z navrhované změny.",
+        "Změna může ovlivnit okruh oprávněných pacientek; skutečný dopad závisí na konečném právním textu, úhradách a poptávce. Motiv předkladatele zvýhodnit konkrétního poskytovatele není prokázán."
+      ],
+      "timeline": [
+        {
+          "date": "26. a 30. 10. 2026",
+          "text": "Pracovní komise Legislativní rady vlády projednaly návrh novely zákona č. 373/2011 Sb."
+        },
+        {
+          "date": "13. 11. 2026",
+          "text": "Podle říjnového newsletteru bylo plánováno další projednání komisí; výsledek nebyl v použitých podkladech ověřen."
+        },
+        {
+          "date": "20. 11. 2026",
+          "text": "Veřejně doložen pouze návrhový proces, ne konečná účinnost a konkrétní platební dopad."
+        }
+      ],
+      "unknown": [
+        "Jaké je nejnovější úplné znění a případné legislativní číslo tisku?",
+        "Jak se změní podmínky úhrady zdravotními pojišťovnami?",
+        "Jaký je skutečný případný finanční dopad na jednotlivé poskytovatele?",
+        "Jaké připomínky podaly dotčené profesní organizace a firmy?"
+      ],
+      "sources": [
+        {
+          "name": "MZ: legislativní newsletter listopad 2026, návrh novely 373/2011 Sb.",
+          "url": "https://mzd.gov.cz/wp-content/uploads/2026/10/Legislativni-newsletter-11-2026.pdf"
+        },
+        {
+          "name": "VZP: GENNET, IČO 27080234, smluvní dokumenty",
+          "url": "https://www.vzp.cz/poskytovatele/smluvni-vztahy/smlouvy-s-poskytovateli-zdravotnich-sluzeb/27080234/54027000"
+        },
+        {
+          "name": "VZP: ISCARE, IČO 61858366, smluvní dokumenty",
+          "url": "https://www.vzp.cz/poskytovatele/smluvni-vztahy/smlouvy-s-poskytovateli-zdravotnich-sluzeb/61858366/09628000"
+        }
+      ],
+      "last_checked": "2026-11-20",
+      "review_status": "publication_candidate",
+      "severity": "attention",
+      "legal_note": "Potřebná individuální právní kontrola vztahu mezi vlastnickými vazbami a úhradovými dopady.",
+      "updates": [
+        {
+          "date": "2026-11-20",
+          "note": "Nový rozbor založen na dokumentech MZ a VZP."
+        }
+      ],
+      "review_state": "predpublikacni",
+      "display_last_check": "2026-11-20"
+    },
+    {
+      "id": "PUB-008",
+      "slug": "trestni-rad-capi-hnizdo",
+      "title": "Vláda schválila změny trestního řádu. Dopad na kauzu Čapí hnízdo zůstává právní otázkou",
+      "summary": "Dne 26. října 2026 vláda projednala a schválila návrh změn trestního řádu, mimo jiné oprávnění odvolacích soudů při vracení věcí nižším instancím. Souvislost s kauzou Čapí hnízdo zazněla při otázkách novinářů na vládní tiskové konferenci.",
+      "category": "Co se chystá",
+      "process_state": "Schválený vládní návrh; konečné parlamentní přijetí a účinnost nezjištěny",
+      "evidence": [
+        "Z vládní zprávy vyplývá, že návrh upravuje pravidla odvolacího řízení a další části trestního procesu.",
+        "Ministr spravedlnosti na tiskové konferenci návrh zdůvodnil efektivitou řízení a právy obžalovaných; jako příklad zmiňoval případ Tempel. Novináři se ptali na možnou spojitost s kauzou Čapí hnízdo.",
+        "Samotné projednání novely neznamená zastavení trestního řízení, zrušení soudního rozhodnutí ani doložený úmysl změnit výsledek konkrétní kauzy."
+      ],
+      "timeline": [
+        {
+          "date": "26. 10. 2026",
+          "text": "Vláda projednala návrh novely trestního řádu."
+        },
+        {
+          "date": "26. 10. 2026",
+          "text": "Na tiskové konferenci se novináři ptali na případný dopad v kauze Čapí hnízdo."
+        },
+        {
+          "date": "20. 11. 2026",
+          "text": "Přesná použitelnost na probíhající kauzy a konečná parlamentní fáze vyžaduje kontrolu návrhu a přechodných ustanovení."
+        }
+      ],
+      "unknown": [
+        "Úplné číslo sněmovního tisku a aktuální parlamentní fáze příslušné vládní novely.",
+        "Přechodná ustanovení a použití na probíhající řízení.",
+        "Případné dopady na konkrétní soudní proces podle odborných výkladů a soudních rozhodnutí."
+      ],
+      "sources": [
+        {
+          "name": "Vláda: výsledky jednání 26. 10. 2026",
+          "url": "https://vlada.gov.cz/cz/media-centrum/aktualne/vysledky-jednani-vlady-26--rijna-2026-229527/"
+        },
+        {
+          "name": "Vláda: tisková konference 26. 10. 2026, vystoupení a dotazy",
+          "url": "https://vlada.gov.cz/vanoce/cz/media-centrum/tiskove-konference/tiskova-konference-po-jednani-vlady--26--rijna-2026-229549/"
+        },
+        {
+          "name": "Vláda: zpráva o schválení novely trestního řádu",
+          "url": "https://vlada.gov.cz/cz/media-centrum/aktualne/vlada-prodlouzila-opatreni-na-snizeni-cen-pohonnych-hmot-229547/"
+        }
+      ],
+      "last_checked": "2026-11-20",
+      "review_status": "publication_candidate",
+      "severity": "attention",
+      "legal_note": "Bez úplného legislativního textu a jeho aplikace nelze vyvozovat konkrétní účinky na živé trestní řízení.",
+      "updates": [
+        {
+          "date": "2026-11-20",
+          "note": "Založen nový článek se zdroji vlády a procesními omezeními."
+        }
+      ],
+      "review_state": "predpublikacni",
+      "display_last_check": "2026-11-20"
+    }
+  ]
+}

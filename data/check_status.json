@@ -1,0 +1,5 @@
+{
+  "last_checked": null,
+  "mode": "monitoring_neaktivovany",
+  "note": "Monitoring začne až po zapnutí GitHub Actions a prvním úspěšném běhu."
+}

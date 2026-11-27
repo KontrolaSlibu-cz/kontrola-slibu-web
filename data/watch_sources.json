@@ -1,0 +1,34 @@
+{
+  "sources": [
+    {
+      "id": "psp-stret-221",
+      "label": "PSP – zákon o střetu zájmů, tisk 221",
+      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=221"
+    },
+    {
+      "id": "psp-media-231",
+      "label": "PSP – média, tisk 231",
+      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=231"
+    },
+    {
+      "id": "mze-dotace",
+      "label": "MZe – doporučené zemědělské dotace",
+      "url": "https://mze.gov.cz/public/portal/mze/tiskovy-servis/tiskove-zpravy/mladi-zemedelci-dostanou-0-5-miliardy-korun-na-investice-do-vyroby-potravin-pujdou-2-3-miliardy"
+    },
+    {
+      "id": "szif-eu",
+      "label": "SZIF – přerušení refundace EK",
+      "url": "https://szif-novy.gov.cz/szif-zverejnuje-vysledky-analyzy-pozastavenych-plateb-a-dalsi-postup-vuci-evropske-komisi"
+    },
+    {
+      "id": "pgrlf-vymahani",
+      "label": "PGRLF – vymáhání podpory",
+      "url": "https://www.pgrlf.cz/2026/07/20/pgrlf-pristoupil-k-soudnimu-vymahani-podpory-u-28-spolecnosti-z-koncernu-agrofert/"
+    },
+    {
+      "id": "vlada-trestni",
+      "label": "Vláda – novela trestního řádu",
+      "url": "https://vlada.gov.cz/cz/media-centrum/aktualne/vysledky-jednani-vlady-26--rijna-2026-229527/"
+    }
+  ]
+}
