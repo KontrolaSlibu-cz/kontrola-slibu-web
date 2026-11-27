@@ -1,0 +1,437 @@
+{
+  "meta": {
+    "project": "PublicControl – pracovní název",
+    "schema_version": "1.0",
+    "exported_at": "2026-11-20",
+    "publication_note": "Předpublikační náhled; u všech článků je poslední redakční kontrola vyžadována před ostrým spuštěním."
+  },
+  "articles": [
+    {
+      "id": "PUB-001",
+      "slug": "motoriste-ct-cro",
+      "title": "Motoristé před volbami odmítali financování ČT a ČRo ze státního rozpočtu. Koalice tento model prosazuje",
+      "summary": "Ve volebním programu 2025 Motoristé výslovně odmítli přímé státní financování veřejnoprávních médií. V dubnu 2026 jejich zástupci podpořili koaliční návrh financovat ČT a ČRo ze státního rozpočtu. Návrh dosud nelze označit za účinný zákon.",
+      "category": "Sliby a výroky",
+      "process_state": "Sněmovní tisk 231; doložené projednání v prvním čtení",
+      "evidence": [
+        "V programu 2025 Motoristé odmítali financování veřejnoprávních médií přímo ze státního rozpočtu. Jejich zástupce v dubnu 2026 vyjádřil podporu koaličnímu záměru. Jde o prokazatelnou změnu programového postoje, nikoliv důkaz trestného či jiného protiprávního jednání."
+      ],
+      "timeline": [
+        {
+          "date": "Před volbami 2025",
+          "text": "Motoristé v kapitole o kultuře napsali, že nechtějí financování veřejnoprávních médií přímo ze státního rozpočtu, protože by se podle nich stala vládními."
+        },
+        {
+          "date": "14. dubna 2026",
+          "text": "Koalice představila návrh přechodu z televizních a rozhlasových poplatků na financování ze státního rozpočtu. Ministr kultury Oto Klempíř vystupoval při představení návrhu."
+        },
+        {
+          "date": "Říjen–listopad 2026",
+          "text": "Vládní návrh je evidován jako sněmovní tisk 231. Pozdější zprávy poukazují na odklad plánovaného termínu; žádný dříve uvažovaný termín není automaticky účinností zákona."
+        },
+        {
+          "date": "24. 10. 2026",
+          "text": "Sněmovna projednávala návrh jako tisk 231 v prvním čtení; závěr dalšího průběhu je potřeba ověřit v živé historii."
+        }
+      ],
+      "unknown": [
+        "Zda a v jakém znění bude návrh přijat; zda zůstane zachováno přímé financování rozpočtem.",
+        "Jaké budou konečné částky a mechanismy zajištění nezávislosti ČT a ČRo."
+      ],
+      "sources": [
+        {
+          "name": "Motoristé sobě – volební program 2025",
+          "url": "https://motoristesobe.cz/wp-content/uploads/Volebni_program-2025_MOTORISTE-SOBE.pdf"
+        },
+        {
+          "name": "Poslanecká sněmovna – historie tisku 231",
+          "url": "https://public.psp.cz/sqw/historie.sqw?o=10&t=231"
+        },
+        {
+          "name": "ČT24 – vyjádření poslance Borise Šťastného",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/svoboda-verejnopravnich-medii-bude-zachovana-uvedl-stastny-372683"
+        },
+        {
+          "name": "Seznam Zprávy – oznámený odklad",
+          "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-ruseni-koncesionarskych-poplatku-se-odklada-315603"
+        },
+        {
+          "name": "PSP: vystoupení zástupce Motoristů 16. 4. 2026",
+          "url": "https://www.psp.cz/eknih/2025ps/stenprot/015schuz/s015016.htm"
+        }
+      ],
+      "last_checked": "2026-11-20",
+      "review_status": "publication_candidate",
+      "severity": "attention",
+      "legal_note": "Přezkoumání redakčního znění před ostrým zveřejněním je doporučeno.",
+      "updates": [
+        {
+          "date": "2026-11-20",
+          "note": "Převod původního článku do datové verze; kontrola procesního popisu."
+        }
+      ]
+    },
+    {
+      "id": "PUB-002",
+      "slug": "pgrlf-vymahani",
+      "title": "PGRLF požaduje vrácení podpor od 28 společností Agrofertu. Žaloby představují nárok přibližně 22 milionů Kč",
+      "summary": "Podpůrný a garanční rolnický a lesnický fond oznámil 20. července 2026 zahájení soudního vymáhání podpor poskytnutých v letech 2017–2021. Nárok se týká 28 společností, které podle fondu tehdy patřily do koncernu Agrofert, a v souhrnu činí 22 milionů Kč.",
+      "category": "Peníze a vliv",
+      "process_state": "Žaloby podány; inkaso nepotvrzeno",
+      "evidence": [
+        "Veřejný zájem spočívá v kontrole, zda úřad využívá dostupné zákonné prostředky a jak řízení končí. Je nutné zaznamenat také případná zamítnutí žalob, odvolání a náklady řízení, nikoli pouze kroky podporující nárok fondu."
+      ],
+      "timeline": [
+        {
+          "date": "2017–2021",
+          "text": "Období, za které fond zpochybňuje poskytnuté podpory v souvislosti s pravidly střetu zájmů."
+        },
+        {
+          "date": "20. července 2026",
+          "text": "PGRLF oznámil podání žalob po neúspěšných výzvách k dobrovolnému vrácení podpory."
+        },
+        {
+          "date": "K datu kontroly",
+          "text": "Celková žalovaná částka není dokladem o tom, že fond částku již získal. Výsledky jednotlivých soudních řízení musí být vedeny zvlášť."
+        }
+      ],
+      "unknown": [
+        "Seznam všech 28 žalob podle IČO, spisových značek a přesných částek.",
+        "Právní moc jednotlivých rozhodnutí a konkrétní již uhrazené či vymožené částky."
+      ],
+      "sources": [
+        {
+          "name": "PGRLF – oficiální zpráva o soudním vymáhání",
+          "url": "https://www.pgrlf.cz/2026/07/20/pgrlf-pristoupil-k-soudnimu-vymahani-podpory-u-28-spolecnosti-z-koncernu-agrofert/"
+        }
+      ],
+      "last_checked": "2026-11-20",
+      "review_status": "publication_candidate",
+      "severity": "normal",
+      "legal_note": "Přezkoumání redakčního znění před ostrým zveřejněním je doporučeno.",
+      "updates": [
+        {
+          "date": "2026-11-20",
+          "note": "Převod původního článku do datové verze; kontrola procesního popisu."
+        }
+      ]
+    },
+    {
+      "id": "PUB-003",
+      "slug": "ek-refundace-agrofert",
+      "title": "Evropská komise pozastavila refundaci 3,18 milionu eur související s Agrofertem. Nejde zatím o konečnou finanční opravu",
+      "summary": "Evropská komise v září 2026 přerušila lhůtu pro proplacení části výdajů vykázaných českými úřady za druhé čtvrtletí 2026. Dotčená částka činí 3,18 milionu eur, přibližně 77 milionů korun. Stále jde o procesní přerušení, nikoli prokázanou definitivní ztrátu státního rozpočtu.",
+      "category": "Peníze a vliv",
+      "process_state": "Dočasné přerušení refundace; konečný stav nepotvrzen",
+      "evidence": [
+        "Přerušení proplacení EU zatím neodpovídá ani konečnému zamítnutí výdajů, ani rozhodnutí, že konkrétní příjemce musí peníze vrátit. Vykazující stát a příjemce dotace jsou různé subjekty a jejich povinnosti se musí analyzovat odděleně."
+      ],
+      "timeline": [
+        {
+          "date": "7. září 2026",
+          "text": "SZIF informoval o dopise Evropské komise a přerušení refundace výdajů souvisejících se skupinou Agrofert."
+        },
+        {
+          "date": "18. září 2026",
+          "text": "SZIF zveřejnil vlastní analýzu dotčených plateb. Uvedl, že většina souvisí s neprojektovými podporami a komentoval dvě investiční položky."
+        },
+        {
+          "date": "K datu kontroly",
+          "text": "Veřejně doložená částka pozastavené refundace se nesmí sčítat s nároky PGRLF jako dvě nové ztráty státu bez rozlišení jejich předmětu."
+        }
+      ],
+      "unknown": [
+        "Konečný výsledek hodnocení Komise, případná finanční oprava a datum rozhodnutí.",
+        "Přesný soupis dotčených výplat podle IČO a případná řízení o vrácení."
+      ],
+      "sources": [
+        {
+          "name": "SZIF – výsledky analýzy pozastavených plateb",
+          "url": "https://szif-novy.gov.cz/szif-zverejnuje-vysledky-analyzy-pozastavenych-plateb-a-dalsi-postup-vuci-evropske-komisi"
+        },
+        {
+          "name": "ČT24 – výše a dočasný charakter pozastavení",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/evropska-komise-docasne-pozastavila-proplaceni-casti-dotaci-firmam-agrofertu-377350"
+        }
+      ],
+      "last_checked": "2026-11-20",
+      "review_status": "publication_candidate",
+      "severity": "attention",
+      "legal_note": "Přezkoumání redakčního znění před ostrým zveřejněním je doporučeno.",
+      "updates": [
+        {
+          "date": "2026-11-20",
+          "note": "Převod původního článku do datové verze; kontrola procesního popisu."
+        }
+      ]
+    },
+    {
+      "id": "PUB-004",
+      "slug": "novela-stret-zajmu-221",
+      "title": "Poslanecký návrh mění pravidla střetu zájmů u zakázek a dotací. Sněmovna jej vede jako tisk 221",
+      "summary": "Poslanci Radek Vondráček, David Pražák, Marie Pošarová a Filip Turek předložili 8. června 2026 návrh novely zákona o střetu zájmů a dalších souvisejících zákonů. Případ je důležitý pro pravidla účasti společností propojených s veřejnými funkcionáři ve veřejných zakázkách a čerpání podpor.",
+      "category": "Co se chystá",
+      "process_state": "Legislativní návrh; účinnost nepotvrzena",
+      "evidence": [
+        "Případ má být sledován paragraf po paragrafu. Změna zákonné definice nebo výjimky může ovlivnit právní postavení různých společností; samotný návrh ale nedokládá konkrétní neoprávněnou dotaci či úmysl zvýhodnit určitou firmu. Je nutné zveřejňovat také argumenty předkladatelů a výhrady jiných účastníků procesu."
+      ],
+      "timeline": [
+        {
+          "date": "8. června 2026",
+          "text": "Návrh předložen Poslanecké sněmovně jako tisk 221."
+        },
+        {
+          "date": "30. června 2026",
+          "text": "Stanovisko vlády k návrhu bylo podle historie tisku neutrální."
+        },
+        {
+          "date": "K datu kontroly",
+          "text": "Historie tisku dokládá legislativní návrh. Navrhovaný text se nesmí považovat za účinné právo."
+        }
+      ],
+      "unknown": [
+        "Aktuální konsolidovaný text po případných pozměňovacích návrzích a budoucí výsledek hlasování.",
+        "Aplikace na konkrétní dosud neuzavřená řízení a soulad s příslušnými pravidly EU."
+      ],
+      "sources": [
+        {
+          "name": "Poslanecká sněmovna – tisk 221 a historie",
+          "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=221"
+        },
+        {
+          "name": "Poslanecká sněmovna – přehled souvisejících předpisů",
+          "url": "https://www.psp.cz/sqw/text/tisky.sqw?idsb=17679"
+        }
+      ],
+      "last_checked": "2026-11-20",
+      "review_status": "publication_candidate",
+      "severity": "attention",
+      "legal_note": "Přezkoumání redakčního znění před ostrým zveřejněním je doporučeno.",
+      "updates": [
+        {
+          "date": "2026-11-20",
+          "note": "Převod původního článku do datové verze; kontrola procesního popisu."
+        }
+      ]
+    },
+    {
+      "id": "PUB-005",
+      "slug": "eet-2027",
+      "title": "EET 2.0 už má zákon. Hlavní povinnosti mají začít 1. ledna 2027, účinky na výběr daní zatím nelze měřit",
+      "summary": "Zavedení nové evidence tržeb bylo předvolebním tématem hnutí ANO. Zákon č. 180/2026 Sb. byl vyhlášen 7. října 2026. Finanční správa uvádí zahájení provozu EET 2.0 od 1. ledna 2027. Přijetí zákona ještě neprokazuje slibovaný hospodářský výsledek.",
+      "category": "Sliby a výroky",
+      "process_state": "Vyhlášeno 7. 10. 2026; hlavní účinnost 1. 1. 2027 (dělená účinnost)",
+      "evidence": [
+        "U slibu je možné odděleně hodnotit legislativní splnění (přijetí zákona) a empirický výsledek (výběr daní a administrativní náklady). Tyto údaje budou dostupné až po zavedení a následném vyhodnocení; samotný údaj o objemu šedé ekonomiky není odhadem potenciálních čistých příjmů."
+      ],
+      "timeline": [
+        {
+          "date": "18. února 2026",
+          "text": "Finanční správa uvádí veřejné představení EET 2.0."
+        },
+        {
+          "date": "7. října 2026",
+          "text": "Zákon o evidenci tržeb vyhlášen jako č. 180/2026 Sb."
+        },
+        {
+          "date": "1. ledna 2027",
+          "text": "Plánovaný začátek hlavní účinnosti a spuštění podle Finanční správy."
+        }
+      ],
+      "unknown": [
+        "Skutečné fiskální výnosy a výdaje na provoz systému po zahájení.",
+        "Výsledné zatížení jednotlivých skupin podnikatelů a praktický dopad výjimek."
+      ],
+      "sources": [
+        {
+          "name": "e-Sbírka – zákon 180/2026 Sb.",
+          "url": "https://e-sbirka.gov.cz/sb/2026/180?zalozka=text"
+        },
+        {
+          "name": "Poslanecká sněmovna – tisk 189",
+          "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=189"
+        },
+        {
+          "name": "Finanční správa – otázky k EET 2.0",
+          "url": "https://financnisprava.gov.cz/cs/financni-sprava/novinky/novinky-2026/nejcastejsi-otazky-k-eet-2-0"
+        },
+        {
+          "name": "Parlament: zákon č. 180/2026 Sb.",
+          "url": "https://www.psp.cz/sqw/sbirka.sqw?cz=180&r=2026"
+        }
+      ],
+      "last_checked": "2026-11-20",
+      "review_status": "publication_candidate",
+      "severity": "normal",
+      "legal_note": "Přezkoumání redakčního znění před ostrým zveřejněním je doporučeno.",
+      "updates": [
+        {
+          "date": "2026-11-20",
+          "note": "Převod původního článku do datové verze; kontrola procesního popisu."
+        }
+      ]
+    },
+    {
+      "id": "PUB-006",
+      "slug": "doporučene-dotace-listopad",
+      "title": "Mezi doporučenými investičními projekty jsou i podniky Agrofertu. Výběr zatím není dokladem výplaty",
+      "summary": "Ministerstvo zemědělství 19. listopadu 2026 oznámilo doporučené žádosti v osmém kole Strategického plánu SZP. Pro investice do výroby potravin uvedlo rámec 2,3 miliardy korun a výslovně uvedlo, že jsou mezi doporučenými projekty také podniky Agrofertu.",
+      "category": "Peníze a vliv",
+      "process_state": "Doporučené žádosti; platba nepotvrzena",
+      "evidence": [
+        "Pro sledování je důležité, kdo projde administrativní kontrolou, kdo podepíše dohodu, jaká částka bude přiznána a jaká následně skutečně vyplacena. Zpráva ministerstva uvádí, že velkým podnikům připadá 19 % potravinářských dotací z uvedeného rozdělení; bez seznamu projektů nelze tento podíl přiřazovat Agrofertu."
+      ],
+      "timeline": [
+        {
+          "date": "13. října až 3. listopadu 2026",
+          "text": "Podle ministerstva probíhal příjem žádostí v osmém kole."
+        },
+        {
+          "date": "19. listopadu 2026",
+          "text": "SZIF zveřejnil doporučené žádosti a Ministerstvo zemědělství jejich souhrn."
+        },
+        {
+          "date": "K datu kontroly",
+          "text": "Údaj 2,3 miliardy korun se vztahuje k dotacím do výroby potravin jako celku, nikoli k podílům Agrofertu. Doporučení projektu není platbou."
+        }
+      ],
+      "unknown": [
+        "Jména a IČO jednotlivých doporučených společností koncernu a částky jejich projektů.",
+        "Konečné dohody, skutečné platby a případné kontroly střetu zájmů."
+      ],
+      "sources": [
+        {
+          "name": "Ministerstvo zemědělství – tisková zpráva",
+          "url": "https://mze.gov.cz/public/portal/mze/tiskovy-servis/tiskove-zpravy/mladi-zemedelci-dostanou-0-5-miliardy-korun-na-investice-do-vyroby-potravin-pujdou-2-3-miliardy"
+        },
+        {
+          "name": "SZIF: přehled doporučených žádostí (vyhledání)",
+          "url": "https://szif.gov.cz/"
+        }
+      ],
+      "last_checked": "2026-11-20",
+      "review_status": "publication_candidate",
+      "severity": "attention",
+      "legal_note": "Přezkoumání redakčního znění před ostrým zveřejněním je doporučeno.",
+      "updates": [
+        {
+          "date": "2026-11-20",
+          "note": "Převod původního článku do datové verze; kontrola procesního popisu."
+        }
+      ]
+    },
+    {
+      "id": "PUB-007",
+      "slug": "futurelife-asistovana-reprodukce",
+      "title": "Návrh rozšiřuje přístup k asistované reprodukci. Co to může znamenat pro kliniky FutureLife?",
+      "summary": "Ministerstvo zdravotnictví v říjnovém legislativním přehledu potvrdilo návrh umožnit asistovanou reprodukci ženám bez mužského partnera. Skupina FutureLife provozuje kliniky reprodukční medicíny; případný ekonomický dopad na konkrétní firmy však zatím není vyčíslen.",
+      "category": "Zdravotnictví a firmy",
+      "process_state": "Návrh projednán pracovními komisemi LRV 26. a 30. 10. 2026",
+      "evidence": [
+        "Ministerský legislativní přehled popisuje věcný cíl návrhu. Jde o legislativní krok, nikoli již účinné právo.",
+        "Veřejné smluvní stránky VZP potvrzují smluvní dokumentaci pro GENNET (IČO 27080234) a ISCARE (IČO 61858366), nikoli platby konkrétně za reprodukční medicínu ani zisk z navrhované změny.",
+        "Změna může ovlivnit okruh oprávněných pacientek; skutečný dopad závisí na konečném právním textu, úhradách a poptávce. Motiv předkladatele zvýhodnit konkrétního poskytovatele není prokázán."
+      ],
+      "timeline": [
+        {
+          "date": "26. a 30. 10. 2026",
+          "text": "Pracovní komise Legislativní rady vlády projednaly návrh novely zákona č. 373/2011 Sb."
+        },
+        {
+          "date": "13. 11. 2026",
+          "text": "Podle říjnového newsletteru bylo plánováno další projednání komisí; výsledek nebyl v použitých podkladech ověřen."
+        },
+        {
+          "date": "20. 11. 2026",
+          "text": "Veřejně doložen pouze návrhový proces, ne konečná účinnost a konkrétní platební dopad."
+        }
+      ],
+      "unknown": [
+        "Jaké je nejnovější úplné znění a případné legislativní číslo tisku?",
+        "Jak se změní podmínky úhrady zdravotními pojišťovnami?",
+        "Jaký je skutečný případný finanční dopad na jednotlivé poskytovatele?",
+        "Jaké připomínky podaly dotčené profesní organizace a firmy?"
+      ],
+      "sources": [
+        {
+          "name": "MZ: legislativní newsletter listopad 2026, návrh novely 373/2011 Sb.",
+          "url": "https://mzd.gov.cz/wp-content/uploads/2026/10/Legislativni-newsletter-11-2026.pdf"
+        },
+        {
+          "name": "VZP: GENNET, IČO 27080234, smluvní dokumenty",
+          "url": "https://www.vzp.cz/poskytovatele/smluvni-vztahy/smlouvy-s-poskytovateli-zdravotnich-sluzeb/27080234/54027000"
+        },
+        {
+          "name": "VZP: ISCARE, IČO 61858366, smluvní dokumenty",
+          "url": "https://www.vzp.cz/poskytovatele/smluvni-vztahy/smlouvy-s-poskytovateli-zdravotnich-sluzeb/61858366/09628000"
+        }
+      ],
+      "last_checked": "2026-11-20",
+      "review_status": "publication_candidate",
+      "severity": "attention",
+      "legal_note": "Potřebná individuální právní kontrola vztahu mezi vlastnickými vazbami a úhradovými dopady.",
+      "updates": [
+        {
+          "date": "2026-11-20",
+          "note": "Nový rozbor založen na dokumentech MZ a VZP."
+        }
+      ]
+    },
+    {
+      "id": "PUB-008",
+      "slug": "trestni-rad-capi-hnizdo",
+      "title": "Vláda schválila změny trestního řádu. Dopad na kauzu Čapí hnízdo zůstává právní otázkou",
+      "summary": "Dne 26. října 2026 vláda projednala a schválila návrh změn trestního řádu, mimo jiné oprávnění odvolacích soudů při vracení věcí nižším instancím. Souvislost s kauzou Čapí hnízdo zazněla při otázkách novinářů na vládní tiskové konferenci.",
+      "category": "Co se chystá",
+      "process_state": "Schválený vládní návrh; konečné parlamentní přijetí a účinnost nezjištěny",
+      "evidence": [
+        "Z vládní zprávy vyplývá, že návrh upravuje pravidla odvolacího řízení a další části trestního procesu.",
+        "Ministr spravedlnosti na tiskové konferenci návrh zdůvodnil efektivitou řízení a právy obžalovaných; jako příklad zmiňoval případ Tempel. Novináři se ptali na možnou spojitost s kauzou Čapí hnízdo.",
+        "Samotné projednání novely neznamená zastavení trestního řízení, zrušení soudního rozhodnutí ani doložený úmysl změnit výsledek konkrétní kauzy."
+      ],
+      "timeline": [
+        {
+          "date": "26. 10. 2026",
+          "text": "Vláda projednala návrh novely trestního řádu."
+        },
+        {
+          "date": "26. 10. 2026",
+          "text": "Na tiskové konferenci se novináři ptali na případný dopad v kauze Čapí hnízdo."
+        },
+        {
+          "date": "20. 11. 2026",
+          "text": "Přesná použitelnost na probíhající kauzy a konečná parlamentní fáze vyžaduje kontrolu návrhu a přechodných ustanovení."
+        }
+      ],
+      "unknown": [
+        "Úplné číslo sněmovního tisku a aktuální parlamentní fáze příslušné vládní novely.",
+        "Přechodná ustanovení a použití na probíhající řízení.",
+        "Případné dopady na konkrétní soudní proces podle odborných výkladů a soudních rozhodnutí."
+      ],
+      "sources": [
+        {
+          "name": "Vláda: výsledky jednání 26. 10. 2026",
+          "url": "https://vlada.gov.cz/cz/media-centrum/aktualne/vysledky-jednani-vlady-26--rijna-2026-229527/"
+        },
+        {
+          "name": "Vláda: tisková konference 26. 10. 2026, vystoupení a dotazy",
+          "url": "https://vlada.gov.cz/vanoce/cz/media-centrum/tiskove-konference/tiskova-konference-po-jednani-vlady--26--rijna-2026-229549/"
+        },
+        {
+          "name": "Vláda: zpráva o schválení novely trestního řádu",
+          "url": "https://vlada.gov.cz/cz/media-centrum/aktualne/vlada-prodlouzila-opatreni-na-snizeni-cen-pohonnych-hmot-229547/"
+        }
+      ],
+      "last_checked": "2026-11-20",
+      "review_status": "publication_candidate",
+      "severity": "attention",
+      "legal_note": "Bez úplného legislativního textu a jeho aplikace nelze vyvozovat konkrétní účinky na živé trestní řízení.",
+      "updates": [
+        {
+          "date": "2026-11-20",
+          "note": "Založen nový článek se zdroji vlády a procesními omezeními."
+        }
+      ]
+    }
+  ]
+}
