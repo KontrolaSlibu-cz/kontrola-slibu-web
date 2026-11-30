@@ -1,5 +1,10 @@
 {
-  "last_checked": null,
-  "mode": "monitoring_neaktivovany",
-  "note": "Monitoring začne až po zapnutí GitHub Actions a prvním úspěšném běhu."
+  "last_checked": "2026-11-30T07:02:29Z",
+  "mode": "zdrojovy_monitor",
+  "sources": 6,
+  "checked_ok": 6,
+  "changed": 0,
+  "initial_baselines": 6,
+  "errors": [],
+  "note": "Detekce změny stránky není ověření faktu ani automatická aktualizace článku."
 }

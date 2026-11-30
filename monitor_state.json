@@ -1,1 +1,44 @@
-{}
+{
+  "psp-stret-221": {
+    "digest": "83ea8935be3dadf8d056d0bdf380dd043cc1d59ddeda10c7d4581bfa61a318de",
+    "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=221",
+    "label": "PSP – zákon o střetu zájmů, tisk 221",
+    "checked_at": "2026-11-30T07:02:29Z",
+    "changed_at": null
+  },
+  "psp-media-231": {
+    "digest": "36292faf9a697fdbdd81ffdcc93d5f81e54a9ce8d07c12f4d5969766b3bc400f",
+    "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=231",
+    "label": "PSP – média, tisk 231",
+    "checked_at": "2026-11-30T07:02:29Z",
+    "changed_at": null
+  },
+  "mze-dotace": {
+    "digest": "82f53ae86955d267b251e25017be5258ada8c05addec3f97be91cc473864c809",
+    "url": "https://mze.gov.cz/public/portal/mze/tiskovy-servis/tiskove-zpravy/mladi-zemedelci-dostanou-0-5-miliardy-korun-na-investice-do-vyroby-potravin-pujdou-2-3-miliardy",
+    "label": "MZe – doporučené zemědělské dotace",
+    "checked_at": "2026-11-30T07:02:29Z",
+    "changed_at": null
+  },
+  "szif-eu": {
+    "digest": "bc90762121372d10893f0d02ebb650fa5e7425ed55da2e4fa3161390ab94fcc6",
+    "url": "https://szif-novy.gov.cz/szif-zverejnuje-vysledky-analyzy-pozastavenych-plateb-a-dalsi-postup-vuci-evropske-komisi",
+    "label": "SZIF – přerušení refundace EK",
+    "checked_at": "2026-11-30T07:02:29Z",
+    "changed_at": null
+  },
+  "pgrlf-vymahani": {
+    "digest": "664fa9f984ac44f2adda0402da3a702c6fcdc9738b579301824517b6012dc085",
+    "url": "https://www.pgrlf.cz/2026/07/20/pgrlf-pristoupil-k-soudnimu-vymahani-podpory-u-28-spolecnosti-z-koncernu-agrofert/",
+    "label": "PGRLF – vymáhání podpory",
+    "checked_at": "2026-11-30T07:02:29Z",
+    "changed_at": null
+  },
+  "vlada-trestni": {
+    "digest": "27410060dd0489bf1fa4ca969ff208064e2d35ae3310dea3d6f0b68e7deb8889",
+    "url": "https://vlada.gov.cz/cz/media-centrum/aktualne/vysledky-jednani-vlady-26--rijna-2026-229527/",
+    "label": "Vláda – novela trestního řádu",
+    "checked_at": "2026-11-30T07:02:29Z",
+    "changed_at": null
+  }
+}
