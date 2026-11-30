@@ -50,7 +50,7 @@ def main():
   except Exception as e:
    errors.append(f"{key}: {type(e).__name__}: {e}")
    # Never mark failed network checks as changes or rewrite previous fingerprint.
- status={'last_checked':today,'mode':'zdrojovy_monitor','sources':len(src),'checked_ok':len(src)-len(errors),'changed':len(changes),'initial_baselines':new,'errors':errors,'note':'Detekce změny stránky není ověření faktu ani automatická aktualizace článku.'}
+ status={'last_checked':today,'mode':'zdrojovy_monitor','sources':len(src),'checked_ok':len(src)-len(errors),'coverage_complete':len(errors)==0,'changed':len(changes),'initial_baselines':new,'errors':errors,'note':'Detekce změny stránky není ověření faktu ani automatická aktualizace článku.'}
  sp.write_text(json.dumps(after,ensure_ascii=False,indent=2)+'\n')
  (ROOT/'data/check_status.json').write_text(json.dumps(status,ensure_ascii=False,indent=2)+'\n')
  print(json.dumps({'changes':changes,'errors':errors,'status':status},ensure_ascii=False))

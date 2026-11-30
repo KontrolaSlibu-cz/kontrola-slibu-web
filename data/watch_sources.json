@@ -29,6 +29,52 @@
       "id": "vlada-trestni",
       "label": "Vláda – novela trestního řádu",
       "url": "https://vlada.gov.cz/cz/media-centrum/aktualne/vysledky-jednani-vlady-26--rijna-2026-229527/"
+    },
+    {
+      "id": "vlada-program",
+      "label": "Vláda ČR – programové prohlášení",
+      "url": "https://vlada.gov.cz/cz/vlada/programove-prohlaseni/programove-prohlaseni-vlady-224629/"
+    },
+    {
+      "id": "vlada-jednani",
+      "label": "Vláda ČR – přehled jednání vlády",
+      "url": "https://vlada.gov.cz/cz/vlada/jednani-vlady/"
+    },
+    {
+      "id": "psp-tisky",
+      "label": "Poslanecká sněmovna – přehled tisků",
+      "url": "https://www.psp.cz/sqw/sntisk.sqw"
+    },
+    {
+      "id": "psp-eet-189",
+      "label": "Poslanecká sněmovna – EET, tisk 189",
+      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=189"
+    },
+    {
+      "id": "psp-portal-data",
+      "label": "Poslanecká sněmovna – otevřená data",
+      "url": "https://www.psp.cz/sqw/hp.sqw?k=1300"
+    },
+    {
+      "id": "mze-portal",
+      "label": "Ministerstvo zemědělství – tiskový servis",
+      "url": "https://mze.gov.cz/public/portal/mze/tiskovy-servis"
+    },
+    {
+      "id": "mmr-portal",
+      "label": "Ministerstvo pro místní rozvoj – aktuality",
+      "url": "https://mmr.gov.cz/cs/ostatni/web/novinky"
+    },
+    {
+      "id": "mz-portal",
+      "label": "Ministerstvo zdravotnictví – aktuality",
+      "url": "https://mzd.gov.cz/category/tiskove-zpravy/"
+    },
+    {
+      "id": "mf-portal",
+      "label": "Ministerstvo financí – tiskové zprávy",
+      "url": "https://www.mfcr.cz/cs/ministerstvo/media/tiskove-zpravy"
     }
-  ]
+  ],
+  "note": "Rozšířený seznam je návrh monitoringu; nové adresy potřebují první úspěšný živý test. Síťové chyby se evidují, nejsou důkazem změn."
 }
