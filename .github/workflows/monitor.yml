@@ -1,0 +1,50 @@
+
+name: Kontrola změn primárních zdrojů
+
+on:
+  schedule:
+    - cron: '15 6 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Kontrola zdrojů
+        run: |
+          python scripts/monitor_sources.py > monitor_result.json
+
+      - name: Uložit kontrolní stav
+        run: |
+          git config user.name "KontrolaSlibu monitor"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add monitor_state.json data/check_status.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Monitoring zdrojů"
+            git push
+          fi
+
+      - name: Vytvořit upozornění na změny
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import json, subprocess
+          result = json.load(open('monitor_result.json'))
+          for item in result['changes']:
+              subprocess.run([
+                  'gh', 'issue', 'create',
+                  '--title', 'Změna zdroje: ' + item['label'],
+                  '--body', 'Automatická detekce změny, vyžaduje redakční ověření. Zdroj: ' + item['url']
+              ], check=True)
+          PY
