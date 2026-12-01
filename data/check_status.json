@@ -1,10 +1,14 @@
 {
-  "last_checked": "2026-11-30T07:02:57Z",
+  "last_checked": "2026-12-01T08:38:14Z",
   "mode": "zdrojovy_monitor",
-  "sources": 6,
-  "checked_ok": 6,
-  "changed": 0,
-  "initial_baselines": 0,
-  "errors": [],
+  "sources": 15,
+  "checked_ok": 13,
+  "coverage_complete": false,
+  "changed": 2,
+  "initial_baselines": 7,
+  "errors": [
+    "psp-tisky: URLError: <urlopen error timed out>",
+    "mz-portal: HTTPError: HTTP Error 404: Not Found"
+  ],
   "note": "Detekce změny stránky není ověření faktu ani automatická aktualizace článku."
 }
