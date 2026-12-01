@@ -1,0 +1,239 @@
+{
+  "updated": "2026-11-30",
+  "scope": "Pracovní redakční kontrola; není úplný přepis televizních debat ani konečné politické hodnocení.",
+  "pensions": [
+    {
+      "title": "Hranice důchodového věku 65 let",
+      "party": "ANO / Motoristé sobě",
+      "promise": "Vrátit/zastropovat důchodový věk na 65 letech",
+      "status": "legislativa_neuzavrena",
+      "fact": "Programy obou stran a programové prohlášení obsahují hranici 65 let. Doložený tisk 270 se soustředí na věkové valorizace a práci v důchodu; samotné dosažení stropu není tímto tiskem doloženo.",
+      "next": "Sledovat samostatnou novelu stropu, účinnost a konečný text zákona.",
+      "sources": [
+        {
+          "title": "Program ANO 2025",
+          "url": "https://www.anobudelip.cz/file/edee/ke-stazeni/volebni-program-2025.pdf"
+        },
+        {
+          "title": "Program Motoristé sobě 2025",
+          "url": "https://motoristesobe.cz/program2025"
+        },
+        {
+          "title": "PSP – tisk 270",
+          "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=270"
+        }
+      ]
+    },
+    {
+      "title": "Valorizace průměrného důchodu v lednu 2027",
+      "party": "Vládní opatření",
+      "promise": "Zvýšení důchodů; není totožné s návratem původního valorizačního vzorce",
+      "status": "schvalene_opatreni",
+      "fact": "Vláda schválila parametry běžné valorizace: základní výměra +270 Kč na 5 170 Kč měsíčně, průměrný důchod má stoupnout o 304 Kč na 22 196 Kč. Jednorázový příspěvek 2 000 Kč byl součástí dalšího legislativního postupu; nelze jej vydávat za opakující se měsíční valorizaci.",
+      "next": "Ověřit vyhlášení a aplikaci jednorázového příspěvku a výsledky zákonodárného procesu.",
+      "sources": [
+        {
+          "title": "MPSV – valorizace 2027",
+          "url": "https://mpsv.gov.cz/vlada-schvalila-valorizaci-duchodu-prumerny-duchod-vzroste-na-22-196-korun-k-tomu-duchodci-obdrzi-jednorazove-2-000-korun-navic"
+        },
+        {
+          "title": "e-Sbírka – nařízení 177/2026",
+          "url": "https://e-sbirka.gov.cz/sb/2026/177?zalozka=duvodovazprava"
+        }
+      ]
+    },
+    {
+      "title": "Věkové příplatky seniorům",
+      "party": "ANO / vláda",
+      "promise": "Věkové valorizace od 80 let",
+      "status": "legislativa_neuzavrena",
+      "fact": "Návrh ve sněmovním tisku 270 prošel druhým čtením 4. 11. 2026 a Sněmovna novelu schválila 27. 11. 2026. Účinnost a definitivní znění je nutné ověřit po dokončení legislativního procesu. Výše v návrhu se liší od všech jednotlivých částek uvedených v kampani ANO.",
+      "next": "Srovnat každou hranici 80/85/90/95 let s definitivním zákonem.",
+      "sources": [
+        {
+          "title": "Program ANO 2025",
+          "url": "https://www.anobudelip.cz/file/edee/ke-stazeni/volebni-program-2025.pdf"
+        },
+        {
+          "title": "PSP – tisk 270",
+          "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=270"
+        },
+        {
+          "title": "Zpravodajství ČT / schválení novely",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/poslanci-maji-v-patek-schvalovat-zdaneni-rafinerii-a-zmeny-v-duchodech-379996"
+        }
+      ]
+    },
+    {
+      "title": "Změna valorizačního vzorce",
+      "party": "ANO / vláda",
+      "promise": "Zohledňovat polovinu růstu reálných mezd",
+      "status": "neovereno",
+      "fact": "Závazek je v programu ANO i ve vládním prohlášení. Běžná valorizace od ledna 2027 sama o sobě nedokazuje přijetí nového obecného vzorce.",
+      "next": "Zkontrolovat změnu § 67 zákona o důchodovém pojištění.",
+      "sources": [
+        {
+          "title": "Programové prohlášení vlády",
+          "url": "https://vlada.gov.cz/cz/vlada/programove-prohlaseni/programove-prohlaseni-vlady-224629"
+        },
+        {
+          "title": "ČSSZ – důchodová reforma",
+          "url": "https://www-in.cssz.cz/web/cz/duchodova-reforma"
+        }
+      ]
+    },
+    {
+      "title": "Přepočet důchodu při práci",
+      "party": "ANO / vláda",
+      "promise": "Každý odpracovaný rok a automatický přepočet důchodu",
+      "status": "legislativa_neuzavrena",
+      "fact": "Příslušné změny obsahuje návrh ve sněmovním tisku 270. Samotné předložení či schválení Sněmovnou není totéž co zavedený každoroční automatický přepočet.",
+      "next": "Zkontrolovat konečné znění, počátek účinnosti a případné výjimky pro OSVČ.",
+      "sources": [
+        {
+          "title": "Programové prohlášení vlády",
+          "url": "https://vlada.gov.cz/cz/vlada/programove-prohlaseni/programove-prohlaseni-vlady-224629"
+        },
+        {
+          "title": "PSP – tisk 270",
+          "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=270"
+        }
+      ]
+    }
+  ],
+  "taxes": [
+    {
+      "title": "Závazek nezvyšovat žádné daně",
+      "status": "slib",
+      "fact": "Výslovný závazek vlády uvedený v programovém prohlášení. Program ANO slibuje postupné snižování daní; Motoristé odmítají jejich zvyšování.",
+      "date": "2025/2026",
+      "sources": [
+        {
+          "title": "Programové prohlášení vlády",
+          "url": "https://vlada.gov.cz/cz/vlada/programove-prohlaseni/programove-prohlaseni-vlady-224629"
+        },
+        {
+          "title": "ANO program 2025",
+          "url": "https://www.anobudelip.cz/file/edee/ke-stazeni/volebni-program-2025.pdf"
+        },
+        {
+          "title": "Motoristé – program 2025",
+          "url": "https://motoristesobe.cz/program2025"
+        }
+      ]
+    },
+    {
+      "title": "Mimořádná daň z rafinérských marží",
+      "status": "schvaleno_ps",
+      "fact": "Vládní návrh na mimořádné zdanění části nárůstu marží rafinerií za roky 2026–2027 schválila Poslanecká sněmovna 27. 11. 2026. K 30. 11. 2026 tím ještě není doloženo definitivní vyhlášení zákona.",
+      "date": "27. 11. 2026",
+      "sources": [
+        {
+          "title": "MF – návrh vlády",
+          "url": "https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/vlada-schvalila-navrh-mf-na-mimoradne-zdaneni-naru-65226"
+        },
+        {
+          "title": "PSP – tisk 311",
+          "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=311"
+        },
+        {
+          "title": "ČRo – schválení Sněmovnou",
+          "url": "https://www.irozhlas.cz/zpravy-domov/snemovna-schvalila-mimoradnou-dan-pro-rafinerie-dopadne-na-orlen-unipetrol_2611271500_jor"
+        }
+      ]
+    },
+    {
+      "title": "Spotřební daně z cigaret a tabáku",
+      "status": "drivejsi_zakon",
+      "fact": "Schválený starší harmonogram zvyšuje sazby v letech 2026 a 2027 o 5 % ročně, u zahřívaného tabáku o 15 % ročně. Nejde o nový legislativní návrh současné vlády, změna však nastává za jejího působení.",
+      "date": "1. 1. 2026 a 1. 1. 2027",
+      "sources": [
+        {
+          "title": "MF – změny pro rok 2026",
+          "url": "https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/prehledne-ktere-zmeny-pripravilo-ministerstvo-fina-62343"
+        }
+      ]
+    },
+    {
+      "title": "Spotřební daň z alternativních nikotinových výrobků",
+      "status": "drivejsi_zakon",
+      "fact": "Podle zveřejněného harmonogramu má sazba u náplní do elektronických cigaret v roce 2027 dosáhnout 10 Kč/ml a u nikotinových sáčků 1,70 Kč/g.",
+      "date": "2027",
+      "sources": [
+        {
+          "title": "MF – změny pro rok 2026",
+          "url": "https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/prehledne-ktere-zmeny-pripravilo-ministerstvo-fina-62343"
+        }
+      ]
+    },
+    {
+      "title": "Nové sektorové daně",
+      "status": "zamer",
+      "fact": "Ministryně financí 30. 11. 2026 podle Reuters uvedla záměr dohodnout další sektorové daně do konce roku, se zamýšlenou účinností od roku 2028. Bez přijatého textu nelze uvést konkrétní sazby ani tvrdit, že zvýšení v roce 2027 je schválené.",
+      "date": "30. 11. 2026",
+      "sources": [
+        {
+          "title": "Reuters – rozhovor 30. 11. 2026",
+          "url": "https://www.reuters.com/legal/transactional/czech-finance-minister-aims-agree-additional-sector-taxes-by-year-end-2026-11-30/"
+        }
+      ]
+    }
+  ],
+  "debates": [
+    {
+      "title": "Superduel Babiš–Fiala, 1. 10. 2025",
+      "link": "https://cnn.iprima.cz/superdebata-lidru-fiala-a-babis-486631",
+      "notes": "Záznam dostupný, výběr ověřených výroků není úplný přepis debaty.",
+      "quotes": [
+        {
+          "speaker": "Andrej Babiš",
+          "paraphrase": "Odmítal referendum o vystoupení ČR z EU a NATO.",
+          "type": "ověřitelný veřejný závazek",
+          "verification": "Demagog doložil dřívější konzistentní postoje",
+          "source": "https://demagog.cz/diskuze/souboj-tezkych-vah"
+        },
+        {
+          "speaker": "Andrej Babiš",
+          "paraphrase": "Uváděl údajné výjimečné veřejné účtování ze svého předchozího vládnutí.",
+          "type": "ověřitelné tvrzení o minulosti, nikoli budoucí slib",
+          "verification": "Demagog upozornil na existenci obdobných materiálů dřívější vlády",
+          "source": "https://demagog.cz/diskuze/souboj-tezkych-vah"
+        },
+        {
+          "speaker": "Andrej Babiš",
+          "paraphrase": "Kritizoval údajné výroky Petra Fialy o voličích ANO.",
+          "type": "politické tvrzení, nikoli slib",
+          "verification": "Demagog zpochybnil toto připsání výroku voličům",
+          "source": "https://demagog.cz/diskuze/souboj-tezkych-vah"
+        }
+      ]
+    },
+    {
+      "title": "Jihomoravská předvolební debata, 1. 9. 2025",
+      "link": "https://demagog.cz/diskuze/predvolebni-debata-z-jihomoravskeho-kraje",
+      "notes": "Uvedené výroky Aleny Schillerové jsou zpětná tvrzení o předchozí vládě, nikoli sliby nové vlády.",
+      "quotes": [
+        {
+          "speaker": "Alena Schillerová",
+          "paraphrase": "Mluvila o zvýšení daní za Fialovy vlády přibližně o 73 miliard Kč a o zpomalení valorizací.",
+          "type": "zpětné empirické tvrzení",
+          "verification": "Demagog uvádí odpovídající odhad okolo 75 miliard a změny valorizací",
+          "source": "https://demagog.cz/diskuze/predvolebni-debata-z-jihomoravskeho-kraje"
+        },
+        {
+          "speaker": "Alena Schillerová",
+          "paraphrase": "Tvrdila, že v návrhu rozpočtu chybějí zákonné přílohy.",
+          "type": "zpětné empirické tvrzení",
+          "verification": "Demagog vysvětlil, že některé obvyklé doprovodné podklady chyběly, nešlo však o povinné zákonné přílohy.",
+          "source": "https://demagog.cz/diskuze/predvolebni-debata-z-jihomoravskeho-kraje"
+        }
+      ]
+    },
+    {
+      "title": "Macinka, Hřib, Maláčová – debata o EU, září 2025",
+      "link": "https://cnn.iprima.cz/sledujte-debatu-s-hribem-malacovou-a-macinkou-nemenit-reformovat-nebo-opustit-eu-487203",
+      "notes": "Záznam existuje, ale není zde ověřen úplný doslovný přepis Macinkových závazků.",
+      "quotes": []
+    }
+  ]
+}
