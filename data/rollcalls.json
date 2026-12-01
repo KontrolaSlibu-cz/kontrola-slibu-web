@@ -1,0 +1,235 @@
+{
+  "archived_at": "2026-12-01",
+  "disclaimer": "V této verzi jde jen o ověřený výřez jmenného záznamu; kompletní seznam bude zveřejněn až po importu všech hlasů a součtové kontrole.",
+  "votes": [
+    {
+      "id": "babis",
+      "name": "Andrej Babiš",
+      "subject": "Žádost o souhlas s trestním stíháním – věc Čapí hnízdo",
+      "date": "5. 3. 2026",
+      "time": "19:10",
+      "meeting": 11,
+      "number": 7,
+      "psp_id": 86779,
+      "totals": {
+        "A": 104,
+        "N": 81,
+        "Z": 1,
+        "M": 14,
+        "0": 0
+      },
+      "people": [
+        {
+          "name": "Ivan Adamec",
+          "vote": "N"
+        },
+        {
+          "name": "Jana Berkovcová",
+          "vote": "A"
+        },
+        {
+          "name": "Denis Doksanský",
+          "vote": "A"
+        },
+        {
+          "name": "Matěj Ondřej Havel",
+          "vote": "N"
+        },
+        {
+          "name": "Matěj Hlavatý",
+          "vote": "N"
+        },
+        {
+          "name": "Jiří Mašek",
+          "vote": "A"
+        },
+        {
+          "name": "Irena Němcová",
+          "vote": "A"
+        },
+        {
+          "name": "Jana Patková",
+          "vote": "M"
+        },
+        {
+          "name": "Petr Sadovský",
+          "vote": "A"
+        },
+        {
+          "name": "Renata Vesecká",
+          "vote": "A"
+        },
+        {
+          "name": "Jiří Vojáček",
+          "vote": "N"
+        },
+        {
+          "name": "Ondřej Babka",
+          "vote": "A"
+        },
+        {
+          "name": "Jan Bartošek",
+          "vote": "N"
+        },
+        {
+          "name": "Jan Bauer",
+          "vote": "N"
+        },
+        {
+          "name": "Veronika Kovářová",
+          "vote": "N"
+        },
+        {
+          "name": "Miroslav Krejčí",
+          "vote": "A"
+        },
+        {
+          "name": "Roman Kubíček",
+          "vote": "A"
+        },
+        {
+          "name": "Martin Kupec",
+          "vote": "A"
+        },
+        {
+          "name": "Pavla Pivoňka Vaňková",
+          "vote": "N"
+        },
+        {
+          "name": "František Talíř",
+          "vote": "N"
+        },
+        {
+          "name": "Karel Tureček",
+          "vote": "A"
+        },
+        {
+          "name": "Adam Vojtěch",
+          "vote": "A"
+        },
+        {
+          "name": "Libor Vondráček",
+          "vote": "A"
+        },
+        {
+          "name": "Jana Bačíková",
+          "vote": "N"
+        },
+        {
+          "name": "Lenka Dražilová",
+          "vote": "A"
+        },
+        {
+          "name": "Irena Ferčíková Konečná",
+          "vote": "N"
+        },
+        {
+          "name": "Petr Fiala",
+          "vote": "N"
+        },
+        {
+          "name": "Jana Filipovičová",
+          "vote": "N"
+        },
+        {
+          "name": "Josef Flek",
+          "vote": "N"
+        },
+        {
+          "name": "Petr Hladík",
+          "vote": "N"
+        },
+        {
+          "name": "Libor Hoppe",
+          "vote": "N"
+        },
+        {
+          "name": "Jiří Horák",
+          "vote": "N"
+        },
+        {
+          "name": "Miloslav Janulík",
+          "vote": "A"
+        },
+        {
+          "name": "Jakub Krainer",
+          "vote": "N"
+        },
+        {
+          "name": "Jana Krutáková",
+          "vote": "N"
+        },
+        {
+          "name": "Petr Macinka",
+          "vote": "A"
+        },
+        {
+          "name": "Taťána Malá",
+          "vote": "A"
+        },
+        {
+          "name": "Pavel Outrata",
+          "vote": "A"
+        },
+        {
+          "name": "Patrik Pařil",
+          "vote": "A"
+        },
+        {
+          "name": "Alena Schillerová",
+          "vote": "A"
+        },
+        {
+          "name": "Vendula Svobodová",
+          "vote": "N"
+        },
+        {
+          "name": "Lucie Šafránková",
+          "vote": "A"
+        },
+        {
+          "name": "Miroslav Ševčík",
+          "vote": "A"
+        },
+        {
+          "name": "David Štolpa",
+          "vote": "A"
+        },
+        {
+          "name": "Václav Trojan",
+          "vote": "A"
+        },
+        {
+          "name": "Vlastimil Válek",
+          "vote": "N"
+        },
+        {
+          "name": "Lubomír Wenzl",
+          "vote": "A"
+        }
+      ],
+      "complete": false,
+      "source": "https://psp.cz/cgi-bin/win/sqw/hlasy.sqw?g=86779&kl=1&o=10"
+    },
+    {
+      "id": "okamura",
+      "name": "Tomio Okamura",
+      "subject": "Žádost o souhlas s trestním stíháním – věc sp. zn. 1 T 95/2025",
+      "date": "5. 3. 2026",
+      "time": "19:13",
+      "meeting": 11,
+      "number": 9,
+      "psp_id": 86781,
+      "totals": {
+        "A": 104,
+        "N": 82,
+        "Z": 0,
+        "M": 14,
+        "0": 0
+      },
+      "people": [],
+      "complete": false,
+      "source": "https://psp.cz/cgi-bin/win/sqw/hlasy.sqw?g=86781&kl=1&o=10"
+    }
+  ]
+}
