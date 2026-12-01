@@ -1,0 +1,38 @@
+{
+  "checked_at": "2026-12-01",
+  "stenogram_url": "https://www.psp.cz/eknih/2025ps/stenprot/011schuz/s011062.htm",
+  "votes": [
+    {
+      "id": "babis-2026-03-05",
+      "person": "Andrej Babiš",
+      "date": "5. 3. 2026, 19:10",
+      "vote_no": 7,
+      "psp_vote_id": 86779,
+      "for": 104,
+      "against": 81,
+      "abstained": 1,
+      "present": 186,
+      "result": "Sněmovna schválila nesouhlas s trestním stíháním (nevydán).",
+      "context": "Žádost o souhlas s trestním stíháním v souvislosti s kauzou Čapí hnízdo.",
+      "note": "V hlasování č. 6 byl předchozí pokus označen za zmatečný; rozhodující je č. 7.",
+      "official_url": "https://www.psp.cz/sqw/hlasy.sqw?G=86779",
+      "stenogram_url": "https://www.psp.cz/eknih/2025ps/stenprot/011schuz/s011062.htm"
+    },
+    {
+      "id": "okamura-2026-03-05",
+      "person": "Tomio Okamura",
+      "date": "5. 3. 2026, večer",
+      "vote_no": 9,
+      "psp_vote_id": 86781,
+      "for": 104,
+      "against": 82,
+      "abstained": 0,
+      "present": 186,
+      "result": "Sněmovna schválila nesouhlas s trestním stíháním (nevydán).",
+      "context": "Žádost o souhlas s trestním stíháním ve věci sp. zn. 1 T 95/2025, související s předvolební plakátovou kampaní SPD.",
+      "note": "Hlasování č. 8 se týkalo pouze návrhu tajného hlasování; rozhodnutí o vydání je hlasování č. 9.",
+      "official_url": "https://www.psp.cz/sqw/hlasy.sqw?G=86781",
+      "stenogram_url": "https://www.psp.cz/eknih/2025ps/stenprot/011schuz/s011062.htm"
+    }
+  ]
+}
