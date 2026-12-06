@@ -1,0 +1,85 @@
+{
+  "period": "23.–30. listopadu 2026",
+  "as_of": "2026-11-30",
+  "time_caveat": "Výsledky jednání vlády dne 30. 11. 2026 nebyly při zpracování potvrzeny. Jde o výpis ranního automatického přehledu doplněný o odkazy na primární zdroje.",
+  "source": "Automatizace „Týdenní monitoring vlády a Agrofertu“, dokončena 30. 11. 2026 v 08:28 SEČ; ověřené veřejné úřední odkazy jsou níže.",
+  "summary": "Pro týden 23.–30. 11. nebyl potvrzen nový doklad dostatečný pro změnu výsledného hodnocení některého konkrétního slibu. Informace o výsledcích vlády a stavu dotací jsou uvedeny odděleně.",
+  "items": [
+    {
+      "id": "GOV-2026-11-23-A",
+      "date": "2026-11-23",
+      "group": "Vláda",
+      "title": "Mandát na mimořádné zasedání Evropské rady",
+      "fact": "V přehledu výsledků vlády 23. 11. bylo uvedeno schválení mandátu na zasedání Evropské rady 26.–27. 11.",
+      "qualification": "Schválený mandát není sám o sobě dokladem splnění konkrétního volebního slibu.",
+      "new_this_week": true,
+      "source_url": "https://vlada.gov.cz/cz/media-centrum/aktualne/vysledky-jednani-vlady-23--listopadu-2026-230261/"
+    },
+    {
+      "id": "GOV-2026-11-23-B",
+      "date": "2026-11-23",
+      "group": "Vláda",
+      "title": "Bod k rezervoáru migrační solidarity stažen",
+      "fact": "Vládní přehled uvádí stažení bodu týkajícího se pozice ČR k evropskému mechanismu migrační solidarity.",
+      "qualification": "Stažení bodu nelze zaměnit za přijetí ani odmítnutí mechanismu.",
+      "new_this_week": true,
+      "source_url": "https://vlada.gov.cz/cz/media-centrum/aktualne/vysledky-jednani-vlady-23--listopadu-2026-230261/"
+    },
+    {
+      "id": "GOV-2026-11-30-PLAN",
+      "date": "2026-11-30",
+      "group": "Vláda",
+      "title": "Další jednání vlády plánováno na 30. listopadu",
+      "fact": "Vláda oznámila pravidelnou schůzi na 30. 11. od 11:00 a zveřejnila odkaz na program v ODok.",
+      "qualification": "Pouze oznámené jednání, výsledky nejsou v této verzi ověřeny.",
+      "new_this_week": true,
+      "source_url": "https://vlada.gov.cz/cz/media-centrum/ocekavane-udalosti/x-230352/"
+    },
+    {
+      "id": "LEG-2026-221",
+      "date": "2026-11-30",
+      "group": "Legislativa",
+      "title": "Novela zákona o střetu zájmů – tisk 221",
+      "fact": "Veřejná sněmovní evidence obsahuje tisk 221, návrh novely zákona o střetu zájmů.",
+      "qualification": "Bez nového ověřeného hlasování či účinné novely; týdenní monitoring změnu právního stavu nepotvrdil.",
+      "new_this_week": false,
+      "source_url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=221"
+    },
+    {
+      "id": "EET-2026",
+      "date": "2026-11-30",
+      "group": "Legislativa",
+      "title": "EET 2.0 – zákon podepsán, provoz plánován od 2027",
+      "fact": "Oficiální web EET uvádí podpis zákona prezidentem a start evidence 1. 1. 2027.",
+      "qualification": "Nejde o novou událost týdne; nezakládá nové hodnocení dalších programových závazků.",
+      "new_this_week": false,
+      "source_url": "https://eet.gov.cz/cs/pro-media/tiskove-zpravy/2026/prezident-podepsal-zakon-o-eet-2-0-evidence-trzeb-1315"
+    },
+    {
+      "id": "MZE-2026-11-19",
+      "date": "2026-11-19",
+      "group": "Dotace a zemědělství",
+      "title": "Doporučené projekty 8. kola rozvoje venkova",
+      "fact": "MZe 19. 11. informovalo o doporučených projektech; v seznamu jsou i projekty koncernu Agrofert.",
+      "qualification": "Doporučení není rozhodnutí o poskytnutí podpory ani doklad výplaty; tato událost předchází sledovanému týdnu.",
+      "new_this_week": false,
+      "source_url": "https://mze.gov.cz/public/portal/mze/tiskovy-servis/tiskove-zpravy/mladi-zemedelci-dostanou-0-5-miliardy-korun-na-investice-do-vyroby-potravin-pujdou-2-3-miliardy"
+    },
+    {
+      "id": "SZIF-2026-01",
+      "date": "2026-01-06",
+      "group": "Dotace a zemědělství",
+      "title": "SZIF rozlišuje zahájení řízení, rozhodnutí a konečnou vratku",
+      "fact": "SZIF v dřívější úřední odpovědi vysvětlil, že výše potenciálních vratek vzniká podle jednotlivých správních řízení.",
+      "qualification": "Nejde o nové rozhodnutí tohoto týdne ani o potvrzení skutečného vrácení prostředků.",
+      "new_this_week": false,
+      "source_url": "https://szif.gov.cz/cs/CmDocument?rid=%2Fapa_anon%2Fcs%2Fdokumenty_ke_stazeni%2Fsystemova_navigace%2Finformace_a_aktuality%2Fzadosti_o_informace%2Fseznam_podanych_zadosti_o_informace%2F1736253839432%2F1754312610737%2F1770046025295.pdf"
+    }
+  ],
+  "unresolved": [
+    "Přesné aktuální stavy jednotlivých řízení PGRLF, SZIF a případné skutečné vratky nebyly za sledovaný týden potvrzeny.",
+    "Pozastavení refundací prostředků EU není doloženo jako konečná vratka; nové rozhodnutí EK nebylo pro tento týden ověřeno.",
+    "Nelze bez samostatných dokumentů měnit hodnocení slibů o médiích, EET, rozpočtu, zemědělství ani střetu zájmů.",
+    "Po zveřejnění výsledků jednání vlády 30. 11. je třeba provést doplňkovou kontrolu."
+  ]
+}

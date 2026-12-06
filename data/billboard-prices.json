@@ -1,0 +1,90 @@
+{
+  "version": "2026-11-30-1",
+  "checked_at": "2026-12-01",
+  "baseline": "2025-12-15",
+  "baseline_note": "U hypoték srovnání listopad 2025 s posledním zveřejněným údajem (říjen 2026); listopad 2026 zatím není publikován. U elektřiny roční údaje regulované složky 2025/2026. Nejde o porovnání stejných měsíců u všech položek.",
+  "campaign_source": {
+    "title": "Dokumentace billboardových témat ANO 2025 – Seznam Zprávy, 22. 5. 2026",
+    "url": "https://www.seznamzpravy.cz/clanek/ekonomika-byznys-reality-hypoteka-hypoteky-mely-zlevnit-ale-je-to-naopak-a-muze-byt-i-hur-306776"
+  },
+  "items": [
+    {
+      "id": "ANO-BB-HYP",
+      "party": "ANO",
+      "slogan": "Levnější hypotéky",
+      "unit": "% p. a.",
+      "label": "Průměrná realizovaná úroková sazba nových hypoték (bez refinancování)",
+      "baseline_value": 4.48,
+      "baseline_label": "11/2025",
+      "current_value": 5.24,
+      "current_label": "10/2026",
+      "direction": "up",
+      "delta_label": "+0,76 procentního bodu",
+      "interpretation": "Sazba skutečně sjednaných nových hypoték se oproti listopadu 2025 zvýšila. Poslední zveřejněná srovnatelná hodnota je za říjen 2026; údaj za listopad 2026 se teprve očekává. Změnu sazby nelze bez další analýzy celou přičítat vládě.",
+      "limits": "Hypoteční úroky ovlivňují zejména tržní sazby, bankovní konkurence a měnová politika; vládní opatření mohou mít dílčí vliv. Poslední zveřejněný měsíc je říjen 2026, nikoli dnešní sazba každé banky.",
+      "sources": [
+        {
+          "title": "ČBA Hypomonitor – listopad 2025 (4,48 %)",
+          "url": "https://www.cbamonitor.cz/aktuality/cba-hypomonitor-stale-silny-zaver-roku-s-hypotecni-sazbou-pod-45"
+        },
+        {
+          "title": "ČBA Hypomonitor – říjen 2026",
+          "url": "https://www.cbamonitor.cz/aktuality/cba-hypomonitor-pokracujici-podzimni-sila-pri-mirne-vyssi-sazbe-524"
+        }
+      ]
+    },
+    {
+      "id": "ANO-BB-ENE",
+      "party": "ANO",
+      "slogan": "Levnější energie",
+      "unit": "Kč/MWh",
+      "label": "Průměrná regulovaná složka ceny elektřiny – nízké napětí (domácnosti a podnikatelé), bez DPH",
+      "baseline_value": 2772,
+      "baseline_label": "rok 2025",
+      "current_value": 2352,
+      "current_label": "rok 2026",
+      "direction": "down",
+      "delta_label": "−420 Kč/MWh (−15,1 %)",
+      "interpretation": "Regulovaná složka podle ERÚ meziročně klesla. Po rozhodnutí vlády z 16. 12. 2025 stát od ledna 2026 financuje příspěvek na POZE. Tento výsledek se týká části ceny, nikoli všech účtů domácností.",
+      "limits": "Nejde o konečnou cenu silové elektřiny ani o univerzální cenu pro domácnost. Celkový účet se liší podle dodavatele, tarifu, spotřeby a fixace. Údaj pro 2026 platí jako roční regulovaná sazba, nikoli cena z listopadové faktury.",
+      "sources": [
+        {
+          "title": "ERÚ – změna regulovaných cen pro rok 2026",
+          "url": "https://eru.gov.cz/eru-vydal-zmenovy-cenovy-vymer-kterym-upravuje-regulovane-ceny-na-rok-2026"
+        },
+        {
+          "title": "ČSÚ – ceny elektřiny v říjnu 2026 meziročně −10,3 % (jiná metodika)",
+          "url": "https://csu.gov.cz/rychle-informace/indexy-spotrebitelskych-cen-inflace-rijen-2026"
+        }
+      ]
+    },
+    {
+      "id": "ANO-BB-TAX",
+      "party": "ANO",
+      "slogan": "Nižší daně",
+      "label": "Více druhů daní – je nutné stanovit konkrétní sazbu, základ i poplatníka",
+      "pending": true,
+      "interpretation": "Téma doložené v předvolební billboardové kampani. Srovnání konkrétních daňových sazeb vyžaduje rozpad na jednotlivé daně a termíny účinnosti.",
+      "sources": [
+        {
+          "title": "Dokumentace billboardových témat (Seznam Zprávy)",
+          "url": "https://www.seznamzpravy.cz/clanek/ekonomika-byznys-reality-hypoteka-hypoteky-mely-zlevnit-ale-je-to-naopak-a-muze-byt-i-hur-306776"
+        }
+      ]
+    },
+    {
+      "id": "ANO-BB-HEALTH",
+      "party": "ANO",
+      "slogan": "Kratší čekání u lékaře",
+      "label": "Čekací doby podle konkrétní odbornosti a regionu",
+      "pending": true,
+      "interpretation": "Téma billboardové kampaně; bez srovnatelné veřejné časové řady a vymezení oboru nelze uvést férovou změnu.",
+      "sources": [
+        {
+          "title": "Dokumentace billboardových témat (Seznam Zprávy)",
+          "url": "https://www.seznamzpravy.cz/clanek/ekonomika-byznys-reality-hypoteka-hypoteky-mely-zlevnit-ale-je-to-naopak-a-muze-byt-i-hur-306776"
+        }
+      ]
+    }
+  ]
+}

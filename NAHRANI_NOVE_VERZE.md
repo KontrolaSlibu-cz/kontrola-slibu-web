@@ -1,10 +1,25 @@
-# Nasazení v3 do GitHub Pages
+# KontrolaSlibů – sjednocená verze (1. prosince 2026)
 
-1. Před aktualizací stáhněte kopii současného `data/promises.json`, pokud existuje, a zaznamenejte poslední commit. Neslučujte bez rozmyslu již provedené redakční změny.
-2. Z veřejného ZIPu nahrajte strukturu souborů do kořene repozitáře `KontrolaSlibu-cz/kontrola-slibu-web`. Zachovejte `assets/`, `data/`, `scripts/` a `.github/workflows/`.
-3. **Nepřepisujte** živé soubory `monitor_state.json` a `data/check_status.json` starými hodnotami z archivu. V publikačním ZIPu jsou proto záměrně vynechány.
-4. V nastavení GitHub Pages nadále ponechte větev `main` a `/(root)`. Po commitu otevřete web, karta **Sliby a výroky**: filtrovat ANO/Motoristé, dále stav, textové hledání, stránkování, odkaz na stránku PDF.
-5. V GitHub Actions spusťte `Kontrola změn primárních zdrojů` a ověřte `data/check_status.json`. Nový seznam má 15 URL, tedy 9 dalších oproti předchozím 6. Některé nové URL se mohou ukázat jako nestabilní; chyby vyřešte upravením `data/watch_sources.json` a znovu otestujte. Zelený běh s nenulovým seznamem `errors` neznamená, že je monitoring kompletní.
-6. Místní redakční editor otevřete na počítači, načtěte `data/promises.json`, vyberte slib, přidejte důkaz a odůvodnění, stáhněte nový JSON a nahrajte jej na GitHub na stejnou cestu. Redakční editor na GitHub nenahrávejte.
+Tento ZIP nahrazuje předchozí dílčí aktualizace. Obsahuje celý web, všechny dříve lokálně připravené datové zdroje, lokální archiv hlasů i monitorovací skripty.
 
-Stále nejde o automatické redakční rozhodování ani plně autonomní publikování. Periodický chod je nutné ověřit po dalším naplánovaném běhu GitHub Actions.
+## Nahrání na GitHub
+
+1. V repozitáři `KontrolaSlibu-cz/kontrola-slibu-web` si nejdřív stáhněte záložní ZIP aktuální větve `main` (Code → Download ZIP).
+2. Rozbalte tento nový archiv a nahrajte **jeho obsah do kořenové složky repozitáře**; zachovejte strukturu `assets/`, `data/`, `clanky/`, `scripts/`, `.github/`. Samotný ZIP na GitHub Pages nestačí.
+3. Nahraďte existující `index.html`, `assets/app.js`, `assets/style.css` a příslušné datové soubory. Nový `hlasovani.html` zajistí funkčnost starších odkazů.
+4. **Nepřepisujte stávající** `monitor_state.json` a `data/check_status.json`, pokud na GitHubu existují. Tyto živé soubory s historií kontrol nejsou součástí tohoto ZIPu.
+5. Pokud jste po 1. 12. 2026 samostatně upravili jiný článek nebo databázi, změny před nahráním sloučte. Nahrání kompletního ZIPu by jinak mohlo vrátit novější úpravu.
+6. Potvrďte Commit changes. Otevřete `https://kontrolaslibu-cz.github.io/kontrola-slibu-web/` a načtěte Ctrl+F5.
+7. Ověřte všechny záložky; v Hlasování otevřete okno Andreje Babiše, vyhledejte jméno a změňte filtr hlasu. U Okamury je zatím lokální seznam jmen prázdný – otevření okna přesto funguje a neúplnost je zřejmá.
+
+## Redakční model
+
+- `data/promises.json`: 514 **pracovních kandidátů**, z nichž 10 je obsahově kontrolovaných; stav a důkazy aktualizujte s odůvodněním.
+- `data/billboard-prices.json`: billboardové ceny; sazba 4,48 % je za **listopad 2025**, sazba 5,24 % za **říjen 2026**. Listopad 2026 nebyl k datu uzávěrky zveřejněn.
+- `data/rollcalls.json`: lokálně uložené *neúplné* individuální hlasy, bez neověřených fotografií.
+- `clanky/data/articles.json`: rozbory v testovací redakční verzi.
+- `data/weekly-monitoring.json`: poslední týdenní podklad, automaticky nepublikuje právní závěry.
+
+## Kontrola před ostrým vydáním
+
+Projekt je stále testovací. Nepovažujte nevydání poslance za rozhodnutí o vině nebo nevině; nevydávejte neúplnou jmennou evidenci za úplnou; nevytvářejte hodnotící závěry o slibech bez individuálních důkazů. Datum redakční kontroly článku není datum prvního publikování.
