@@ -1,0 +1,52 @@
+{
+  "version": "2026-12-08",
+  "title": "Předvolební vystoupení Tomia Okamury s křovinořezem",
+  "event_date": "2025-09-11",
+  "location": "Ostrava",
+  "correction": "Známé vystoupení s křovinořezem se konalo v Ostravě, nikoli na Václavském náměstí. Podobný skeč proběhl rovněž na pražském Jižním Městě.",
+  "source_video": {
+    "title": "iDNES.cz: VIDEO – Okamura v Ostravě ořezal státní rozpočet křovinořezem (12. 9. 2025)",
+    "url": "https://www.idnes.cz/volby/okamura-krovinorez-sekacka.A250912_140056_domaci_mul"
+  },
+  "retrospective": {
+    "title": "PoliCheck (Novinky / Stream): Hledá se Okamurův křovinořez – video",
+    "url": "https://www.stream.cz/policheck/hleda-se-okamuruv-krovinorez-vlada-s-spd-dal-seka-dluhy-65528355"
+  },
+  "report_source": {
+    "title": "PrahaIN – reportáž z mítinku, seznam symbolicky odřezávaných témat",
+    "url": "https://www.prahain.cz/politika/okamura-na-jarmarku-odrezal-po-24652.html"
+  },
+  "items": [
+    {
+      "topic": "Státní dluh",
+      "claim": "Symbolické „osekání“ státního dluhu",
+      "status": "nelze_vyhodnotit",
+      "what_to_check": "Srovnat dluh vládního sektoru a státní dluh ke konci 2025 a 2026; oddělit saldo rozpočtu od stavu dluhu."
+    },
+    {
+      "topic": "Byrokracie",
+      "claim": "Omezení byrokracie",
+      "status": "nelze_vyhodnotit",
+      "what_to_check": "Konkrétní zrušené povinnosti, počty formulářů a doložené administrativní náklady."
+    },
+    {
+      "topic": "Pomoc Ukrajině",
+      "claim": "Omezení výdajů na pomoc Ukrajině",
+      "status": "nelze_vyhodnotit",
+      "what_to_check": "Výdaje státního rozpočtu, vojenská/humanitární pomoc, refundace a přímé příjmy; vymezit přesně pojem pomoci."
+    },
+    {
+      "topic": "Nařízení EU",
+      "claim": "Omezení dopadu nařízení EU",
+      "status": "nelze_vyhodnotit",
+      "what_to_check": "Konkrétně které předpisy a jaké kroky ČR učinila; vnitrostátní vláda nemůže sama zrušit unijní nařízení."
+    },
+    {
+      "topic": "Neziskové organizace",
+      "claim": "Omezení podpory neziskovým organizacím",
+      "status": "nelze_vyhodnotit",
+      "what_to_check": "Rozlišit jednotlivé dotační tituly a příjemce a skutečně vyplacené podpory."
+    }
+  ],
+  "editorial_note": "Křovinořez byl symbolická politická performace, nikoliv soubor přesných, časově ohraničených závazků. Neoznačovat splněno/porušeno bez jednoznačného kritéria a ověřených dat. Neoznačovat celou první vládní sezónu za definitivní konec volebního období."
+}
