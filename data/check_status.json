@@ -1,10 +1,10 @@
 {
-  "last_checked": "2026-12-10T08:09:45Z",
+  "last_checked": "2026-12-11T08:00:39Z",
   "mode": "zdrojovy_monitor",
   "sources": 15,
   "checked_ok": 13,
   "coverage_complete": false,
-  "changed": 4,
+  "changed": 3,
   "initial_baselines": 0,
   "errors": [
     "psp-tisky: URLError: <urlopen error timed out>",
