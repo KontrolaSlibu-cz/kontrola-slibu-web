@@ -1,94 +1,94 @@
 {
   "psp-stret-221": {
-    "digest": "cc0fef2e669d1439487d72025016a31a849f3c96a3fc115ee2c1473d1d05c19a",
+    "digest": "443386c4d00071719b777179c92108724548168e123eedb0ed6d5bcfbdbb2f42",
     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=221",
     "label": "PSP – zákon o střetu zájmů, tisk 221",
-    "checked_at": "2026-12-15T08:08:57Z",
-    "changed_at": "2026-12-15T08:08:57Z"
+    "checked_at": "2026-12-16T07:08:54Z",
+    "changed_at": "2026-12-16T07:08:54Z"
   },
   "psp-media-231": {
-    "digest": "06a0534ae18d6c7cf38e37ed9d02b77e1fb48ff3597dffecb23ab885f7e49f61",
+    "digest": "cb9a1687d4329a49f82c466ed24783a2828d6be0d50d99d9de70da527f6cc4c1",
     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=231",
     "label": "PSP – média, tisk 231",
-    "checked_at": "2026-12-15T08:08:57Z",
-    "changed_at": "2026-12-15T08:08:57Z"
+    "checked_at": "2026-12-16T07:08:54Z",
+    "changed_at": "2026-12-16T07:08:54Z"
   },
   "mze-dotace": {
     "digest": "82f53ae86955d267b251e25017be5258ada8c05addec3f97be91cc473864c809",
     "url": "https://mze.gov.cz/public/portal/mze/tiskovy-servis/tiskove-zpravy/mladi-zemedelci-dostanou-0-5-miliardy-korun-na-investice-do-vyroby-potravin-pujdou-2-3-miliardy",
     "label": "MZe – doporučené zemědělské dotace",
-    "checked_at": "2026-12-15T08:08:57Z",
+    "checked_at": "2026-12-16T07:08:54Z",
     "changed_at": null
   },
   "szif-eu": {
     "digest": "b02dd584c854df095145756f4c5b7ea7eb6222387eb1cf73f00541ba8f23e93b",
     "url": "https://szif-novy.gov.cz/szif-zverejnuje-vysledky-analyzy-pozastavenych-plateb-a-dalsi-postup-vuci-evropske-komisi",
     "label": "SZIF – přerušení refundace EK",
-    "checked_at": "2026-12-15T08:08:57Z",
+    "checked_at": "2026-12-16T07:08:54Z",
     "changed_at": "2026-12-14T08:36:59Z"
   },
   "pgrlf-vymahani": {
-    "digest": "87f9a550726ecfc001f749634367050f44292c7e59cb932ae1a62a3f58a811b1",
+    "digest": "08f687ad1fcd34bbdc1ed034b34d710cfe0620ff352acde35aaa2d249d66fe53",
     "url": "https://www.pgrlf.cz/2026/07/20/pgrlf-pristoupil-k-soudnimu-vymahani-podpory-u-28-spolecnosti-z-koncernu-agrofert/",
     "label": "PGRLF – vymáhání podpory",
-    "checked_at": "2026-12-15T08:08:57Z",
-    "changed_at": "2026-12-15T08:08:57Z"
+    "checked_at": "2026-12-16T07:08:54Z",
+    "changed_at": "2026-12-16T07:08:54Z"
   },
   "vlada-trestni": {
-    "digest": "27410060dd0489bf1fa4ca969ff208064e2d35ae3310dea3d6f0b68e7deb8889",
+    "digest": "e6dc157c328553aabdf9713847ce93bbe23820e0031321a42d7038022f485c42",
     "url": "https://vlada.gov.cz/cz/media-centrum/aktualne/vysledky-jednani-vlady-26--rijna-2026-229527/",
     "label": "Vláda – novela trestního řádu",
-    "checked_at": "2026-12-15T08:08:57Z",
-    "changed_at": null
+    "checked_at": "2026-12-16T07:08:54Z",
+    "changed_at": "2026-12-16T07:08:54Z"
   },
   "vlada-program": {
-    "digest": "7f389f933b667df8846070978bf5535e168c9f9e01ae492e35749d15798cc718",
+    "digest": "dab63d967b5d709d7e89203861c435267c9f0a24801a060abc0403adaef923a9",
     "url": "https://vlada.gov.cz/cz/vlada/programove-prohlaseni/programove-prohlaseni-vlady-224629/",
     "label": "Vláda ČR – programové prohlášení",
-    "checked_at": "2026-12-15T08:08:57Z",
-    "changed_at": "2026-12-15T08:08:57Z"
+    "checked_at": "2026-12-16T07:08:54Z",
+    "changed_at": "2026-12-16T07:08:54Z"
   },
   "vlada-jednani": {
-    "digest": "7947fe39681a0fc01800ec706e35abeac6d6e76a8bb07506c3f06a7f3fc0c41d",
+    "digest": "b5a6f9ec5ad9c04987dd3a144c61d86c8cb203d9165f3269fe6f772e320cffea",
     "url": "https://vlada.gov.cz/cz/vlada/jednani-vlady/",
     "label": "Vláda ČR – přehled jednání vlády",
-    "checked_at": "2026-12-15T08:08:57Z",
-    "changed_at": "2026-12-10T08:09:45Z"
+    "checked_at": "2026-12-16T07:08:54Z",
+    "changed_at": "2026-12-16T07:08:54Z"
   },
   "psp-eet-189": {
     "digest": "86a61b8eca50caaac241dd11c4bc9afe47677df20afb797bab967d6599a7878a",
     "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=189",
     "label": "Poslanecká sněmovna – EET, tisk 189",
-    "checked_at": "2026-12-15T08:08:57Z",
+    "checked_at": "2026-12-16T07:08:54Z",
     "changed_at": null
   },
   "psp-portal-data": {
     "digest": "ea073749839a009086d7e44be350065be36b3bdb0b961dfe105e3cea9fb608ea",
     "url": "https://www.psp.cz/sqw/hp.sqw?k=1300",
     "label": "Poslanecká sněmovna – otevřená data",
-    "checked_at": "2026-12-15T08:08:57Z",
+    "checked_at": "2026-12-16T07:08:54Z",
     "changed_at": null
   },
   "mze-portal": {
     "digest": "fb3f07b223e93354762c4fcb15d216d4bc0b94bdc2efba5198f7bff4efa75e3c",
     "url": "https://mze.gov.cz/public/portal/mze/tiskovy-servis",
     "label": "Ministerstvo zemědělství – tiskový servis",
-    "checked_at": "2026-12-15T08:08:57Z",
+    "checked_at": "2026-12-16T07:08:54Z",
     "changed_at": null
   },
   "mmr-portal": {
     "digest": "30066363aea6f025c58e403c10872330a53b5de2707ef1171e8ca41719dba07c",
     "url": "https://mmr.gov.cz/cs/ostatni/web/novinky",
     "label": "Ministerstvo pro místní rozvoj – aktuality",
-    "checked_at": "2026-12-15T08:08:57Z",
+    "checked_at": "2026-12-16T07:08:54Z",
     "changed_at": "2026-12-15T08:08:57Z"
   },
   "mf-portal": {
-    "digest": "e4256d45b57ebc440e467fc56fe39e932e6854ec9db161d055667f93ad65c15e",
+    "digest": "799349005ed42d606d5647dbb0cd5a21950dbab40a2035a3aec584f6cc83d31c",
     "url": "https://www.mfcr.cz/cs/ministerstvo/media/tiskove-zpravy",
     "label": "Ministerstvo financí – tiskové zprávy",
-    "checked_at": "2026-12-15T08:08:57Z",
-    "changed_at": "2026-12-15T08:08:57Z"
+    "checked_at": "2026-12-16T07:08:54Z",
+    "changed_at": "2026-12-16T07:08:54Z"
   },
   "psp-tisky": {
     "digest": "b4c135d83faef79cc99a995a64f6d1eda1b435751b2125e006d9b7fa20d8c0c4",
