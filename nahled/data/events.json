@@ -1,0 +1,16 @@
+{
+  "note": "Testovací redakční seznam; tvrzení odráží obsah odkazovaného zpravodajství, nikoli vlastní nezávislé ověření dopisu.",
+  "events": [
+    {
+      "id": "2026-12-16-nato-rutte",
+      "date": "2026-12-16",
+      "topic": "Zahraniční politika a obrana",
+      "label": "Ostuda v rámci NATO",
+      "headline": "Rutte píše Babišovi, že Česko je dnes nejhorší člen celého NATO",
+      "summary": "Respekt informoval o dopisu generálního tajemníka NATO premiérovi. Podle článku má Česko v roce 2026 na obranu vynaložit 1,86 % HDP, tedy méně než dvouprocentní závazek. Jde o mediální zprávu, nikoli vlastní ověření dopisu.",
+      "source": "Respekt",
+      "url": "https://www.respekt.cz/cesko/rutte-pise-babisovi-ze-cesko-je-dnes-nejhorsi-clen-celeho-nato",
+      "editorial_status": "Zaznamenáno podle médií"
+    }
+  ]
+}
