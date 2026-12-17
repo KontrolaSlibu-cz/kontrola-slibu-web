@@ -92,3 +92,29 @@ main{min-height:70vh}
 @media(max-width:850px){.hero{grid-template-columns:1fr;padding:37px 0 25px}.hero-aside{min-height:180px}.topline-inner span:last-child{display:none}.brandrow{min-height:90px}}
 @media(max-width:680px){.container{padding:0 17px}.brand{font-size:22px}.brandicon{width:45px;height:45px}.brand-symbol{font-size:28px}.navigation{overflow-x:auto;flex-wrap:nowrap;gap:6px}.navigation a{padding:10px 12px;white-space:nowrap}.subnavigation{gap:11px}.subnavigation span{width:100%}.hero h1{font-size:43px}.hero p:last-child{font-size:15px}.hero-aside p{font-size:23px}.editorial-rule{margin-bottom:20px}.section-title h2{font-size:23px}.panel,.entry{padding:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+
+/* Seznamový náhled: úvod a archiv, prosinec 2026 */
+.hero.hero-simple{display:block;max-width:none;padding:38px 0 24px;border-bottom:1px solid #d5ddda;margin:0 0 20px}
+.hero.hero-simple h1{font:700 clamp(30px,4vw,47px)/1.13 Georgia,serif;letter-spacing:-.04em;margin:0 0 10px}
+.hero.hero-simple p:last-child{max-width:760px;font-size:15px;color:#516973;margin-bottom:0}
+.simple-feed{gap:16px;padding-bottom:70px}
+.simple-feed .section-title{margin:4px 0 0;padding:0 0 12px}
+.simple-feed .section-title h2{font-size:23px}
+.event-list{list-style:none;padding:0;margin:0;border-top:1px solid #d8e0db}
+.event-row,.archive-row{display:grid;grid-template-columns:112px minmax(0,1fr);gap:20px;padding:20px 2px 21px;border-bottom:1px solid #d8e0db}
+.event-date{font-size:12px;color:#64747d;padding-top:5px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.event-title{font-size:18px;line-height:1.55;margin:0 0 8px;color:#163844;overflow-wrap:anywhere}
+.event-title strong{color:#0a5961}
+.event-note{font-size:13px;line-height:1.55;color:#5d7279;margin:0 0 9px;max-width:790px}
+.event-source{display:flex;align-items:center;gap:14px;flex-wrap:wrap;font-size:12px;color:#75848a}
+.event-source a{font-weight:750;color:#096c71;text-decoration:underline;text-underline-offset:3px}
+.feed-disclaimer{font-size:12px;color:#6b7981;margin:7px 0 2px}
+.feed-bottom{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+.archive-search{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:5px 0}
+.archive-search input{width:min(500px,100%);background:#fffefa;color:#193743;border:1px solid #c6d3ce;border-radius:8px;padding:10px 12px;font:inherit}
+.archive-search span{font-size:12px;color:#667a7f}
+.article-list .archive-title{font-weight:700;font-size:16px;line-height:1.4;color:#154a56}
+.article-list .archive-row{padding:16px 2px}
+.article-list .event-note{margin-top:5px}
+@media(max-width:680px){.hero.hero-simple{padding:28px 0 20px}.event-row,.archive-row{grid-template-columns:1fr;gap:4px;padding:17px 0}.event-date{padding:0}.event-title{font-size:16px}.event-source{gap:8px}.simple-feed .section-title h2{font-size:21px}}
