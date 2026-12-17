@@ -31,5 +31,5 @@
 ## Stav zavedení k 17. 12. 2026
 - Přímé redakční ukládání do obou úložišť je připravené.
 - První záznam: `2026-12-16-nato-rutte`, uložen v `nahled/data/events.json` a v Dropbox Paper archivu prosince 2026.
-- **Automatická synchronizace GitHub ↔ Dropbox zatím NENÍ aktivní.** Každý nový záznam je třeba uložit na obou místech; žádná GitHub Actions úloha ani Dropbox token pro synchronizaci nebyly nastaveny.
+- **Denní automatická záloha je naplánována v ChatGPT** (každý den v 07:00 Europe/Prague od 18. 12. 2026). Úloha načítá `nahled/data/events.json` a přes připojené GitHub/Dropbox nástroje vytváří nebo aktualizuje Dropbox Paper archivní záznamy. Nejde o okamžitý webhook ani synchronizaci všech souborů; první plánovaný běh ještě nebyl ověřen. GitHub Actions/Dropbox API token se nepoužívají.
 - Zatím jde o testovací náhled, nikoliv finální veřejně schválenou databázi.
