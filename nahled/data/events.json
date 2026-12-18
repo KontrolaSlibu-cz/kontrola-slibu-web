@@ -2,6 +2,39 @@
   "note": "Testovací redakční seznam; tvrzení odráží obsah odkazovaného zpravodajství, nikoli vlastní nezávislé ověření dopisu.",
   "events": [
     {
+      "id": "2026-12-17-rozpocet-2027",
+      "date": "2026-12-17",
+      "topic": "Rozpočet a daně",
+      "label": "Státní rozpočet 2027",
+      "headline": "Prezident podepsal státní rozpočet na rok 2027 se schodkem 386 miliard korun",
+      "summary": "Prezident Petr Pavel podepsal rozpočet schválený Sněmovnou 2. prosince. Plánovaný schodek je o 76 miliard Kč vyšší než v roce 2026. Prezident kritizoval očekávaný deficit veřejných financí 3,5 % HDP, strukturu výdajů a započtení opatření z dosud neschválených zákonů. Ministryně financí označila za priority školství, zdravotnictví a bezpečnost. Programové prohlášení vlády z 5. ledna 2026, kapitola 2, stanoví závazek udržovat deficit veřejných financí pod 3 % HDP. Očekávaný deficit není konečným výsledkem hospodaření. Další zdroje: https://www.ceskenoviny.cz/zpravy/snemovna-schvalila-statni-rozpocet-na-pristi-rok-se-schodkem-386-mld-kc/2908273 ; https://vlada.gov.cz/cz/vlada/programove-prohlaseni/programove-prohlaseni-vlady-224629",
+      "source": "Pražský hrad; ČTK; Úřad vlády",
+      "url": "https://www.hrad.cz/cs/pro-media/tiskove-zpravy/aktualni-tiskove-zpravy/prezident-republiky-podepsal-zakon-o-statnim-rozpoctu-19758",
+      "editorial_status": "Ověřeno z primárního vyjádření a zpravodajství"
+    },
+    {
+      "id": "2026-12-17-mzp-vedecka-rada",
+      "date": "2026-12-17",
+      "topic": "Média, zákony a instituce",
+      "label": "Obměna vědecké rady MŽP",
+      "headline": "Nová rada MŽP má 28 členů, z původních 26 pokračuje jediný",
+      "summary": "Ministr Igor Červený představil novou Radu pro výzkum, vývoj a inovace. Podle mluvčí MŽP pokračuje Jan Kříž; předsedou nové rady je Milan Jan Půček. Ministr změnu vysvětlil novými potřebami a nominacemi jednotlivých úseků resortu. Den předtím média informovala o dopisu oznamujícím konec původní rady; ministr nejprve zrušení popřel a následně hovořil o přejmenování. Dopad na odborné rozhodování zatím není doložen. Tematická vazba na kapitoly 13 a 17 programového prohlášení, nikoli doložené porušení konkrétního slibu. Další zdroje: https://www.ceskenoviny.cz/zpravy/cerveny-v-nove-vedecke-rade-mzp-zasedne-jen-jeden-clen-puvodni-rady/2917004 ; https://ct24.ceskatelevize.cz/clanek/domaci/clenum-vedecke-rady-mzp-prisel-dopis-o-jejim-konci-jen-se-prejmenuje-reagoval-cerveny-380528 ; https://vlada.gov.cz/cz/vlada/programove-prohlaseni/programove-prohlaseni-vlady-224629",
+      "source": "ČT24 (brífink ministra); ČTK",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/brifink-ministra-cerveneho-k-fungovani-vedecke-rady-na-mzp-380558",
+      "editorial_status": "Ověřeno z veřejných vyjádření; statut a dopady neověřeny"
+    },
+    {
+      "id": "2026-12-17-babis-nukib",
+      "date": "2026-12-17",
+      "topic": "Bezpečnost a zahraničí",
+      "label": "Příslib posílení NÚKIB",
+      "headline": "Babiš přislíbil posílení NÚKIB a nepřetržitý servis",
+      "summary": "Premiér Andrej Babiš v rozhovoru pro Radiožurnál po kybernetickém útoku na ministerstvo vnitra přislíbil posílení kybernetické bezpečnosti a nepřetržitý servis. Uvedl odhad potřeby asi 60 zaměstnanců NÚKIB a připravenost uvolnit prostředky ještě z rozpočtu roku 2026. Požadavky mají být projednány vládou 21. prosince. Jde o příslib, nikoli schválený nábor nebo rozpočtové opatření. Tematicky navazuje na kapitolu 18 programového prohlášení vlády (digitalizace a kybernetická bezpečnost): https://vlada.gov.cz/cz/vlada/programove-prohlaseni/programove-prohlaseni-vlady-224629",
+      "source": "Český rozhlas – původní rozhovor; Úřad vlády",
+      "url": "https://www.irozhlas.cz/zpravy-domov/zive-hostem-radiozurnalu-je-premier-andrej-babis_2612171633_mst",
+      "editorial_status": "Veřejný příslib ověřen; realizace nedoložena"
+    },
+    {
       "id": "2026-12-16-nato-rutte",
       "date": "2026-12-16",
       "topic": "Zahraniční politika a obrana",
