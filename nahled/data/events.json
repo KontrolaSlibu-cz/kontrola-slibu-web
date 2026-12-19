@@ -2,6 +2,17 @@
   "note": "Testovací redakční seznam; tvrzení odráží obsah odkazovaného zpravodajství, nikoli vlastní nezávislé ověření dopisu.",
   "events": [
     {
+      "id": "2026-11-27-penam-dotace",
+      "date": "2026-11-27",
+      "topic": "Střet zájmů a Agrofert",
+      "label": "Zastavení vymáhání dotace 100 milionů Kč",
+      "headline": "MPO zastavilo řízení o odnětí stomilionové dotace pekárně ze skupiny Agrofert",
+      "summary": "iROZHLAS 27. listopadu 2026 zveřejnil informace z březnového usnesení MPO. Podle dokumentu lhůta pro zahájení řízení skončila 9. února 2021, řízení však začalo až 20. října 2021; v obou termínech byl ministrem Karel Havlíček. Dotaci získala Pekárna Zelená louka v roce 2018. Evropská komise odmítla výdaj proplatit kvůli nedostatečné inovativnosti linky, takže prostředky zůstaly hrazeny státem. Havlíček uvedl, že rozhodující právní výklad vznikl v roce 2024 a v březnu 2026 bylo řízení formálně ukončeno. Agrofert trvá na zákonnosti svého postupu. Pekárna a dva bývalí manažeři čelí obžalobě; vina není prokázána. Podle další rešerše iROZHLAS z 13. prosince závazná metodika zpravidla požadovala kontrolu do šesti měsíců od podnětu; přesný počátek této lhůty a případné odůvodnění prodloužení nejsou doloženy. Úmyslné zdržení ani osobní odpovědnost ministra nejsou prokázány. Datum záznamu je datum zveřejnění zprávy, nikoli rozhodnutí MPO. Další zdroje: https://ct24.ceskatelevize.cz/clanek/domaci/ministerstvo-prumyslu-a-obchodu-zastavilo-vymahani-100-milionu-od-pekarny-patrici-agrofertu-379999 ; https://www.irozhlas.cz/zpravy-domov/dotace-100-milionu-zelena-louka-penam-promlceno-zavazna-metodika_2612130500_tec",
+      "source": "iROZHLAS (citace usnesení MPO); ČTK / ČT24",
+      "url": "https://www.irozhlas.cz/zpravy-domov/dotace-100-milionu-lepsi-toastovy-chleb-zastavene-vymahani-soud-penam-babis_2611270600_tec",
+      "editorial_status": "Doloženo zpravodajstvím citujícím usnesení MPO; úplné usnesení nezískáno"
+    },
+    {
       "id": "2026-12-17-rozpocet-2027",
       "date": "2026-12-17",
       "topic": "Rozpočet a daně",
