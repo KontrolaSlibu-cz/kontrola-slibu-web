@@ -10,7 +10,65 @@
       "summary": "iROZHLAS 27. listopadu 2026 zveřejnil informace z březnového usnesení MPO. Podle dokumentu lhůta pro zahájení řízení skončila 9. února 2021, řízení však začalo až 20. října 2021; v obou termínech byl ministrem Karel Havlíček. Dotaci získala Pekárna Zelená louka v roce 2018. Evropská komise odmítla výdaj proplatit kvůli nedostatečné inovativnosti linky, takže prostředky zůstaly hrazeny státem. Havlíček uvedl, že rozhodující právní výklad vznikl v roce 2024 a v březnu 2026 bylo řízení formálně ukončeno. Agrofert trvá na zákonnosti svého postupu. Pekárna a dva bývalí manažeři čelí obžalobě; vina není prokázána. Podle další rešerše iROZHLAS z 13. prosince závazná metodika zpravidla požadovala kontrolu do šesti měsíců od podnětu; přesný počátek této lhůty a případné odůvodnění prodloužení nejsou doloženy. Úmyslné zdržení ani osobní odpovědnost ministra nejsou prokázány. Datum záznamu je datum zveřejnění zprávy, nikoli rozhodnutí MPO. Další zdroje: https://ct24.ceskatelevize.cz/clanek/domaci/ministerstvo-prumyslu-a-obchodu-zastavilo-vymahani-100-milionu-od-pekarny-patrici-agrofertu-379999 ; https://www.irozhlas.cz/zpravy-domov/dotace-100-milionu-zelena-louka-penam-promlceno-zavazna-metodika_2612130500_tec",
       "source": "iROZHLAS (citace usnesení MPO); ČTK / ČT24",
       "url": "https://www.irozhlas.cz/zpravy-domov/dotace-100-milionu-lepsi-toastovy-chleb-zastavene-vymahani-soud-penam-babis_2611270600_tec",
-      "editorial_status": "Doloženo zpravodajstvím citujícím usnesení MPO; úplné usnesení nezískáno"
+      "editorial_status": "Doloženo zpravodajstvím citujícím usnesení MPO; úplné usnesení nezískáno",
+      "timeline": {
+        "terms": [
+          "2019–2021: Karel Havlíček, ministr průmyslu a obchodu",
+          "15. 12. 2025 – dosud: Karel Havlíček, ministr průmyslu a obchodu"
+        ],
+        "items": [
+          [
+            "2018",
+            "Poskytnutí dotace",
+            ""
+          ],
+          [
+            "9. 2. 2021",
+            "Konec čtyřleté lhůty podle usnesení MPO",
+            "Havlíček"
+          ],
+          [
+            "20. 10. 2021",
+            "Zahájení řízení – 253 dní po lhůtě",
+            "Havlíček"
+          ],
+          [
+            "21. 3. 2022",
+            "MPO oznámilo získání podkladů od EK a záměr odnětí dotace",
+            "Síkela"
+          ],
+          [
+            "2024",
+            "Právní výklad lhůty podle Havlíčka",
+            ""
+          ],
+          [
+            "Březen 2026",
+            "Zastavení řízení",
+            "Havlíček"
+          ],
+          [
+            "27. 11. 2026",
+            "Zveřejnění informací z usnesení",
+            "Havlíček"
+          ]
+        ],
+        "note": "Časová osa není v měřítku. Šestiměsíční metodická lhůta pro kontrolu má neověřený počátek; nejde o stejnou lhůtu jako čtyřletá lhůta pro zahájení řízení. Osobní zavinění ministra není doloženo.",
+        "sources": [
+          {
+            "title": "Profil ministra – MPO",
+            "url": "https://mpo.gov.cz/cz/rozcestnik/ministerstvo/ministr/profil-ministra-prumyslu-a-obchodu--doc--ing--karel-havlicek--ph-d---mba--290910/"
+          },
+          {
+            "title": "MPO, 21. 3. 2022",
+            "url": "https://mpo.gov.cz/cz/rozcestnik/pro-media/tiskove-zpravy/mpo-pristoupi-k-odneti-dotace-pro-pekarnu-zelena-louka--266490/"
+          },
+          {
+            "title": "ČT24 – lhůty podle usnesení",
+            "url": "https://ct24.ceskatelevize.cz/clanek/domaci/ministerstvo-prumyslu-a-obchodu-zastavilo-vymahani-100-milionu-od-pekarny-patrici-agrofertu-379999"
+          }
+        ]
+      }
     },
     {
       "id": "2026-12-17-rozpocet-2027",
@@ -21,7 +79,38 @@
       "summary": "Prezident Petr Pavel podepsal rozpočet schválený Sněmovnou 2. prosince. Plánovaný schodek je o 76 miliard Kč vyšší než v roce 2026. Prezident kritizoval očekávaný deficit veřejných financí 3,5 % HDP, strukturu výdajů a započtení opatření z dosud neschválených zákonů. Ministryně financí označila za priority školství, zdravotnictví a bezpečnost. Programové prohlášení vlády z 5. ledna 2026, kapitola 2, stanoví závazek udržovat deficit veřejných financí pod 3 % HDP. Očekávaný deficit není konečným výsledkem hospodaření. Další zdroje: https://www.ceskenoviny.cz/zpravy/snemovna-schvalila-statni-rozpocet-na-pristi-rok-se-schodkem-386-mld-kc/2908273 ; https://vlada.gov.cz/cz/vlada/programove-prohlaseni/programove-prohlaseni-vlady-224629",
       "source": "Pražský hrad; ČTK; Úřad vlády",
       "url": "https://www.hrad.cz/cs/pro-media/tiskove-zpravy/aktualni-tiskove-zpravy/prezident-republiky-podepsal-zakon-o-statnim-rozpoctu-19758",
-      "editorial_status": "Ověřeno z primárního vyjádření a zpravodajství"
+      "editorial_status": "Ověřeno z primárního vyjádření a zpravodajství",
+      "comparison": {
+        "title": "Vládní bilance a rozpočtové závazky",
+        "items": [
+          [
+            "Schodek státního rozpočtu",
+            "2026: 310 mld. Kč",
+            "2027: 386 mld. Kč",
+            "Nárůst o 76 mld. Kč (24,5 %). Snižování schodků od roku 2027 není v souladu s meziročním srovnáním schválených státních rozpočtů; jiná víceletá trajektorie vyžaduje samostatné posouzení."
+          ],
+          [
+            "Deficit veřejných financí",
+            "Závazek: pod 3 % HDP",
+            "Očekávání: 3,5 % HDP",
+            "Podle prezidentova vyjádření plán překračuje hranici o 0,5 procentního bodu. Skutečný výsledek roku 2027 není znám."
+          ]
+        ],
+        "sources": [
+          {
+            "title": "Vládní bilance 2026",
+            "url": "https://vlada.gov.cz/cz/vlada-hodnotila-plneni-programoveho-prohlaseni-po-prvnim-roce-v-uradu-230640/"
+          },
+          {
+            "title": "Programové prohlášení",
+            "url": "https://vlada.gov.cz/cz/vlada/programove-prohlaseni/programove-prohlaseni-vlady-224629"
+          },
+          {
+            "title": "Rozpočet – ČT24",
+            "url": "https://ct24.ceskatelevize.cz/clanek/domaci/prezident-podepsal-statni-rozpocet-na-rok-2027-380570"
+          }
+        ]
+      }
     },
     {
       "id": "2026-12-17-mzp-vedecka-rada",
