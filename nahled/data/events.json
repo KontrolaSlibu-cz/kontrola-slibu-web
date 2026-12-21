@@ -923,7 +923,7 @@
       "topic": "Střet zájmů a Agrofert / evropské zemědělské dotace",
       "label": "EU 2028–2034: Babiš, Šebestyán a zastropování dotací",
       "headline": "EK navrhla povinný strop 100 000 € ročně na farmu. Česko spoluprosazuje dobrovolné zastropování; evropský kompromis připouští 300 000 €.",
-      "summary": "V návrhu zemědělské politiky EU pro roky 2028–2034 Evropská komise od 16. července 2025 počítala s povinným postupným krácením vymezených přímých plateb nad 20 000 € a maximem 100 000 € ročně na farmu. Český ministr zemědělství Martin Šebestyán (za SPD) označil pravidla za příliš přísná a společně s ministry dalších šesti států 6. října 2026 prosazoval dobrovolné krácení i zastropování a odlišné zacházení podle velikosti a struktury zemědělství. V říjnu až listopadu se v evropských vyjednávacích materiálech objevil návrh vyššího limitu 300 000 € a možnost dobrovolného uplatnění; nejde o schválené právo ani o prokázaný samostatný návrh Babiše. Premiér Andrej Babiš 27. srpna a 26. listopadu 2026 odmítal navržené škrty pro ČR v zemědělských a kohezních fondech. Rozhodující bude i to, zda se pro limit sčítají dotace společností ve stejném koncernu. Podle Novinek téměř 80 firem Agrofertu čerpá zemědělské dotace a holding v ČR hospodaří na zhruba 133 000 ha; historický roční průměr evropských nárokových podpor pro firmy Agrofertu činil v období 2018–2021 přes 800 mil. Kč. Tyto částky však nejsou výpočtem budoucí výhody. Babiš se v roce 2026 na 18 domácích vládních hlasováních o možném střetu zájmů zdržel nebo nebyl přítomen, ale jako premiér jedná o evropském rozpočtu. Je třeba odlišit legitimní obhajobu českého zemědělství, možný hospodářský dopad na Agrofert a dosud neprokázaný konkrétní záměr zvýhodnit holding.",
+      "summary": "V návrhu zemědělské politiky EU pro roky 2028–2034 Evropská komise od 16. července 2025 počítala s povinným postupným krácením vymezených přímých plateb nad 20 000 € a maximem 100 000 € ročně na farmu. Český ministr zemědělství Martin Šebestyán (za SPD) označil pravidla za příliš přísná a společně s ministry Slovenska, Polska, Maďarska, Bulharska, Chorvatska a Rumunska 6. října 2026 prosazoval dobrovolné krácení i zastropování a odlišné zacházení podle velikosti a struktury zemědělství. V říjnu až listopadu 2026 se v evropských vyjednávacích materiálech objevil návrh vyššího limitu 300 000 € a možnost dobrovolného uplatnění; nejde o schválené právo ani o prokázaný samostatný návrh Babiše. Premiér Andrej Babiš 27. srpna a 26. listopadu 2026 odmítal navržené škrty pro ČR v zemědělských a kohezních fondech. Rozhodující bude i to, zda se pro limit sčítají dotace společností ve stejném koncernu. Podle Novinek téměř 80 firem Agrofertu čerpá zemědělské dotace a holding v ČR hospodaří na zhruba 133 000 ha; historický roční průměr evropských nárokových podpor pro firmy Agrofertu činil v období 2018–2021 přes 800 mil. Kč. Tyto částky však nejsou výpočtem budoucí výhody. Babiš se v roce 2026 na 18 domácích vládních hlasováních o možném střetu zájmů zdržel nebo nebyl přítomen, ale jako premiér jedná o evropském rozpočtu. Je třeba odlišit legitimní obhajobu českého zemědělství, možný hospodářský dopad na Agrofert a dosud neprokázaný konkrétní záměr zvýhodnit holding.",
       "source": "Evropská komise; Rada EU; společné stanovisko sedmi ministrů; Úřad vlády; Novinky 13. 12. 2026",
       "url": "https://www.novinky.cz/clanek/ekonomika-doma-babis-o-dotacich-nehlasuje-v-bruselu-o-nich-vyjednava-40613422",
       "editorial_status": "Ověřeno k 21. 12. 2026; vyjednávací návrhy, nikoli schválené normy; přímý dopad pro Agrofert zatím nevyčíslen",
@@ -938,7 +938,7 @@
           {
             "label": "Horní limit vymezené přímé podpory DABIS",
             "eu": "100 000 € / farma / rok",
-            "cz": "ČR spoluprosazuje možnost mírnějšího či dobrovolného stropu; neprokázáno, že sama navrhla 300 000 €.",
+            "cz": "ČR spoluprosazuje možnost mírnějšího či dobrovolného stropu",
             "negotiation": "300 000 € / ročně – kompromisní návrh, dosud neschváleno.",
             "highlight": true
           },
@@ -959,9 +959,10 @@
           {
             "label": "Propojené podniky v holdingu",
             "eu": "Návrh EK počítá s omezením možnosti obcházet strop přes propojené firmy.",
-            "cz": "Nelze doložit, že Babiš osobně předložil požadavek počítat každou společnost samostatně.",
+            "cz": "požadavek počítat každou společnost samostatně",
             "negotiation": "Konečný mechanismus posuzování propojených firem zatím nerozhodnut.",
-            "highlight": true
+            "highlight": true,
+            "note": "Tuto konkrétní formulaci vedeme jako sledovaný požadavek, nikoli jako prokázanou oficiální českou pozici: v dosud doložené společné deklaraci států není samostatné posuzování každé společnosti výslovně uvedeno. Pro potvrzení je nutný primární vyjednávací dokument."
           },
           {
             "label": "Rozpočet zemědělství a koheze",
@@ -1001,7 +1002,7 @@
           ],
           [
             "6. 10. 2026",
-            "Ministři sedmi států včetně ČR přijali společné požadavky: dobrovolné krácení a zastropování, větší flexibilita a zachování podpory produkčního zemědělství."
+            "Ministři České republiky, Slovenska, Polska, Maďarska, Bulharska, Chorvatska a Rumunska podpořili společné požadavky: dobrovolné krácení a zastropování, větší flexibilitu a zachování podpory produkčního zemědělství."
           ],
           [
             "26. 10. 2026",
