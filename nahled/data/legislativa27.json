@@ -1,0 +1,235 @@
+{
+  "updated": "2026-12-21",
+  "status": "Zveřejněná pracovní evidence. Přesná shoda se soupisem 27 tisků citovaným médii nebyla potvrzena; některé byly podány před jmenováním vlády 15. 12. 2025.",
+  "scope": "27 dohledaných poslaneckých tisků 10. volebního období, podle dříve sestavené redakční rešerše. Jde o výběr, nikoliv definitivní legislativní audit. Kritika je vždy připsána zdroji; u neověřených kritiků chybí jména záměrně.",
+  "news_source": "https://www.novinky.cz/clanek/domaci-vlada-tlaci-zakony-pres-poslance-a-bez-pripominek-dvakrat-casteji-nez-za-fialy-40613329",
+  "items": [
+    {
+      "number": 11,
+      "title": "Sociální pojištění",
+      "authors": "Alena Schillerová, Andrej Babiš, Tomio Okamura, Petr Macinka, Aleš Juchelka, Karel Havlíček, Taťána Malá, Radim Fiala, Boris Šťastný",
+      "effects": "Úpravy pojistného pro plátce; dopady na jednotlivé skupiny závisejí na konečném znění. Předloženo před jmenováním vlády.",
+      "criticism": "Konkrétní jmenovitá kritika tisku nedoložena; k ověření rozpočtový dopad a stanovisko vlády.",
+      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=11"
+    },
+    {
+      "number": 35,
+      "title": "Platy představitelů státní moci",
+      "authors": "Andrej Babiš, Tomio Okamura, Petr Macinka",
+      "effects": "Změny odměňování veřejných funkcionářů; výsledek pro politiky a rozpočet závisí na schváleném režimu. Předloženo před jmenováním vlády.",
+      "criticism": "Konkrétní jmenovitá kritika nedohledána; nutno porovnat s dosavadní valorizací.",
+      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=35"
+    },
+    {
+      "number": 67,
+      "title": "Stavební zákon",
+      "authors": "Andrej Babiš, Karel Havlíček, Tomio Okamura, Petr Macinka, Alena Schillerová, Zuzana Schwarz Bařtipánová, Radim Fiala, Boris Šťastný, Vojtěch Krňanský, Marie Pošarová",
+      "effects": "Snazší a rychlejší povolování může pomoci investorům v průmyslu, zemědělství a stavebnictví; individuální prospěch Agrofertu nedoložen. Předloženo před jmenováním vlády.",
+      "criticism": "Česká komora architektů a ČKAIT: odborné záruky, nejasnosti a omezené připomínkování. Ombudsman Stanislav Křeček: ochrana přírody, památek a práv dotčených osob.",
+      "critic_url": "https://www.cka.cz/svet-architektury/aktualne/novinky/vyjadreni-cka-k-poslaneckemu-navrhu-novely-noveho-stavebniho-zakona",
+      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=67"
+    },
+    {
+      "number": 70,
+      "title": "Veřejné zdravotní pojištění",
+      "authors": "Adam Vojtěch",
+      "effects": "Změny finančních toků a přerozdělování mezi pojišťovnami. Výhoda konkrétního zdravotnického holdingu nedoložena.",
+      "criticism": "Spor o pozměňovací návrh: Tom Philipp (KDU-ČSL) prosazoval jiné rozdělení, zaměstnanecké pojišťovny kritizovaly jeho řešení. Nejde o prokázanou kritiku celého tisku 70.",
+      "critic_url": "https://www.zdravotnickydenik.cz/2026/03/pojistovny-plan-prerozdeleni-miliard-philipp-navrh/",
+      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=70"
+    },
+    {
+      "number": 72,
+      "title": "Jednací řád Sněmovny",
+      "authors": "Radek Vondráček, Andrej Babiš, Tomio Okamura, Petr Macinka, Marek Benda (ODS), Taťána Malá, Radim Fiala, Boris Šťastný",
+      "effects": "Rychlejší jednání a omezení obstrukcí může pomoci parlamentní většině, zároveň snížit prostor opozice; mezi autory je také opoziční poslanec.",
+      "criticism": "Jiří Pospíšil (TOP 09): změny mají platit až po volbách. Matěj Ondřej Havel (TOP 09): riziko oslabení práv opozice.",
+      "critic_url": "https://psp.cz/eknih/2025ps/stenprot/007schuz/bqbs/b05500201.htm",
+      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=72"
+    },
+    {
+      "number": 76,
+      "title": "Zákon o státních zaměstnancích",
+      "authors": "Radek Vondráček, Renata Vesecká, Libor Vondráček, Zuzana Ožanová",
+      "effects": "Více personální flexibility pro vedení úřadů; obavy o nezávislost úředníků. Ovlivnění konkrétní dotační kauzy nedoloženo.",
+      "criticism": "Prezident Petr Pavel: ústavní výhrady, prezidentské pravomoci. Transparency International a další: riziko politizace a oslabení nezávislosti státní správy.",
+      "critic_url": "https://www.transparency.cz/zruseni-sluzebniho-zakona-by-ohrozilo-nezavislost-statni-spravy/",
+      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=76"
+    },
+    {
+      "number": 77,
+      "title": "Doprovodná novela státních zaměstnanců",
+      "authors": "Radek Vondráček, Renata Vesecká, Libor Vondráček, Zuzana Ožanová",
+      "effects": "Navazující změny dalších zákonů pro nový režim zaměstnanců státní správy; dopady na výkon úřadů.",
+      "criticism": "Prezident Petr Pavel: výhrady k souvisejícím změnám; je nutné oddělit kritiku tisku 77 od hlavního tisku 76.",
+      "critic_url": "https://www.hrad.cz/cs/pro-media/tiskove-zpravy/aktualni-tiskove-zpravy/prezident-republiky-podepsal-dva-zakony-a-jeden-vratil-poslanecke-snemovne-19554",
+      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=77"
+    },
+    {
+      "number": 78,
+      "title": "Státní svátky",
+      "authors": "Andrej Babiš",
+      "effects": "Symbolické a společenské dopady; přímé zvýhodnění soukromé společnosti nedoloženo.",
+      "criticism": "Konkrétní jmenovitá kritika nedoložena.",
+      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=78"
+    },
+    {
+      "number": 87,
+      "title": "Zemské znaky a vlajky",
+      "authors": "Radek Vondráček",
+      "effects": "Změny v oblasti zemských symbolů; konkrétní soukromý příjemce výhody nedoložen.",
+      "criticism": "Konkrétní jmenovitá kritika nedoložena.",
+      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=87"
+    },
+    {
+      "number": 115,
+      "title": "Trestní zákoník – výživné",
+      "authors": "Andrej Babiš, Taťána Malá, Radek Vondráček, Helena Válková, Boris Šťastný, Radim Fiala",
+      "effects": "Úprava postihu neplacení výživného, ochrana oprávněných osob a dětí; poslaneckou imunitu nemění.",
+      "criticism": "Konkrétní kritika tohoto znění nedoložena.",
+      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=115"
+    },
+    {
+      "number": 116,
+      "title": "Nominační zákon",
+      "authors": "Zuzana Ožanová, Patrik Pařil, Renata Vesecká",
+      "effects": "Návrh zrušit nominační zákon: větší volnost ministrů při obsazování státních firem, méně formálních kontrolních pojistek.",
+      "criticism": "Lobbio a Vít Rakušan (STAN): obavy z politických nominací a oslabení transparentnosti. Renata Vesecká argumentovala omezením byrokracie.",
+      "critic_url": "https://www.novinky.cz/clanek/domaci-vladni-poslanci-chteji-zrusit-pravidla-proti-politickym-trafikam-40563636",
+      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=116"
+    },
+    {
+      "number": 119,
+      "title": "Doplňkové penzijní spoření",
+      "authors": "Alena Schillerová, Patrik Nacher, Boris Šťastný, Tomio Okamura, Taťána Malá",
+      "effects": "Změny státní podpory některých střadatelů, zejména penzistů; dopady na důchodce, penzijní společnosti a stát.",
+      "criticism": "Konkrétní doložená kritika této poslanecké novely nezjištěna; nezaměňovat s jinou penzijní předlohou.",
+      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=119"
+    },
+    {
+      "number": 124,
+      "title": "Sociální podpora",
+      "authors": "Aleš Juchelka",
+      "effects": "Změny dávek; přínosy domácností závisí na definici nároku a výpočtu.",
+      "criticism": "Konkrétní kritika tisku 124 nedoložena; obecná kritika superdávky není automaticky kritikou této novely.",
+      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=124"
+    },
+    {
+      "number": 125,
+      "title": "Sociální služby",
+      "authors": "Aleš Juchelka, Jana Pastuchová",
+      "effects": "Změny financování a pravidel sociálních služeb; výhody a náklady pro klienty a poskytovatele vyžadují rozbor ustanovení.",
+      "criticism": "Konkrétní kritika tisku 125 nedoložena.",
+      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=125"
+    },
+    {
+      "number": 173,
+      "title": "Trestní zákoník – další novela",
+      "authors": "Andrej Babiš, Tomio Okamura, Lucie Šafránková, Petr Macinka, Boris Šťastný, Taťána Malá, Radim Fiala, Renata Vesecká, Jana Hanzlíková",
+      "effects": "Změny v trestním právu; přesně zvýhodněné skupiny závisí na jednotlivých skutkových podstatách. Imunitu poslanců neruší.",
+      "criticism": "Konkrétní jmenovitá kritika tisku nedoložena bez dalšího paragrafového rozboru.",
+      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=173"
+    },
+    {
+      "number": 174,
+      "title": "Ochrana zvířat proti týrání",
+      "authors": "Lucie Šafránková, Andrej Babiš, Tomio Okamura, Petr Macinka, Boris Šťastný, Taťána Malá, Radim Fiala, Renata Vesecká, Jana Hanzlíková",
+      "effects": "Předpoklad vyšší ochrany zvířat, nové povinnosti pro chovatele.",
+      "criticism": "Konkrétní kritik tisku nedoložen; jiné výhrady k vymáhání ochrany zvířat nelze automaticky přiřadit.",
+      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=174"
+    },
+    {
+      "number": 187,
+      "title": "Vnitřní správa",
+      "authors": "Hubert Lang, Igor Hendrych, Jiří Mašek, Drahoslav Ryba",
+      "effects": "Dopady na výkon úřadů a správní řízení, konkrétní příjemce výhody zatím neověřen.",
+      "criticism": "Konkrétní jmenovitá kritika nezjištěna; nutné prověřit stanovisko vlády a rozpravu.",
+      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=187"
+    },
+    {
+      "number": 201,
+      "title": "Poplatky České televize a Českého rozhlasu",
+      "authors": "Patrik Nacher, Tomio Okamura, Taťána Malá, Radim Fiala, Filip Turek, Barbora Rázga, Martin Kolovratník",
+      "effects": "Úlevy pro některé plátce, například osoby nad 75 let a menší zaměstnavatele; dotčeným klesnou výdaje, médiím příjmy. Není to vládní návrh na úplné zrušení poplatků.",
+      "criticism": "Ředitel ČRo René Zavoral: ztráta asi 250–300 mil. Kč ročně. Výhrady k úplnému zrušení poplatků se týkají jiného tisku.",
+      "critic_url": "https://ct24.ceskatelevize.cz/clanek/domaci/havlicek-slibil-vecnou-a-odbornou-debatu-k-zakonu-o-cro-a-ct-prohlasil-zavoral-372612",
+      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=201"
+    },
+    {
+      "number": 216,
+      "title": "Trestní zákoník – další změna",
+      "authors": "Taťána Malá, Andrej Babiš, Boris Šťastný, Tomio Okamura",
+      "effects": "Konkrétní změny trestního práva nelze bez úplného paragrafového rozboru vyhodnotit jako výhodu určité skupiny.",
+      "criticism": "Konkrétní jmenovitá kritika tisku 216 nedoložena.",
+      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=216"
+    },
+    {
+      "number": 217,
+      "title": "Nejvyšší kontrolní úřad",
+      "authors": "Ondřej Babka, Jan Richter, Gabriela Sedláčková, Patrik Nacher",
+      "effects": "Změny kontrolních kompetencí a pravidel; účinky závisí na úplném znění.",
+      "criticism": "Adresná kritika tisku nedoložena. Odborná debata o kontrole veřejnoprávních médií a jejich nezávislosti je pouze související téma.",
+      "critic_url": "https://rozpravy.fsv.cuni.cz/r-2026-12-co-chceme-od-verejnopravnich-medii-a-jak-je-budeme-financovat/",
+      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=217"
+    },
+    {
+      "number": 221,
+      "title": "Střet zájmů",
+      "authors": "Radek Vondráček, David Pražák, Marie Pošarová, Filip Turek",
+      "effects": "Změny zákazů dotací a veřejných zakázek u firem spojených s politiky; přímá relevance pro Agrofert, individuální prospěch závisí na výsledném znění a pravidlech EU.",
+      "criticism": "Transparency International (David Kotora, Kryštof Doležal): možné oslabení pravidel, zúžení zákazů a obtížnější vymáhání.",
+      "critic_url": "https://www.transparency.cz/vladni-poslanci-chteji-pomoci-premieru-babisovi-novelou-zakona-o-stretu-zajmu-jedna-se-o-frontalni-utok-na-protikorupcni-legislativu/",
+      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=221"
+    },
+    {
+      "number": 232,
+      "title": "Školský zákon – mobily",
+      "authors": "Andrej Babiš, Robert Plaga",
+      "effects": "Regulace používání mobilů ve školách; dopad na žáky, rodiče a rozhodování škol.",
+      "criticism": "Dětský ombudsman Martin Beneš: proti plošnému zákazu bez pedagogického zdůvodnění. EDUin a Učitelská platforma: výjimky a autonomie škol.",
+      "critic_url": "https://deti.ochrance.cz/tz/nezakazujme-mobily-ve-skolach-radeji-deti-ucme-jak-s-nimi-zachazet-bezpecne-vzkazuje-detsky-ombudsman/",
+      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=232"
+    },
+    {
+      "number": 250,
+      "title": "Technická normalizace",
+      "authors": "Drahoslav Ryba, Jiří Barták",
+      "effects": "Dopady na správce technických norem i podniky; finanční výhody nezjištěny.",
+      "criticism": "Konkrétní jmenovitá kritika tisku 250 nedoložena.",
+      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=250"
+    },
+    {
+      "number": 284,
+      "title": "Výzkum, vývoj a inovace",
+      "authors": "Karel Havlíček, Roman Kubíček",
+      "effects": "Pravidla pro výzkumné organizace a žadatele o podpory; individuální prospěch Agrofertu nedoložen.",
+      "criticism": "Konkrétní jmenovitá kritika tisku 284 nedoložena.",
+      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=284"
+    },
+    {
+      "number": 297,
+      "title": "Policie ČR",
+      "authors": "Andrej Babiš, Boris Šťastný, Petr Macinka, Tomio Okamura, Radim Fiala, Taťána Malá",
+      "effects": "Úprava policejních pravomocí a organizace policie; prospěch především státnímu výkonu bezpečnosti, vyžaduje kontrolu zásahů do soukromí.",
+      "criticism": "Konkrétní jmenovitá kritika nedoložena; proporcionalita nových oprávnění je analytická otázka.",
+      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=297"
+    },
+    {
+      "number": 317,
+      "title": "Plemenářský zákon",
+      "authors": "David Pražák, Marie Pošarová",
+      "effects": "Změny a reorganizace dozoru a veterinární správy, dopady na chovatele; specifický prospěch firmy nedoložen.",
+      "criticism": "Vláda souhlasila s výhradami k reorganizaci, uváděny výkladové nejasnosti přechodných ustanovení. Jmenovitá kritika chovatelského svazu nedoložena.",
+      "critic_url": "https://www.zakonyprolidi.cz/monitor/8275249.htm",
+      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=317"
+    },
+    {
+      "number": 320,
+      "title": "Ústavní novela – česká koruna",
+      "authors": "Boris Šťastný, Petr Macinka, Tomio Okamura, Filip Turek",
+      "effects": "Návrh ústavně zakotvit korunu jako měnu; není změnou imunity poslanců.",
+      "criticism": "Konkrétní jmenovitá kritika tisku 320 nedoložena.",
+      "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=320"
+    }
+  ]
+}
