@@ -816,6 +816,105 @@
         }
       ],
       "editorial_source_article": "PUB-007"
+    },
+    {
+      "id": "2025-09-04-ano-seda-ekonomika-bilion-eet",
+      "date": "2025-09-04",
+      "topic": "Historické výroky a rozpočtové sliby",
+      "archive_only": true,
+      "label": "ANO: bilion v šedé ekonomice a slib nových příjmů",
+      "headline": "ANO v roce 2025 mluvilo o šedé ekonomice až za 1 bilion korun a Babiš o možném lepším výběru daní až 100 miliard Kč. Co z toho skutečně vyplývá?",
+      "summary": "Při představení volebního programu 4. září 2025 hnutí ANO uvádělo šedou ekonomiku v ČR až ve výši 1 bilionu korun (1 000 miliard Kč), nikoli 2 bilionů. Program tuto veličinu použil při vysvětlování, kde chce získat prostředky na své sliby: omezováním daňových úniků, bojem proti práci načerno, EET 2.0 a Digitální daňovou kobrou. Andrej Babiš dříve v roce 2025 hovořil podle dobového rozhovoru až o 100 miliardách Kč z lepšího výběru daní, ne o vybrání celého bilionu. Od roku 2026 vláda podnikla konkrétní kroky: v únoru představila EET 2.0, následně byl přijat zákon č. 180/2026 Sb. s hlavní účinností od 1. ledna 2027; MF jeho dlouhodobý roční přínos pro veřejné rozpočty odhaduje na 14,4 miliardy Kč. Ministerstvo v prosinci 2026 také oznámilo opatření Kobra 26 proti nelegální práci a přibližně 30 společných kontrol měsíčně. Schillerová hovořila o možném širším přínosu boje se šedou ekonomikou kolem 30 miliard ročně, ale nejde o již vybranou sumu ani o nezávisle potvrzený výsledek. Odhad 1 bilionu Kč vyjadřuje možný objem neoficiální ekonomické činnosti, nikoli disponibilní daňový příjem státu. Představitelé ekonomické obce zpochybňují velikost získatelných příjmů a upozorňují na riziko, že nepostačí na financování nákladných programových opatření. Ke dni 21. prosince 2026 není možné skutečný účinek EET 2.0 vyhodnotit; zákon už však existuje, takže tvrzení, že vláda nic nepodnikla, by bylo nesprávné.",
+      "source": "ANO – volební program 2025; Echo24 – Babišův výrok; Ministerstvo financí 2026; PSP – zákon 180/2026 Sb.; ČTK – ekonomické hodnocení",
+      "url": "https://www.anobudelip.cz/file/edee/ke-stazeni/volebni-program-2025.pdf",
+      "editorial_status": "Ověřeno: program 2025, mediálně doložené tvrzení až 100 mld., zákon EET 2.0, zveřejněný odhad MF; reálný výnos zatím nevyhodnotitelný",
+      "comparison": {
+        "title": "Kolik bylo slíbeno a kolik je zatím doloženo",
+        "items": [
+          [
+            "4. 9. 2025 – program ANO",
+            "Až 1 bilion Kč je deklarovaná velikost šedé ekonomiky, nikoli balík daní k vybrání.",
+            "Neprokázaná částka dostupného daňového výnosu.",
+            "Objem neoficiálních tržeb a daňový výnos jsou ekonomicky odlišné položky."
+          ],
+          [
+            "2025 – Babišův předvolební odhad",
+            "Až 100 miliard Kč z účinnějšího výběru daní.",
+            "Politické očekávání, nikoli rozpočtově zajištěná částka.",
+            "Odhad v rozhovoru zahrnoval obecně účinnější výběr daní a nesmí se automaticky ztotožňovat pouze s EET 2.0."
+          ],
+          [
+            "2026 – schválený zákon EET 2.0",
+            "Očekávaný přínos asi 14,4 miliardy Kč ročně pro všechny veřejné rozpočty.",
+            "Zákon č. 180/2026 Sb.; hlavní účinnost od 1. 1. 2027.",
+            "14,4 mld. představuje 14,4 % z rétorických 100 mld., ale jde o odhad jednoho opatření, nikoliv součet všech zásahů proti šedé ekonomice."
+          ],
+          [
+            "2026 – další kroky",
+            "Kobra 26 a zhruba 30 společných kontrol měsíčně.",
+            "Ministerstvo financí tento krok oznámilo 14. 12. 2026.",
+            "Nebylo doloženo, kolik dodatečných ročních příjmů již opatření přineslo."
+          ],
+          [
+            "Ekonomická kritika",
+            "Předvolební dodatečné příjmy nemusí stačit k pokrytí nových výdajů.",
+            "ČTK, ekonomové Lukáš Kovanda a Petr Bartoň, 4. 9. 2025.",
+            "Dosavadní stav je možné označit za nedoložený optimistický odhad financování slibů, ne za prokázanou vědomou lež."
+          ]
+        ],
+        "sources": [
+          {
+            "title": "ANO – volební program 2025, strana 3–4",
+            "url": "https://www.anobudelip.cz/file/edee/ke-stazeni/volebni-program-2025.pdf"
+          },
+          {
+            "title": "Echo24 – dobové Babišovo vyjádření k až 100 mld. Kč",
+            "url": "https://www.echo24.cz/a/Heg2P/zpravy-ekonomika-prvni-den-vyhodim-300-lidi-z-uradu-vlady-slibuje-babis-volby-2025"
+          },
+          {
+            "title": "PSP – zákon o evidenci tržeb č. 180/2026 Sb.",
+            "url": "https://public.psp.cz/sqw/text/sbirka.sqw?cz=180&r=2026"
+          },
+          {
+            "title": "MF – očekávaný přínos EET 2.0",
+            "url": "https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/snemovna-schvalila-eet-2-0-moderni-evidence-trzeb-64564"
+          },
+          {
+            "title": "MF – skutečně provedená opatření 2026 včetně Kobra 26",
+            "url": "https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/vysledky-ministerstva-financi-za-rok-2026-66237"
+          },
+          {
+            "title": "ČTK – stanoviska ekonomů k programu 2025",
+            "url": "https://www.ceskenoviny.cz/zpravy/2717040"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "title": "ANO – původní program 2025, str. 3–4",
+          "url": "https://www.anobudelip.cz/file/edee/ke-stazeni/volebni-program-2025.pdf"
+        },
+        {
+          "title": "Echo24 – Babiš, šedá ekonomika až 100 mld.",
+          "url": "https://www.echo24.cz/a/Heg2P/zpravy-ekonomika-prvni-den-vyhodim-300-lidi-z-uradu-vlady-slibuje-babis-volby-2025"
+        },
+        {
+          "title": "MF – schválení zákona EET 2.0 a odhad 14,4 mld.",
+          "url": "https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/snemovna-schvalila-eet-2-0-moderni-evidence-trzeb-64564"
+        },
+        {
+          "title": "Zákon č. 180/2026 Sb. o evidenci tržeb",
+          "url": "https://public.psp.cz/sqw/text/sbirka.sqw?cz=180&r=2026"
+        },
+        {
+          "title": "MF – bilance opatření za rok 2026",
+          "url": "https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/vysledky-ministerstva-financi-za-rok-2026-66237"
+        },
+        {
+          "title": "ČTK – kritika ekonomů, 4. 9. 2025",
+          "url": "https://www.ceskenoviny.cz/zpravy/2717040"
+        }
+      ]
     }
   ]
 }
