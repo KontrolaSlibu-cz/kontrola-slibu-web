@@ -137,3 +137,7 @@ main{min-height:70vh}
 .lithium-finance-explanation{font-size:12px;line-height:1.6;color:#63757b;margin:0 0 10px;max-width:820px}
 .lithium-finance-source{font-size:12px;line-height:1.6;margin:0}
 .lithium-finance-source a{color:#096c71;text-decoration:underline;text-underline-offset:2px}
+
+/* Odkazy na primární podklady historických slibů přímo pod záznamem */
+.archive-source-links{margin:8px 0 12px;font-size:12px;line-height:1.75;color:#65767b;overflow-wrap:anywhere;max-width:820px}
+.archive-source-links a{color:#096c71;text-decoration:underline;text-underline-offset:2px}
