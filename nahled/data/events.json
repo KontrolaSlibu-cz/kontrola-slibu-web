@@ -550,6 +550,93 @@
           "url": "https://volby.blesk.cz/clanek/volby-volby-2017/491442/zadne-euro-uzavreni-hranic-a-ruseni-ministerstev-ano-predstavilo-volebni-program.html"
         }
       ]
+    },
+    {
+      "id": "2026-10-14-babis-stret-zajmu-rsvp-hartenberg",
+      "date": "2026-10-14",
+      "archive_only": true,
+      "topic": "Střet zájmů a Agrofert",
+      "label": "Slib vyřešit střet zájmů – RSVP Trust a zdravotnické firmy",
+      "headline": "Babiš v roce 2025 slíbil střet zájmů vyřešit; Evropská komise v roce 2026 označila převod Agrofertu do RSVP Trustu za nedostatečný",
+      "summary": "Andrej Babiš 4. prosince 2025 oznámil, že se nevratně vzdá Agrofertu a vyřeší střet zájmů podle českého i evropského práva. Dne 20. února 2026 převedl akcie Agrofertu do fondu RSVP Trust. Evropská komise 8. září označila toto opatření za nedostatečné a v dopise doručeném Transparency International 14. září uvedla, že jeho situace představuje střet zájmů podle čl. 61 odst. 3 finančního nařízení EU a oznámené kroky jej dostatečně neřeší; obsah dopisu byl zveřejněn 14. října. Babiš závěr Komise odmítá, SZIF podle své dřívější analýzy pokládal převod za vyhovující. Do RSVP Trustu nebyla převedena společnost SynBiol ani investice skupiny Hartenberg Holding, včetně zdravotnické skupiny FutureLife (reprodukční kliniky). Podle ČTK drží Babiš přes SynBiol 87,75 % Hartenbergu. Ve zdravotnictví je nutné samostatně prověřovat vliv úhrad ze zdravotního pojištění a regulatorních rozhodnutí; samotné vlastnictví klinik nedokazuje konkrétní porušení zákona. Komise v prosinci uvolnila část dříve pozastavených dotačních plateb Agrofertu, protože se týkaly období před Babišovým současným mandátem, a výslovně uvedla, že to nemění její posouzení střetu zájmů.",
+      "source": "Evropská komise (dopis zveřejněný TI), ČT24, ČTK, Seznam Zprávy",
+      "url": "https://www.transparency.cz/transparency-zverejnuje-original-dopisu-od-evropske-komise-potvrzujici-stret-zajmu-andreje-babise/",
+      "editorial_status": "Ověřeno: slib, převod Agrofertu, stanovisko EK a vlastnická struktura SynBiol/Hartenberg; individuální zdravotnické platby dále k prověření",
+      "timeline": {
+        "items": [
+          [
+            "4. 12. 2025",
+            "Babiš oznámil nevratné vzdání se Agrofertu a vyřešení střetu zájmů podle českého a unijního práva",
+            ""
+          ],
+          [
+            "9. 12. 2025",
+            "Andrej Babiš jmenován premiérem",
+            ""
+          ],
+          [
+            "20. 2. 2026",
+            "Akcie Agrofertu převedeny do RSVP Trustu; SynBiol a Hartenberg mimo převod",
+            ""
+          ],
+          [
+            "Duben 2026",
+            "SZIF podle svých právních posudků pokládá řešení za dostatečné",
+            ""
+          ],
+          [
+            "8. 9. 2026",
+            "Evropská komise veřejně sdělila, že opatření nedostatečně řeší potenciální střet zájmů",
+            ""
+          ],
+          [
+            "14. 9. 2026",
+            "TI obdržela dopis DG AGRI s přísnějším právním závěrem o střetu zájmů",
+            ""
+          ],
+          [
+            "14. 10. 2026",
+            "TI zveřejnila obsah dopisu Komise",
+            ""
+          ],
+          [
+            "Prosinec 2026",
+            "EK uvolnila některé platby za období před současným premiérským mandátem, nikoli kvůli změně hodnocení střetu",
+            ""
+          ]
+        ],
+        "note": "Hodnocení Evropské komise se týká unijního finančního nařízení. Otázku českého práva a konkrétních zdravotnických úhrad je třeba posuzovat zvlášť. Převod Agrofertu do RSVP Trustu neznamená vložení veškerého Babišova podnikání.",
+        "sources": [
+          {
+            "title": "Babiš – oznámení ze 4. 12. 2025 (video a přepis)",
+            "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-dokument-co-rekl-babis-o-svem-konci-v-agrofertu-293345"
+          },
+          {
+            "title": "Transparency International – původní dopis EK, zveřejněný 16. 10. 2026",
+            "url": "https://www.transparency.cz/transparency-zverejnuje-original-dopisu-od-evropske-komise-potvrzujici-stret-zajmu-andreje-babise/"
+          },
+          {
+            "title": "ČT24 – shrnutí dopisu a vyjádření Babiše",
+            "url": "https://ct24.ceskatelevize.cz/clanek/domaci/transparency-international-pise-ze-ji-komise-potvrdila-babisuv-stret-zajmu-378595"
+          },
+          {
+            "title": "ČTK – FutureLife, SynBiol, Hartenberg a podíl 87,75 %",
+            "url": "https://www.ceskenoviny.cz/zpravy/babisem-ovladana-skupina-futurelife-loni-prohloubila-ztratu-na-7032-milionu-kc/2916415"
+          },
+          {
+            "title": "Reportéři ČT – vliv zdravotnického byznysu a úhrad",
+            "url": "https://ct24.ceskatelevize.cz/clanek/domaci/reporteri-ct-zmapovali-babisuv-zdravotnicky-byznys-a-mozny-stret-zajmu-379453"
+          },
+          {
+            "title": "Seznam Zprávy – prosincové uvolnění části dotací bez změny hodnocení EK",
+            "url": "https://www.seznamzpravy.cz/clanek/domaci-kauzy-komise-uvolnila-agrofertu-cast-dotaci-nespadaji-do-ery-kdy-je-babis-premier-321939"
+          },
+          {
+            "title": "Poslanecká sněmovna – související novela střetu zájmů, tisk 221",
+            "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=221"
+          }
+        ]
+      }
     }
   ]
 }
