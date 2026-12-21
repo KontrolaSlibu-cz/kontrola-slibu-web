@@ -167,6 +167,94 @@
       "source": "Novinky.cz",
       "url": "https://www.novinky.cz/clanek/zahranicni-evropa-europoslanec-z-vladni-spd-david-navstivil-moskvu-40614048",
       "editorial_status": "Zaznamenáno podle médií"
+    },
+    {
+      "id": "2017-10-16-babis-lithium",
+      "date": "2017-10-16",
+      "topic": "Historické výroky",
+      "label": "Lithium za dva biliony – předvolební obvinění z roku 2017",
+      "headline": "Andrej Babiš před volbami obvinil ČSSD z „krádeže“ lithia; téměř o devět let později se na Cínovci stále netěží",
+      "summary": "Dne 6. 10. 2017 Andrej Babiš v rozhovoru zveřejněném také hnutím ANO označil memorandum ministra průmyslu Jiřího Havlíčka (ČSSD) s australskou European Metals Holdings za předání těžby lithia údajně v hodnotě dvou bilionů korun a za „krádež za bílého dne“. Dne 16. 10. 2017 se věcí zabývala mimořádná schůze Sněmovny. Memorandum samo podle tehdejšího vyjádření premiéra Sobotky neposkytovalo těžební práva. V roce 2018 bylo vypovězeno; do projektu Geomet následně vstoupila skupina ČEZ, dokončila se studie proveditelnosti a pokračuje povolování. Ke dni 21. 12. 2026 komerční těžba nezačala a podle veřejných plánů má začít kolem roku 2030. Dva biliony byly politicky uváděnou hrubou hodnotou suroviny, nikoliv doloženým příjmem státního rozpočtu. Vědomá nepravdivost výroku není prokázána.",
+      "source": "ANO (dobový výrok, 6. 10. 2017); Poslanecká sněmovna (16. 10. 2017); ČT24; ČEZ; Seznam Zprávy (2026)",
+      "url": "https://www.anobudelip.cz/cs/zpravy/rozzlobeny-andrej-babis-pro-pl-je-to-skandalni-kradez-miliard-ze-strany-cssd-a-sobotky-za-bileho-dne.-jde-o-biliony.-mimoradnou-schuzi-k-lithiu-podporim",
+      "editorial_status": "Ověřeno: historický výrok a současný stav; motiv a odhad čistého výnosu neprokázány",
+      "sources": [
+        {
+          "title": "Hnutí ANO: Babišův výrok z 6. 10. 2017",
+          "url": "https://www.anobudelip.cz/cs/zpravy/rozzlobeny-andrej-babis-pro-pl-je-to-skandalni-kradez-miliard-ze-strany-cssd-a-sobotky-za-bileho-dne.-jde-o-biliony.-mimoradnou-schuzi-k-lithiu-podporim"
+        },
+        {
+          "title": "Poslanecká sněmovna: mimořádná schůze 16. 10. 2017",
+          "url": "https://psp.cz/zprava/10441"
+        },
+        {
+          "title": "ČT24: výsledek sněmovní schůze a stanovisko k memorandu",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/snemovna-pozadala-vladu-aby-zrusila-platnost-memoranda-o-lithiu-88760"
+        },
+        {
+          "title": "ČEZ: studie proveditelnosti (19. 12. 2025)",
+          "url": "https://www.cez.cz/cs/pro-media/tiskove-zpravy/finalni-studie-proveditelnosti-je-hotova.-potvrdila-ze-projekt-tezby-a-zpracovani-lithia-je-realizovatelny.-do-konce-roku-bude-podana-eia-230492"
+        },
+        {
+          "title": "Seznam Zprávy: stav projektu a odpor obcí (2026)",
+          "url": "https://www.seznamzpravy.cz/clanek/domaci-kauzy-bud-prijede-televize-nebo-ncoz-obce-odmitaji-plany-na-tezbu-lithia-322826"
+        }
+      ],
+      "timeline": {
+        "items": [
+          [
+            "2. 10. 2017",
+            "Podpis nezávazného memoranda MPO s European Metals Holdings",
+            ""
+          ],
+          [
+            "6. 10. 2017",
+            "Babišovo veřejné obvinění ČSSD; částka dva biliony korun",
+            ""
+          ],
+          [
+            "16. 10. 2017",
+            "Mimořádná schůze Sněmovny k lithiu",
+            ""
+          ],
+          [
+            "2018",
+            "Vypovězení memoranda ministerstvem průmyslu",
+            ""
+          ],
+          [
+            "2020",
+            "Vstup skupiny ČEZ do projektu Geomet",
+            ""
+          ],
+          [
+            "19. 12. 2025",
+            "ČEZ oznámil dokončení studie proveditelnosti",
+            ""
+          ],
+          [
+            "2026",
+            "Pokračující povolovací proces EIA a majetkové změny v Geometu",
+            ""
+          ],
+          [
+            "Kolem 2030",
+            "Plánované zahájení komerční těžby – nikoliv dosažený výsledek",
+            ""
+          ]
+        ],
+        "note": "Dvě biliony korun jsou dobové tvrzení o hodnotě suroviny, ne ověřený výnos či daňový příjem státu; vývoj projektu není důkaz vědomé lži.",
+        "sources": [
+          {
+            "title": "ANO – původní výrok",
+            "url": "https://www.anobudelip.cz/cs/zpravy/rozzlobeny-andrej-babis-pro-pl-je-to-skandalni-kradez-miliard-ze-strany-cssd-a-sobotky-za-bileho-dne.-jde-o-biliony.-mimoradnou-schuzi-k-lithiu-podporim"
+          },
+          {
+            "title": "ČEZ – projekt",
+            "url": "https://www.cez.cz/cs/pro-media/tiskove-zpravy/finalni-studie-proveditelnosti-je-hotova.-potvrdila-ze-projekt-tezby-a-zpracovani-lithia-je-realizovatelny.-do-konce-roku-bude-podana-eia-230492"
+          }
+        ]
+      }
     }
   ]
 }
