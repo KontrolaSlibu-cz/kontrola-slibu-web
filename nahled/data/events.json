@@ -174,7 +174,7 @@
       "topic": "Historické výroky",
       "label": "Lithium za dva biliony – předvolební obvinění z roku 2017",
       "headline": "Andrej Babiš před volbami obvinil ČSSD z „krádeže“ lithia; téměř o devět let později se na Cínovci stále netěží",
-      "summary": "Dne 6. 10. 2017 Andrej Babiš v rozhovoru zveřejněném také hnutím ANO označil memorandum ministra průmyslu Jiřího Havlíčka (ČSSD) s australskou European Metals Holdings za předání těžby lithia údajně v hodnotě dvou bilionů korun a za „krádež za bílého dne“. Dne 16. 10. 2017 se věcí zabývala mimořádná schůze Sněmovny. Memorandum samo podle tehdejšího vyjádření premiéra Sobotky neposkytovalo těžební práva. V roce 2018 bylo vypovězeno; do projektu Geomet následně vstoupila skupina ČEZ, dokončila se studie proveditelnosti a pokračuje povolování. Ke dni 21. 12. 2026 komerční těžba nezačala a podle veřejných plánů má začít kolem roku 2030. Dva biliony byly politicky uváděnou hrubou hodnotou suroviny, nikoliv doloženým příjmem státního rozpočtu. Vědomá nepravdivost výroku není prokázána.",
+      "summary": "V říjnu 2017 Andrej Babiš obvinil ČSSD, že prostřednictvím memoranda se zahraniční společností předává lithium údajně v hodnotě dvou bilionů korun. Ve zveřejněném shrnutí studie proveditelnosti ČEZ z prosince 2025 je uvedeno 1,01 mil. tun ekvivalentu uhličitanu lithného (LCE). Při studijních scénářích 310–620 tisíc Kč/t činí orientační hrubá hodnota tohoto množství asi 313–626 mld. Kč, nikoli 2 biliony. Studie předpokládá počáteční investici asi 42 mld. Kč a dlouhodobé náklady AISC asi 280 tis. Kč/t. Nejvyšší modelovaná hrubá hodnota zásob není ziskem ani příjmem státu; k prosinci 2026 se komerčně netěží a příprava projektu pokračuje. Vědomá nepravdivost historického výroku nebyla prokázána.",
       "source": "ANO (dobový výrok, 6. 10. 2017); Poslanecká sněmovna (16. 10. 2017); ČT24; ČEZ; Seznam Zprávy (2026)",
       "url": "https://www.anobudelip.cz/cs/zpravy/rozzlobeny-andrej-babis-pro-pl-je-to-skandalni-kradez-miliard-ze-strany-cssd-a-sobotky-za-bileho-dne.-jde-o-biliony.-mimoradnou-schuzi-k-lithiu-podporim",
       "editorial_status": "Ověřeno: historický výrok a současný stav; motiv a odhad čistého výnosu neprokázány",
@@ -198,6 +198,10 @@
         {
           "title": "Seznam Zprávy: stav projektu a odpor obcí (2026)",
           "url": "https://www.seznamzpravy.cz/clanek/domaci-kauzy-bud-prijede-televize-nebo-ncoz-obce-odmitaji-plany-na-tezbu-lithia-322826"
+        },
+        {
+          "title": "ČEZ: zveřejněné shrnutí studie proveditelnosti",
+          "url": "https://www.cez.cz/webpublic/file/edee/2025/12/finalni-studie-proveditelnosti_shrnuti.pdf"
         }
       ],
       "timeline": {
@@ -252,6 +256,52 @@
           {
             "title": "ČEZ – projekt",
             "url": "https://www.cez.cz/cs/pro-media/tiskove-zpravy/finalni-studie-proveditelnosti-je-hotova.-potvrdila-ze-projekt-tezby-a-zpracovani-lithia-je-realizovatelny.-do-konce-roku-bude-podana-eia-230492"
+          }
+        ]
+      },
+      "archive_only": true,
+      "comparison": {
+        "title": "Ekonomické srovnání: výrok 2017 × studie ČEZ 2025",
+        "items": [
+          [
+            "Dobový veřejný výrok",
+            "Babiš v roce 2017: lithium za 2 000 mld. Kč",
+            "ČEZ: 1,01 mil. tun LCE; 310–620 tis. Kč/t",
+            "Hrubá teoretická hodnota 1,01 mil. tun LCE vychází na přibližně 313–626 mld. Kč. Není to zisk ani příjem státního rozpočtu."
+          ],
+          [
+            "Bilanční zásoby a těžba",
+            "101,3 mil. tun rudy; ekvivalent 1,01 mil. tun LCE",
+            "Plán asi 37 500 tun LCE ročně po 27 let",
+            "Geologické zásoby nejsou totožné s množstvím ekonomicky vytěžitelného produktu; plánovaná produkce 27 let odpovídá přibližně 1,01 mil. tun."
+          ],
+          [
+            "Investice a dlouhodobé náklady",
+            "Počáteční investice cca 42 mld. Kč",
+            "AISC cca 280 000 Kč na tunu LCE",
+            "AISC obsahuje běžné náklady i udržovací investice; nemá se mechanicky sčítat se všemi průběžnými výdaji znovu."
+          ],
+          [
+            "Co by vyžadovaly 2 biliony",
+            "2 000 mld. Kč / 1,01 mil. tun",
+            "Asi 1,98 mil. Kč za tunu LCE",
+            "To je asi 3,2násobek horní modelové ceny 620 tis. Kč/t. Netvrdí to, že jiné budoucí ceny nebo jiné projekty jsou nemožné."
+          ],
+          [
+            "Veřejné rozpočty a příjmy",
+            "Novinky podle Geometu: cca 3,2 mld. Kč ročně",
+            "Při 27 letech: asi 86,4 mld. Kč (nediskontováno)",
+            "Jde o modelované odvody a veřejné příjmy, nikoli o hodnotu zásob ani obrat těžaře."
+          ]
+        ],
+        "sources": [
+          {
+            "title": "ČEZ: shrnutí studie proveditelnosti 2025, str. 4, 7 a 30",
+            "url": "https://www.cez.cz/webpublic/file/edee/2025/12/finalni-studie-proveditelnosti_shrnuti.pdf"
+          },
+          {
+            "title": "Novinky 13. 1. 2026: odhad veřejných příjmů",
+            "url": "https://www.novinky.cz/clanek/ekonomika-tezba-lithia-v-cesku-se-priblizila-babisem-slibovane-biliony-ale-neprinese-40556634"
           }
         ]
       }
