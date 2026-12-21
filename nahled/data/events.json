@@ -304,6 +304,31 @@
             "url": "https://www.novinky.cz/clanek/ekonomika-tezba-lithia-v-cesku-se-priblizila-babisem-slibovane-biliony-ale-neprinese-40556634"
           }
         ]
+      },
+      "financial_summary": {
+        "title": "Celkový orientační finanční výsledek těžby",
+        "output_tonnes_lce": 1010000,
+        "price_low_czk_per_t": 310000,
+        "price_high_czk_per_t": 620000,
+        "aisc_czk_per_t": 280000,
+        "initial_investment_czk_billion": 42,
+        "gross_revenue_range_czk_billion": [
+          313.1,
+          626.2
+        ],
+        "all_in_sustaining_costs_czk_billion": 282.8,
+        "simplified_after_initial_investment_czk_billion": [
+          -11.7,
+          301.4
+        ],
+        "irrs_percent": [
+          0.2,
+          18.9
+        ],
+        "method": "(1 010 000 tun LCE × (cena za tunu − AISC 280 000 Kč/t)) − počáteční investice 42 miliard Kč",
+        "warning": "Jde o ilustrativní, nediskontovaný rozdíl mezi modelovými tržbami, AISC a počáteční investicí za celý plánovaný projekt, nikoli o čistý účetní zisk, zisk státu ani oficiální výsledovku ČEZ. AISC již zahrnuje provozní výdaje, udržovací investice, některé daně a poplatky. Model nezohledňuje časovou hodnotu peněz, náběh produkce, financování, budoucí cenové výkyvy, podrobné daňové zacházení ani dotace. Dle studie ČEZ se vnitřní výnosové procento IRR v cenových scénářích pohybuje od 0,2 do 18,9 %.",
+        "source_title": "ČEZ – finální studie proveditelnosti, manažerské shrnutí, strana 30",
+        "source_url": "https://www.cez.cz/webpublic/file/edee/2025/12/finalni-studie-proveditelnosti_shrnuti.pdf"
       }
     }
   ]
