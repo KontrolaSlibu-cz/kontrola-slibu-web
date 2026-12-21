@@ -704,6 +704,118 @@
           }
         ]
       }
+    },
+    {
+      "id": "2026-04-14-motoriste-ct-cro-program",
+      "date": "2026-04-14",
+      "archive_only": true,
+      "topic": "Střet zájmů, veřejné peníze a programové sliby",
+      "label": "Motoristé: před volbami proti státnímu financování ČT a ČRo",
+      "headline": "Motoristé odmítali v programu 2025 financování ČT a ČRo státním rozpočtem, v roce 2026 jej jejich ministr prosazoval",
+      "summary": "Volební program Motoristů sobě z roku 2025 odmítal přímé financování České televize a Českého rozhlasu ze státního rozpočtu s argumentem, že by se tím média stala vládními. Dne 14. dubna 2026 ministr kultury Oto Klempíř (za Motoristy) veřejně podpořil opačný model: konec koncesionářských poplatků a financování ČT a ČRo státním rozpočtem. Vládní předloha je vedena jako sněmovní tisk 231, předložena 19. června 2026; prvním čtením prošla 24. října a 11. prosince její projednávání výbor znovu přerušil. K 21. prosinci 2026 nejde o účinný zákon. Jde o doložený obrat v programovém postoji; Motoristé argumentují jinými pojistkami nezávislosti médií.",
+      "source": "Motoristé sobě – program 2025; iROZHLAS 14. 4. 2026; Poslanecká sněmovna – tisk 231",
+      "url": "https://motoristesobe.cz/wp-content/uploads/Volebni_program-2025_MOTORISTE-SOBE.pdf",
+      "editorial_status": "Zveřejněno s doloženými zdroji; nezaměňovat návrh, žalobu a doporučení s přijatým právem či výplatou",
+      "sources": [
+        {
+          "title": "Program Motoristů 2025",
+          "url": "https://motoristesobe.cz/wp-content/uploads/Volebni_program-2025_MOTORISTE-SOBE.pdf"
+        },
+        {
+          "title": "iROZHLAS 14. 4. 2026 – Klempířův návrh",
+          "url": "https://www.irozhlas.cz/zpravy-domov/klempir-verejnopravni-media-nesloucime-zrusi-se-poplatky-media-prisla-o-cast_2604141450_mst"
+        },
+        {
+          "title": "PSP – tisk 231 a průběh projednávání",
+          "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=231"
+        },
+        {
+          "title": "Seznam Zprávy – rozhovor o rozporu s programem",
+          "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-ct-jsem-bral-jako-nedotknutelny-oltar-ale-pak-mi-to-doslo-lici-klempir-304611"
+        }
+      ],
+      "editorial_source_article": "PUB-001"
+    },
+    {
+      "id": "2026-07-20-pgrlf-agrofert-28-zalob",
+      "date": "2026-07-20",
+      "archive_only": true,
+      "topic": "Střet zájmů, veřejné peníze a programové sliby",
+      "label": "PGRLF vymáhá podporu od 28 firem Agrofertu",
+      "headline": "PGRLF podal žaloby na 28 společností spojených s Agrofertem a požaduje vrácení přibližně 22,27 milionu Kč",
+      "summary": "Podpůrný a garanční rolnický a lesnický fond (PGRLF) 20. července 2026 oznámil podání žalob na 28 podniků, které byly v letech 2017–2021 součástí koncernu Agrofert. Vymáhá podpory z programu Zemědělec, které podle fondu byly vyplaceny v rozporu s pravidly střetu zájmů. Po neúspěšných dobrovolných výzvách fond podal žaloby, souhrn přibližně 22 milionů Kč; podle soupisu publikovaného Novinkami činí žalovaná jistina 22 271 722 Kč. Nejvyšší jednotlivé nároky se týkají Osevy Agri Chrudim, ZS Vilémov, Alimexu Nezvěstice a Zemosu. Agrofert odmítá, že by podpory čerpal protiprávně. Žaloba není pravomocným rozhodnutím a není doloženo, že peníze již stát získal zpět. Úplné spisové značky a výsledek jednotlivých soudních sporů dosud nejsou veřejně ověřeny.",
+      "source": "PGRLF – oznámení žalob 20. 7. 2026; Novinky – soupis žalovaných částek 22. 7. 2026",
+      "url": "https://www.pgrlf.cz/2026/07/20/pgrlf-pristoupil-k-soudnimu-vymahani-podpory-u-28-spolecnosti-z-koncernu-agrofert/",
+      "editorial_status": "Zveřejněno s doloženými zdroji; nezaměňovat návrh, žalobu a doporučení s přijatým právem či výplatou",
+      "sources": [
+        {
+          "title": "PGRLF – primární oznámení žalob",
+          "url": "https://www.pgrlf.cz/2026/07/20/pgrlf-pristoupil-k-soudnimu-vymahani-podpory-u-28-spolecnosti-z-koncernu-agrofert/"
+        },
+        {
+          "title": "Novinky – jednotlivé nároky a vyjádření Agrofertu",
+          "url": "https://www.novinky.cz/clanek/ekonomika-stat-chce-zpet-22-milionu-kterymi-firmam-agrofertu-zlevnil-uvery-nejvice-zada-po-oseve-chrudim-40589179"
+        }
+      ],
+      "editorial_source_article": "PUB-002"
+    },
+    {
+      "id": "2026-11-19-szif-doporucene-projekty-agrofert",
+      "date": "2026-11-19",
+      "archive_only": true,
+      "topic": "Střet zájmů, veřejné peníze a programové sliby",
+      "label": "Doporučené zemědělské investice: mezi žadateli Agrofert",
+      "headline": "Ministerstvo zemědělství uvedlo projekty Agrofertu mezi doporučenými žádostmi v dotačním kole; výplata není doložena",
+      "summary": "Dne 19. listopadu 2026 zveřejnilo ministerstvo zemědělství informace o osmém kole žádostí v rámci Strategického plánu SZP 2023–2027. Celková alokace činí přes 3 miliardy Kč, z toho přibližně 2,3 miliardy Kč směřuje do investic do výroby potravin. Ministerstvo výslovně potvrdilo, že mezi doporučenými žádostmi figurují také projekty společností koncernu Agrofert. Zároveň oznámilo, že jejich konečné schválení je podmíněno posouzením střetu zájmů; při jeho nevyřešení projekty nemají být schváleny. Doporučená žádost není právní nárok ani skutečně vyplacená dotace. Souhrnnou alokaci programu nelze vydávat za podporu Agrofertu. Přesná jména projektů, jednotlivé částky, podpisy dohod a následné platby vyžadují další kontrolu.",
+      "source": "Ministerstvo zemědělství – tisková zpráva 19. 11. 2026; SZIF",
+      "url": "https://mze.gov.cz/public/portal/mze/tiskovy-servis/tiskove-zpravy/mladi-zemedelci-dostanou-0-5-miliardy-korun-na-investice-do-vyroby-potravin-pujdou-2-3-miliardy",
+      "editorial_status": "Zveřejněno s doloženými zdroji; nezaměňovat návrh, žalobu a doporučení s přijatým právem či výplatou",
+      "sources": [
+        {
+          "title": "Ministerstvo zemědělství – 19. 11. 2026",
+          "url": "https://mze.gov.cz/public/portal/mze/tiskovy-servis/tiskove-zpravy/mladi-zemedelci-dostanou-0-5-miliardy-korun-na-investice-do-vyroby-potravin-pujdou-2-3-miliardy"
+        },
+        {
+          "title": "SZIF – evidence doporučených žádostí",
+          "url": "https://szif.gov.cz/"
+        }
+      ],
+      "editorial_source_article": "PUB-006"
+    },
+    {
+      "id": "2026-10-30-futurelife-asistovana-reprodukce-navrh",
+      "date": "2026-10-30",
+      "archive_only": true,
+      "topic": "Střet zájmů, veřejné peníze a programové sliby",
+      "label": "Asistovaná reprodukce: návrh a možné dopady na FutureLife",
+      "headline": "Návrh umožnit asistovanou reprodukci ženám bez partnera může rozšířit okruh pacientek klinik včetně FutureLife",
+      "summary": "Ministerstvo zdravotnictví v říjnu 2026 připravovalo novelu zákona o specifických zdravotních službách (373/2011 Sb.), která by umožnila přístup k asistované reprodukci také ženám bez mužského partnera. Pracovní komise Legislativní rady vlády návrh projednávaly 26. a 30. října; ke dni 21. prosince 2026 není doloženo nabytí účinnosti takové změny. Skupina FutureLife, spojená přes Hartenberg Holding a SynBiol s Andrejem Babišem mimo RSVP Trust Agrofertu, vlastní kliniky reprodukční medicíny včetně značek GENNET a ISCARE. Pokud se rozšíří počet oprávněných pacientek, mohla by změna zvýšit poptávku po službách všech poskytovatelů, včetně FutureLife; nelze z toho ale dovozovat konkrétní zisk, úhradu zdravotní pojišťovnou ani účelový legislativní prospěch. Podmínky financování a konečné znění návrhu je třeba sledovat.",
+      "source": "Ministerstvo zdravotnictví – návrh změny zákona 373/2011 Sb.; VZP – poskytovatelé GENNET/ISCARE; ČT24",
+      "url": "https://www.hlidacstatu.cz/data/Detail/veklep/KORNDVAHEWJL",
+      "editorial_status": "Zveřejněno s doloženými zdroji; nezaměňovat návrh, žalobu a doporučení s přijatým právem či výplatou",
+      "sources": [
+        {
+          "title": "Zákon 373/2011 Sb.",
+          "url": "https://e-sbirka.gov.cz/sb/2011/373"
+        },
+        {
+          "title": "Legislativní návrh Ministerstva zdravotnictví",
+          "url": "https://www.hlidacstatu.cz/data/Detail/veklep/KORNDVAHEWJL"
+        },
+        {
+          "title": "VZP – GENNET",
+          "url": "https://www.vzp.cz/poskytovatele/smluvni-vztahy/smlouvy-s-poskytovateli-zdravotnich-sluzeb/27080234/54027000"
+        },
+        {
+          "title": "VZP – ISCARE",
+          "url": "https://www.vzp.cz/poskytovatele/smluvni-vztahy/smlouvy-s-poskytovateli-zdravotnich-sluzeb/61858366/09628000"
+        },
+        {
+          "title": "ČT24 – vlastnické souvislosti FutureLife",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/reporteri-ct-zmapovali-babisuv-zdravotnicky-byznys-a-mozny-stret-zajmu-379453"
+        }
+      ],
+      "editorial_source_article": "PUB-007"
     }
   ]
 }
