@@ -554,11 +554,10 @@
     {
       "id": "2026-10-14-babis-stret-zajmu-rsvp-hartenberg",
       "date": "2026-10-14",
-      "archive_only": true,
       "topic": "Střet zájmů a Agrofert",
       "label": "Slib vyřešit střet zájmů – RSVP Trust a zdravotnické firmy",
       "headline": "Babiš v roce 2025 slíbil střet zájmů vyřešit; Evropská komise v roce 2026 označila převod Agrofertu do RSVP Trustu za nedostatečný",
-      "summary": "Andrej Babiš 4. prosince 2025 oznámil, že se nevratně vzdá Agrofertu a vyřeší střet zájmů podle českého i evropského práva. Dne 20. února 2026 převedl akcie Agrofertu do fondu RSVP Trust. Evropská komise 8. září označila toto opatření za nedostatečné a v dopise doručeném Transparency International 14. září uvedla, že jeho situace představuje střet zájmů podle čl. 61 odst. 3 finančního nařízení EU a oznámené kroky jej dostatečně neřeší; obsah dopisu byl zveřejněn 14. října. Babiš závěr Komise odmítá, SZIF podle své dřívější analýzy pokládal převod za vyhovující. Do RSVP Trustu nebyla převedena společnost SynBiol ani investice skupiny Hartenberg Holding, včetně zdravotnické skupiny FutureLife (reprodukční kliniky). Podle ČTK drží Babiš přes SynBiol 87,75 % Hartenbergu. Ve zdravotnictví je nutné samostatně prověřovat vliv úhrad ze zdravotního pojištění a regulatorních rozhodnutí; samotné vlastnictví klinik nedokazuje konkrétní porušení zákona. Komise v prosinci uvolnila část dříve pozastavených dotačních plateb Agrofertu, protože se týkaly období před Babišovým současným mandátem, a výslovně uvedla, že to nemění její posouzení střetu zájmů.",
+      "summary": "Andrej Babiš 4. prosince 2025 oznámil, že se nevratně vzdá Agrofertu a vyřeší střet zájmů podle českého i evropského práva. Dne 20. února 2026 převedl akcie Agrofertu do fondu RSVP Trust. Evropská komise 8. září označila toto opatření za nedostatečné a v dopise doručeném Transparency International 14. září uvedla, že jeho situace představuje střet zájmů podle čl. 61 odst. 3 finančního nařízení EU a oznámené kroky jej dostatečně neřeší; obsah dopisu byl zveřejněn 14. října. Babiš závěr Komise odmítá, SZIF podle své dřívější analýzy pokládal převod za vyhovující. Do RSVP Trustu nebyla převedena společnost SynBiol ani investice skupiny Hartenberg Holding, včetně zdravotnické skupiny FutureLife (reprodukční kliniky). Podle ČTK drží Babiš přes SynBiol 87,75 % Hartenbergu. Ve zdravotnictví je nutné samostatně prověřovat vliv úhrad ze zdravotního pojištění a regulatorních rozhodnutí; samotné vlastnictví klinik nedokazuje konkrétní porušení zákona. Komise v prosinci uvolnila část dříve pozastavených dotačních plateb Agrofertu, protože se týkaly období před Babišovým současným mandátem, a výslovně uvedla, že to nemění její posouzení střetu zájmů. Doplnění z primární dokumentace MMR: v dopise ze 17. června 2026 ministerstvo uvedlo, že nemá úředně poskytnutý statut RSVP Trust, pouze mediální verzi. V další korespondenci (str. 13 zveřejněného souboru) MMR uvádí, že řídicí orgány ERDF a ESF+ od jmenování premiéra neposkytovaly nové dotace Agrofertu ani dalším dotčeným subjektům včetně SynBiol a Hartenberg Holding. Budoucí žádosti Agrofertu mají být individuálně posuzovány. Červnová odpověď nezahrnuje společnou zemědělskou politiku. Dokumentace obsahuje také seznam firem včetně zdravotnických; sama neprokazuje neoprávněné čerpání. Žádost o dokumentaci je datována 14. října 2026, přesné datum zveřejnění souboru není ověřeno.",
       "source": "Evropská komise (dopis zveřejněný TI), ČT24, ČTK, Seznam Zprávy",
       "url": "https://www.transparency.cz/transparency-zverejnuje-original-dopisu-od-evropske-komise-potvrzujici-stret-zajmu-andreje-babise/",
       "editorial_status": "Ověřeno: slib, převod Agrofertu, stanovisko EK a vlastnická struktura SynBiol/Hartenberg; individuální zdravotnické platby dále k prověření",
@@ -582,6 +581,11 @@
           [
             "Duben 2026",
             "SZIF podle svých právních posudků pokládá řešení za dostatečné",
+            ""
+          ],
+          [
+            "17. 6. 2026",
+            "MMR sdělilo EK, že nemá oficiálně poskytnutý statut RSVP Trust",
             ""
           ],
           [
@@ -634,6 +638,10 @@
           {
             "title": "Poslanecká sněmovna – související novela střetu zájmů, tisk 221",
             "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=221"
+          },
+          {
+            "title": "MMR – originální korespondence s EK, zejména str. 3 a 13",
+            "url": "https://www.mmr.gov.cz/getmedia/715b3fb2-9d1a-4aed-8ccf-8c9d4c793621/MMR-72826-2026-31-ze-dne-14-10-2026.pdf.aspx?ext=.pdf"
           }
         ]
       }
