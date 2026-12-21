@@ -188,3 +188,5 @@ main{min-height:70vh}
 .eu-impact .eu-impact-conclusion{margin-top:11px;padding-top:10px;border-top:1px solid #d9e3de}
 .eu-impact .eu-impact-conclusion:before{content:none}
 @media(max-width:720px){.eu-compare-cols{grid-template-columns:1fr;gap:12px}.eu-compare-cell{padding-left:12px}.eu-compare-cell-head{font-size:11px}.eu-compare-cell .archive-red-emphasis{font-size:18px}.eu-timeline-date{display:block;margin:0 0 2px}}
+
+.eu-compare-note{font-size:11px;line-height:1.55;color:#667880;margin:10px 0 0;padding:7px 10px;border-left:2px solid #aeb9bd;background:#f3f6f4}
