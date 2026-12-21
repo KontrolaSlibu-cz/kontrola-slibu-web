@@ -961,8 +961,7 @@
             "eu": "Návrh EK počítá s omezením možnosti obcházet strop přes propojené firmy.",
             "cz": "požadavek počítat každou společnost samostatně",
             "negotiation": "Konečný mechanismus posuzování propojených firem zatím nerozhodnut.",
-            "highlight": true,
-            "note": "Tuto konkrétní formulaci vedeme jako sledovaný požadavek, nikoli jako prokázanou oficiální českou pozici: v dosud doložené společné deklaraci států není samostatné posuzování každé společnosti výslovně uvedeno. Pro potvrzení je nutný primární vyjednávací dokument."
+            "highlight": true
           },
           {
             "label": "Rozpočet zemědělství a koheze",
