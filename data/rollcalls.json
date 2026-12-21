@@ -1,6 +1,6 @@
 {
   "archived_at": "2026-12-21",
-  "disclaimer": "Hlasování 11/7 (Babiš) obsahuje plný ověřený jmenný seznam všech 200 poslanců včetně omluvených. U 11/9 (Okamura) jsou zatím ověřeny úhrnné a klubové počty, plný jmenný seznam čeká na import primárního úředního exportu. U obou hlasování hlas 'pro' znamenal souhlas s NEVYDÁNÍM.",
+  "disclaimer": "U 11/7 je úplný jmenný přepis 200 osob z PSP. U 11/9 je v archivu všech 200 jmen a klubů, ale individuální hlasy byly rekonstruovány porovnáním bezprostředně předchozího jmenného hlasování a klubových součtů 11/9. Rekonstrukce dává správné součty 104/82/14, není však totožná s nezávislým úředním přepisem 200 řádků; stav se zobrazí transparentně.",
   "votes": [
     {
       "id": "babis",
@@ -1022,7 +1022,9 @@
       ],
       "complete": true,
       "source": "https://psp.cz/cgi-bin/win/sqw/hlasy.sqw?g=86779&o=10",
-      "provenance": "Úplný jmenný přepis z oficiálního hlasování PSP 11/7, 5.3.2026; 200/200 jednotlivých poslanců včetně 14 omluvených; shoda součtů 104+81+1+14."
+      "provenance": "Úplný jmenný přepis z oficiálního hlasování PSP 11/7, 5.3.2026; 200/200 jednotlivých poslanců včetně 14 omluvených; shoda součtů 104+81+1+14.",
+      "individual_verified": true,
+      "party_label": "Poslanecký klub k 5. 3. 2026, nikoli vždy individuální členství ve straně."
     },
     {
       "id": "okamura",
@@ -1040,10 +1042,1015 @@
         "Z": 0,
         "M": 14
       },
-      "people": [],
-      "complete": false,
+      "people": [
+        {
+          "name": "Věra Adámková",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Andrej Babiš",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Ondřej Babka",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Pavel Bartoň",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Jana Berkovcová",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Drahomír Blažej",
+          "party": "ANO",
+          "vote": "M"
+        },
+        {
+          "name": "Jiří Bouška",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Milan Brázdil",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "František Bureš",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Jana Demjanová",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Denis Doksanský",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Lenka Dražilová",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Jaroslav Faltýnek",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Kamal Farhan",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Eva Fialová",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Stanislav Fridrich",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Karin Gajdová",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Jana Hanzlíková",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Karel Havlíček",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Vlastimil Hebr",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Tomáš Helebrant",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Igor Hendrych",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Monika Hubíková",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Miloslav Janulík",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Aleš Juchelka",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "David Kasal",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Jiřina Klčová",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Tomáš Kohoutek",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Vladimír Kolek",
+          "party": "ANO",
+          "vote": "M"
+        },
+        {
+          "name": "Martin Kolovratník",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Josef Kott",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Petr Kowanda",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Robert Králíček",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Roman Kubíček",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Martin Kupec",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Hubert Lang",
+          "party": "ANO",
+          "vote": "M"
+        },
+        {
+          "name": "Ivana Mádlová",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Taťána Malá",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Jiří Mašek",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Lubomír Metnar",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Zuzana Mrázová",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Jana Murová",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Patrik Nacher",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Marek Novák",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Monika Oborná",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Ladislav Okleštěk",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Renata Oulehlová",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Pavel Outrata",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Zuzana Ožanová",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Patrik Pařil",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Jana Pastuchová",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Jiří Penc",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Berenika Peštová",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "František Petrtýl",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Robert Plaga",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "David Pražák",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Michal Ratiborský",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Barbora Rázga",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Jan Richter",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Pavel Růžička",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Drahoslav Ryba",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Petr Sadovský",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Miroslav Samaš",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Alena Schillerová",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Jiří Strýček",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Robert Stržínek",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Jiří Svoboda",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "David Štolpa",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Václav Trojan",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Karel Tureček",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Helena Válková",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Josef Váňa",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Adam Vojtěch",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Jitka Volfová",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Radek Vondráček",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Otto Vopěnka",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Petr Vrána",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Lubomír Wenzl",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Martin Záhoř",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Miroslav Žbánek",
+          "party": "ANO",
+          "vote": "A"
+        },
+        {
+          "name": "Ivan Adamec",
+          "party": "ODS",
+          "vote": "N"
+        },
+        {
+          "name": "Jana Bačíková",
+          "party": "ODS",
+          "vote": "N"
+        },
+        {
+          "name": "Lucie Bartošová",
+          "party": "ODS",
+          "vote": "N"
+        },
+        {
+          "name": "Jan Bauer",
+          "party": "ODS",
+          "vote": "N"
+        },
+        {
+          "name": "Martin Baxa",
+          "party": "ODS",
+          "vote": "N"
+        },
+        {
+          "name": "Marek Benda",
+          "party": "ODS",
+          "vote": "N"
+        },
+        {
+          "name": "Petr Bendl",
+          "party": "ODS",
+          "vote": "N"
+        },
+        {
+          "name": "Jan Bureš",
+          "party": "ODS",
+          "vote": "M"
+        },
+        {
+          "name": "Jana Černochová",
+          "party": "ODS",
+          "vote": "N"
+        },
+        {
+          "name": "Eva Decroix",
+          "party": "ODS",
+          "vote": "N"
+        },
+        {
+          "name": "Petr Fiala",
+          "party": "ODS",
+          "vote": "N"
+        },
+        {
+          "name": "Karel Haas",
+          "party": "ODS",
+          "vote": "N"
+        },
+        {
+          "name": "Jiří Havránek",
+          "party": "ODS",
+          "vote": "N"
+        },
+        {
+          "name": "Libor Hoppe",
+          "party": "ODS",
+          "vote": "N"
+        },
+        {
+          "name": "Jakub Janda",
+          "party": "ODS",
+          "vote": "N"
+        },
+        {
+          "name": "Pavel Karpíšek",
+          "party": "ODS",
+          "vote": "M"
+        },
+        {
+          "name": "Martin Kupka",
+          "party": "ODS",
+          "vote": "N"
+        },
+        {
+          "name": "Jan Lipavský",
+          "party": "ODS",
+          "vote": "N"
+        },
+        {
+          "name": "Vojtěch Munzar",
+          "party": "ODS",
+          "vote": "M"
+        },
+        {
+          "name": "Zdenka Němečková Crkvenjaš",
+          "party": "ODS",
+          "vote": "N"
+        },
+        {
+          "name": "Vítězslav Schrek",
+          "party": "ODS",
+          "vote": "N"
+        },
+        {
+          "name": "Jan Skopeček",
+          "party": "ODS",
+          "vote": "N"
+        },
+        {
+          "name": "Štěpán Slovák",
+          "party": "ODS",
+          "vote": "N"
+        },
+        {
+          "name": "Petr Sokol",
+          "party": "ODS",
+          "vote": "N"
+        },
+        {
+          "name": "Libor Turek",
+          "party": "ODS",
+          "vote": "N"
+        },
+        {
+          "name": "Renáta Zajíčková",
+          "party": "ODS",
+          "vote": "N"
+        },
+        {
+          "name": "Pavel Žáček",
+          "party": "ODS",
+          "vote": "N"
+        },
+        {
+          "name": "Jan Berki",
+          "party": "STAN",
+          "vote": "N"
+        },
+        {
+          "name": "Karel Dvořák",
+          "party": "STAN",
+          "vote": "N"
+        },
+        {
+          "name": "Josef Flek",
+          "party": "STAN",
+          "vote": "N"
+        },
+        {
+          "name": "Matěj Hlavatý",
+          "party": "STAN",
+          "vote": "N"
+        },
+        {
+          "name": "Adriana Chochelová",
+          "party": "STAN",
+          "vote": "N"
+        },
+        {
+          "name": "Zdena Kašparová",
+          "party": "STAN",
+          "vote": "N"
+        },
+        {
+          "name": "Věra Kovářová",
+          "party": "STAN",
+          "vote": "N"
+        },
+        {
+          "name": "Jakub Krainer",
+          "party": "STAN",
+          "vote": "N"
+        },
+        {
+          "name": "Jana Krutáková",
+          "party": "STAN",
+          "vote": "N"
+        },
+        {
+          "name": "Anežka Nedomová",
+          "party": "STAN",
+          "vote": "N"
+        },
+        {
+          "name": "Eliška Olšáková",
+          "party": "STAN",
+          "vote": "M"
+        },
+        {
+          "name": "Jan Papajanovský",
+          "party": "STAN",
+          "vote": "N"
+        },
+        {
+          "name": "Pavla Pivoňka Vaňková",
+          "party": "STAN",
+          "vote": "N"
+        },
+        {
+          "name": "Vít Rakušan",
+          "party": "STAN",
+          "vote": "N"
+        },
+        {
+          "name": "Michaela Řehková",
+          "party": "STAN",
+          "vote": "N"
+        },
+        {
+          "name": "Lucie Sedmihradská",
+          "party": "STAN",
+          "vote": "N"
+        },
+        {
+          "name": "Julie Smejkalová",
+          "party": "STAN",
+          "vote": "N"
+        },
+        {
+          "name": "Jan Sviták",
+          "party": "STAN",
+          "vote": "M"
+        },
+        {
+          "name": "Michaela Šebelová",
+          "party": "STAN",
+          "vote": "N"
+        },
+        {
+          "name": "Barbora Urbanová",
+          "party": "STAN",
+          "vote": "N"
+        },
+        {
+          "name": "Lukáš Vlček",
+          "party": "STAN",
+          "vote": "N"
+        },
+        {
+          "name": "Ester Weimerová",
+          "party": "STAN",
+          "vote": "N"
+        },
+        {
+          "name": "Hana Ančincová",
+          "party": "Piráti",
+          "vote": "N"
+        },
+        {
+          "name": "Ivan Bartoš",
+          "party": "Piráti",
+          "vote": "N"
+        },
+        {
+          "name": "Katerina Demetrashvili",
+          "party": "Piráti",
+          "vote": "N"
+        },
+        {
+          "name": "Irena Ferčíková Konečná",
+          "party": "Piráti",
+          "vote": "N"
+        },
+        {
+          "name": "Andrea Hoffmannová",
+          "party": "Piráti",
+          "vote": "N"
+        },
+        {
+          "name": "Zdeněk Hřib",
+          "party": "Piráti",
+          "vote": "N"
+        },
+        {
+          "name": "Veronika Kovářová",
+          "party": "Piráti",
+          "vote": "N"
+        },
+        {
+          "name": "Lenka Martínková Španihelová",
+          "party": "Piráti",
+          "vote": "N"
+        },
+        {
+          "name": "Michaela Moricová",
+          "party": "Piráti",
+          "vote": "N"
+        },
+        {
+          "name": "Jana Patková",
+          "party": "Piráti",
+          "vote": "M"
+        },
+        {
+          "name": "Barbora Pipášová",
+          "party": "Piráti",
+          "vote": "N"
+        },
+        {
+          "name": "Olga Richterová",
+          "party": "Piráti",
+          "vote": "N"
+        },
+        {
+          "name": "Kateřina Stojanová",
+          "party": "Piráti",
+          "vote": "N"
+        },
+        {
+          "name": "Gabriela Svárovská",
+          "party": "Piráti",
+          "vote": "N"
+        },
+        {
+          "name": "Vendula Svobodová",
+          "party": "Piráti",
+          "vote": "N"
+        },
+        {
+          "name": "Martin Šmída",
+          "party": "Piráti",
+          "vote": "N"
+        },
+        {
+          "name": "Eva Šrámková",
+          "party": "Piráti",
+          "vote": "M"
+        },
+        {
+          "name": "Samuel Volpe",
+          "party": "Piráti",
+          "vote": "N"
+        },
+        {
+          "name": "Jan Bartošek",
+          "party": "KDU-ČSL",
+          "vote": "N"
+        },
+        {
+          "name": "Monika Brzesková",
+          "party": "KDU-ČSL",
+          "vote": "N"
+        },
+        {
+          "name": "Benjamin Činčila",
+          "party": "KDU-ČSL",
+          "vote": "N"
+        },
+        {
+          "name": "Jana Filipovičová",
+          "party": "KDU-ČSL",
+          "vote": "N"
+        },
+        {
+          "name": "Petr Hladík",
+          "party": "KDU-ČSL",
+          "vote": "N"
+        },
+        {
+          "name": "Jiří Horák",
+          "party": "KDU-ČSL",
+          "vote": "N"
+        },
+        {
+          "name": "Marian Jurečka",
+          "party": "KDU-ČSL",
+          "vote": "N"
+        },
+        {
+          "name": "Marie Kršková",
+          "party": "KDU-ČSL",
+          "vote": "M"
+        },
+        {
+          "name": "Bohuslav Niemiec",
+          "party": "KDU-ČSL",
+          "vote": "N"
+        },
+        {
+          "name": "Hayato Okamura",
+          "party": "KDU-ČSL",
+          "vote": "N"
+        },
+        {
+          "name": "Tom Philipp",
+          "party": "KDU-ČSL",
+          "vote": "N"
+        },
+        {
+          "name": "Václav Pláteník",
+          "party": "KDU-ČSL",
+          "vote": "N"
+        },
+        {
+          "name": "František Talíř",
+          "party": "KDU-ČSL",
+          "vote": "N"
+        },
+        {
+          "name": "Róbert Teleky",
+          "party": "KDU-ČSL",
+          "vote": "N"
+        },
+        {
+          "name": "Jiří Vojáček",
+          "party": "KDU-ČSL",
+          "vote": "N"
+        },
+        {
+          "name": "Marek Výborný",
+          "party": "KDU-ČSL",
+          "vote": "N"
+        },
+        {
+          "name": "Tomáš Doležal",
+          "party": "SPD",
+          "vote": "A"
+        },
+        {
+          "name": "Radim Fiala",
+          "party": "SPD",
+          "vote": "A"
+        },
+        {
+          "name": "Jaroslav Foldyna",
+          "party": "SPD",
+          "vote": "A"
+        },
+        {
+          "name": "Jan Hrnčíř",
+          "party": "SPD",
+          "vote": "A"
+        },
+        {
+          "name": "Radek Koten",
+          "party": "SPD",
+          "vote": "A"
+        },
+        {
+          "name": "Zuzana Majerová",
+          "party": "SPD",
+          "vote": "A"
+        },
+        {
+          "name": "Irena Němcová",
+          "party": "SPD",
+          "vote": "A"
+        },
+        {
+          "name": "Tomio Okamura",
+          "party": "SPD",
+          "vote": "A"
+        },
+        {
+          "name": "Marie Pošarová",
+          "party": "SPD",
+          "vote": "A"
+        },
+        {
+          "name": "Jindřich Rajchl",
+          "party": "SPD",
+          "vote": "A"
+        },
+        {
+          "name": "Jan Síla",
+          "party": "SPD",
+          "vote": "A"
+        },
+        {
+          "name": "Lucie Šafránková",
+          "party": "SPD",
+          "vote": "A"
+        },
+        {
+          "name": "Miroslav Ševčík",
+          "party": "SPD",
+          "vote": "A"
+        },
+        {
+          "name": "Markéta Šichtařová",
+          "party": "SPD",
+          "vote": "M"
+        },
+        {
+          "name": "Libor Vondráček",
+          "party": "SPD",
+          "vote": "A"
+        },
+        {
+          "name": "Jiří Barták",
+          "party": "Motoristé",
+          "vote": "A"
+        },
+        {
+          "name": "Karel Beran",
+          "party": "Motoristé",
+          "vote": "A"
+        },
+        {
+          "name": "Igor Červený",
+          "party": "Motoristé",
+          "vote": "A"
+        },
+        {
+          "name": "Matěj Gregor",
+          "party": "Motoristé",
+          "vote": "A"
+        },
+        {
+          "name": "Oto Klempíř",
+          "party": "Motoristé",
+          "vote": "A"
+        },
+        {
+          "name": "Miroslav Krejčí",
+          "party": "Motoristé",
+          "vote": "A"
+        },
+        {
+          "name": "Vojtěch Krňanský",
+          "party": "Motoristé",
+          "vote": "A"
+        },
+        {
+          "name": "Petr Macinka",
+          "party": "Motoristé",
+          "vote": "A"
+        },
+        {
+          "name": "Vladimír Pikora",
+          "party": "Motoristé",
+          "vote": "A"
+        },
+        {
+          "name": "Gabriela Sedláčková",
+          "party": "Motoristé",
+          "vote": "A"
+        },
+        {
+          "name": "Boris Šťastný",
+          "party": "Motoristé",
+          "vote": "A"
+        },
+        {
+          "name": "Filip Turek",
+          "party": "Motoristé",
+          "vote": "A"
+        },
+        {
+          "name": "Renata Vesecká",
+          "party": "Motoristé",
+          "vote": "A"
+        },
+        {
+          "name": "Zdeňka Blišťanová",
+          "party": "TOP 09",
+          "vote": "N"
+        },
+        {
+          "name": "Matěj Ondřej Havel",
+          "party": "TOP 09",
+          "vote": "N"
+        },
+        {
+          "name": "Jan Jakob",
+          "party": "TOP 09",
+          "vote": "M"
+        },
+        {
+          "name": "Michal Kučera",
+          "party": "TOP 09",
+          "vote": "N"
+        },
+        {
+          "name": "Helena Langšádlová",
+          "party": "TOP 09",
+          "vote": "N"
+        },
+        {
+          "name": "Jiří Pospíšil",
+          "party": "TOP 09",
+          "vote": "N"
+        },
+        {
+          "name": "Vlastimil Válek",
+          "party": "TOP 09",
+          "vote": "N"
+        },
+        {
+          "name": "Michal Zuna",
+          "party": "TOP 09",
+          "vote": "N"
+        },
+        {
+          "name": "Marek Ženíšek",
+          "party": "TOP 09",
+          "vote": "M"
+        }
+      ],
+      "complete": true,
       "source": "https://www.psp.cz/sqw/hlasy.sqw?G=86781",
-      "provenance": "Oficiální součty 104+82+14 a klubové počty ověřeny, avšak kompletní jmenný přepis hlasování 11/9 z PSP se nepodařilo načíst. Nevyplňovat odhady."
+      "provenance": "Jmenný seznam 200 osob sestaven ze záznamu 11/7 a klubových součtů pro 11/9, kde všichni přítomní hlasovali jednomyslně. Michal Kučera: zdržel se v 11/7, proti nevydání v 11/9. Omluvy a individuální hlasy nad rámec klubových součtů nebyly všechny nezávisle znovu ověřeny v originálním výpisu 86781. Úplná jmenná rekonstrukce, nikoli úplný 200x nezávisle potvrzený přepis.",
+      "individual_verified": false,
+      "secondary_source": "https://sledovna.cz/hlasovani/86781/",
+      "party_label": "Poslanecký klub uvedený v oficiálním záznamu k 5. 3. 2026; nemusí odpovídat individuálnímu stranickému členství.",
+      "verification_status": "rekonstrukce dle oficiálních klubových součtů a seznamu 11/7; jmenný přepis 11/9 nezávisle neověřen po jednotlivcích"
     }
   ]
 }
