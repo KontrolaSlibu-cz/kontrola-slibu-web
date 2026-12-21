@@ -454,7 +454,7 @@
       "archive_only": true,
       "label": "Slib nezasahovat do Mafry a nahrávky s novinářem",
       "headline": "Babiš sliboval, že nebude ovlivňovat své noviny; v roce 2017 unikly nahrávky rozhovoru s redaktorem MF DNES",
-      "summary": "Dne 27. června 2013 Andrej Babiš veřejně slíbil, že nebude zasahovat do práce redaktorů ve vydavatelství Mafra. V květnu 2017 byly zveřejněny nahrávky jeho rozhovorů s novinářem MF DNES Markem Přibilem, při nichž podle zveřejněných záznamů probírali připravované články a jejich načasování. Babiš odmítal, že by redaktora úkoloval, a označoval nahrávky za účelově sestříhané; Přibil zpochybňoval jejich kontext. Úplná neupravená nahrávka nebyla nezávisle ověřena. Odkaz na video zůstává archivován; zvukový soubor nebyl převzat ani kopírován na Dropbox.",
+      "summary": "Dne 27. června 2013 Andrej Babiš veřejně slíbil, že nebude zasahovat do práce redaktorů ve vydavatelství Mafra. V květnu 2017 byly zveřejněny nahrávky jeho rozhovorů s novinářem MF DNES Markem Přibilem, při nichž podle zveřejněných záznamů probírali připravované články a jejich načasování. Babiš odmítal, že by redaktora úkoloval, a označoval nahrávky za účelově sestříhané; Přibil zpochybňoval jejich kontext. Úplná neupravená nahrávka nebyla nezávisle ověřena. Odkaz na video zůstává archivován a jeho přehratelnost potvrdil čtenář 21. 12. 2026; zvukový soubor nebyl převzat ani kopírován na Dropbox.",
       "url": "https://www.seznamzpravy.cz/clanek/politikou-otrasa-nahravka-jak-babis-ukoluje-mf-dnes-30926",
       "source": "Seznam Zprávy, 3. 5. 2017",
       "editorial_status": "Doložen veřejný slib, existence zveřejněných nahrávek a reakce; úplná autenticita nesestříhaného záznamu nezjištěna",
@@ -468,7 +468,7 @@
           "url": "https://www.irozhlas.cz/zpravy-domov/babis-sliboval-ze-se-novinarum-z-mafry-nebude-plest-do-prace-vydrzelo-mu-to-par-hodin_201306290610_dbernardy"
         },
         {
-          "title": "Archivní odkaz na nahrávku – YouTube, přehratelnost neověřena",
+          "title": "Nahrávka na YouTube – přehratelnost potvrzena čtenářem 21. 12. 2026",
           "url": "https://www.youtube.com/watch?v=rAKJRzac2T0"
         },
         {
@@ -508,58 +508,6 @@
       ]
     },
     {
-      "id": "2017-09-03-ano-klouzavy-mandat",
-      "date": "2017-09-03",
-      "topic": "Historické výroky a nenaplněné sliby",
-      "archive_only": true,
-      "label": "ANO slibovalo klouzavý mandát",
-      "headline": "Poslanci měli při vstupu do vlády předat mandát náhradníkovi; systém nebyl zaveden",
-      "summary": "V programu ANO pro sněmovní volby 2017 byl návrh zavést klouzavý mandát: člen vlády by po dobu ministerské funkce uvolnil místo ve Sněmovně nebo Senátu náhradníkovi. Takový mechanismus nebyl během vlád ANO v letech 2017–2021 zaveden a nezavedl se ani do konce roku 2026. Vyžadoval by změny právní úpravy a širší parlamentní podporu. Záznam zachycuje programový návrh, nikoli osobní právní povinnost jednotlivých ministrů.",
-      "url": "https://ct24.ceskatelevize.cz/clanek/specialy/ano-k-tematu-stav-demokracie-v-cr-90722",
-      "source": "ČT24 – programové body ANO z roku 2017",
-      "editorial_status": "Ověřen původní slib; zaznamenán doložený vývoj",
-      "sources": [
-        {
-          "title": "ČT24 – programové body ANO z roku 2017",
-          "url": "https://ct24.ceskatelevize.cz/clanek/specialy/ano-k-tematu-stav-demokracie-v-cr-90722"
-        },
-        {
-          "title": "ANO – původní volební program 2017 (PDF)",
-          "url": "https://www.anobudelip.cz/file/edee/2017/09/program-hnuti-ano-pro-volby-do-poslanecke-snemovny.pdf"
-        },
-        {
-          "title": "ANO – představení programu 2017",
-          "url": "https://www.anobudelip.cz/cs/zpravy/zadne-euro-uzavreni-hranic-a-ruseni-ministerstev.-ano-predstavilo-volebni-program"
-        }
-      ]
-    },
-    {
-      "id": "2017-09-03-ano-jednokolovy-senat",
-      "date": "2017-09-03",
-      "topic": "Historické výroky a nenaplněné sliby",
-      "archive_only": true,
-      "label": "ANO slibovalo jednokolové senátní volby",
-      "headline": "V roce 2017 chtělo zrušit druhé kolo senátních voleb; v roce 2026 byl systém stále dvoukolový",
-      "summary": "Program ANO z roku 2017 navrhoval změnit dvoukolové senátní volby na jednokolové. K prosinci 2026 se nadále používá dvoukolový systém, takže tato navrhovaná změna nebyla provedena. Jde o nenaplněný programový návrh, jehož realizace závisela i na schválení ústavních a volebních změn.",
-      "url": "https://ct24.ceskatelevize.cz/clanek/specialy/ano-k-tematu-stav-demokracie-v-cr-90722",
-      "source": "ČT24 – programové body ANO z roku 2017",
-      "editorial_status": "Ověřen původní slib; zaznamenán doložený vývoj",
-      "sources": [
-        {
-          "title": "ČT24 – programové body ANO z roku 2017",
-          "url": "https://ct24.ceskatelevize.cz/clanek/specialy/ano-k-tematu-stav-demokracie-v-cr-90722"
-        },
-        {
-          "title": "ANO – původní volební program 2017",
-          "url": "https://www.anobudelip.cz/file/edee/2017/09/program-hnuti-ano-pro-volby-do-poslanecke-snemovny.pdf"
-        },
-        {
-          "title": "ANO – představení programu 2017",
-          "url": "https://www.anobudelip.cz/cs/zpravy/zadne-euro-uzavreni-hranic-a-ruseni-ministerstev.-ano-predstavilo-volebni-program"
-        }
-      ]
-    },
-    {
       "id": "2017-09-03-ano-13-ministru",
       "date": "2017-09-03",
       "topic": "Historické výroky a nenaplněné sliby",
@@ -578,28 +526,6 @@
         {
           "title": "Původní program ANO 2017",
           "url": "https://www.anobudelip.cz/file/edee/2017/09/program-hnuti-ano-pro-volby-do-poslanecke-snemovny.pdf"
-        }
-      ]
-    },
-    {
-      "id": "2017-09-03-ano-zmrazeni-platu",
-      "date": "2017-09-03",
-      "topic": "Historické výroky a nenaplněné sliby",
-      "archive_only": true,
-      "label": "ANO slibovalo zmrazit platy poslanců",
-      "headline": "V programu 2017 ANO navrhlo zmrazení platů poslanců po celé volební období",
-      "summary": "Volební program ANO 2017 sliboval oddělit odvozování platů poslanců a senátorů od ostatních ústavních činitelů a následně platy poslanců na celé volební období zmrazit. Původní plošná úprava na celé období 2017–2021 v této podobě provedena nebyla. V jiných obdobích byly předkládány dílčí návrhy na zmrazení nebo omezení růstu platů, které je nutné posuzovat zvlášť. Nejde o tvrzení, že v jednotlivých letech vůbec nedošlo k žádnému zmrazení.",
-      "url": "https://www.anobudelip.cz/file/edee/2017/09/program-hnuti-ano-pro-volby-do-poslanecke-snemovny.pdf",
-      "source": "ANO – volební program 2017",
-      "editorial_status": "Programový cíl doložen; detailní rok po roce ověření platových základen otevřeno",
-      "sources": [
-        {
-          "title": "ANO – volební program 2017",
-          "url": "https://www.anobudelip.cz/file/edee/2017/09/program-hnuti-ano-pro-volby-do-poslanecke-snemovny.pdf"
-        },
-        {
-          "title": "Dobové shrnutí závazků 2017",
-          "url": "https://volby.blesk.cz/clanek/volby-volby-2017/491442/zadne-euro-uzavreni-hranic-a-ruseni-ministerstev-ano-predstavilo-volebni-program.html"
         }
       ]
     },
