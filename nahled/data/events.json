@@ -915,6 +915,162 @@
           "url": "https://www.ceskenoviny.cz/zpravy/2717040"
         }
       ]
+    },
+    {
+      "id": "2026-12-13-eu-rozpocet-zemedelstvi-babis-sebestyan",
+      "date": "2026-12-13",
+      "archive_only": true,
+      "topic": "Střet zájmů a Agrofert / evropské zemědělské dotace",
+      "label": "EU 2028–2034: Babiš, Šebestyán a zastropování dotací",
+      "headline": "EK navrhla povinný strop 100 000 € ročně na farmu. Česko spoluprosazuje dobrovolné zastropování; evropský kompromis připouští 300 000 €.",
+      "summary": "V návrhu zemědělské politiky EU pro roky 2028–2034 Evropská komise od 16. července 2025 počítala s povinným postupným krácením vymezených přímých plateb nad 20 000 € a maximem 100 000 € ročně na farmu. Český ministr zemědělství Martin Šebestyán (za SPD) označil pravidla za příliš přísná a společně s ministry dalších šesti států 6. října 2026 prosazoval dobrovolné krácení i zastropování a odlišné zacházení podle velikosti a struktury zemědělství. V říjnu až listopadu se v evropských vyjednávacích materiálech objevil návrh vyššího limitu 300 000 € a možnost dobrovolného uplatnění; nejde o schválené právo ani o prokázaný samostatný návrh Babiše. Premiér Andrej Babiš 27. srpna a 26. listopadu 2026 odmítal navržené škrty pro ČR v zemědělských a kohezních fondech. Rozhodující bude i to, zda se pro limit sčítají dotace společností ve stejném koncernu. Podle Novinek téměř 80 firem Agrofertu čerpá zemědělské dotace a holding v ČR hospodaří na zhruba 133 000 ha; historický roční průměr evropských nárokových podpor pro firmy Agrofertu činil v období 2018–2021 přes 800 mil. Kč. Tyto částky však nejsou výpočtem budoucí výhody. Babiš se v roce 2026 na 18 domácích vládních hlasováních o možném střetu zájmů zdržel nebo nebyl přítomen, ale jako premiér jedná o evropském rozpočtu. Je třeba odlišit legitimní obhajobu českého zemědělství, možný hospodářský dopad na Agrofert a dosud neprokázaný konkrétní záměr zvýhodnit holding.",
+      "source": "Evropská komise; Rada EU; společné stanovisko sedmi ministrů; Úřad vlády; Novinky 13. 12. 2026",
+      "url": "https://www.novinky.cz/clanek/ekonomika-doma-babis-o-dotacich-nehlasuje-v-bruselu-o-nich-vyjednava-40613422",
+      "editorial_status": "Ověřeno k 21. 12. 2026; vyjednávací návrhy, nikoli schválené normy; přímý dopad pro Agrofert zatím nevyčíslen",
+      "eu_budget_comparison": {
+        "title": "Kdo navrhuje co – jasné srovnání",
+        "columns": [
+          "Původní návrh Evropské komise (2025)",
+          "Požadavek ČR a dalších států (2026)",
+          "Evropská vyjednávací varianta (říjen–listopad 2026)"
+        ],
+        "rows": [
+          {
+            "label": "Horní limit vymezené přímé podpory DABIS",
+            "eu": "100 000 € / farma / rok",
+            "cz": "ČR spoluprosazuje možnost mírnějšího či dobrovolného stropu; neprokázáno, že sama navrhla 300 000 €.",
+            "negotiation": "300 000 € / ročně – kompromisní návrh, dosud neschváleno.",
+            "highlight": true
+          },
+          {
+            "label": "Musí být strop povinný?",
+            "eu": "ANO – jednotné povinné zastropování",
+            "cz": "NE podle společného požadavku sedmi zemí, včetně ČR; uplatnění má být dobrovolné.",
+            "negotiation": "Dobrovolnost v hranatých závorkách – zatím otevřené.",
+            "highlight": true
+          },
+          {
+            "label": "Postupné krácení podpory",
+            "eu": "Povinně od 20 000 € ročně (degresivita)",
+            "cz": "Dobrovolné, s možností úprav podle národní struktury zemědělství a zohlednění nákladů na práci.",
+            "negotiation": "Vyjednávání pokračuje, parametry nejsou finální.",
+            "highlight": false
+          },
+          {
+            "label": "Propojené podniky v holdingu",
+            "eu": "Návrh EK počítá s omezením možnosti obcházet strop přes propojené firmy.",
+            "cz": "Nelze doložit, že Babiš osobně předložil požadavek počítat každou společnost samostatně.",
+            "negotiation": "Konečný mechanismus posuzování propojených firem zatím nerozhodnut.",
+            "highlight": true
+          },
+          {
+            "label": "Rozpočet zemědělství a koheze",
+            "eu": "Přestavba financování; vyhrazeno nejméně cca 300 mld. € pro podporu příjmů a krizová opatření v celé EU.",
+            "cz": "Babiš odmítá snížení prostředků pro ČR a požaduje zachovat význam tradičních politik.",
+            "negotiation": "Celková alokace i pravidla se dál vyjednávají.",
+            "highlight": false
+          }
+        ]
+      },
+      "timeline": {
+        "title": "Časová osa jednání",
+        "items": [
+          [
+            "16. 7. 2025",
+            "Evropská komise předložila legislativní návrhy nové zemědělské politiky EU 2028–2034 včetně pravidel DABIS."
+          ],
+          [
+            "10. 11. 2025",
+            "Komise vysvětlila navržený povinný strop 100 000 € ročně a postupné krácení podpory velkých farem."
+          ],
+          [
+            "Duben 2026",
+            "Ministr Šebestyán označil původní pravidla zastropování za příliš přísná; česká vláda požaduje změny návrhu."
+          ],
+          [
+            "17. 8. 2026",
+            "Při českém vládním rozhodování o podmínkách přímých plateb se Babiš kvůli možnému střetu zájmů neúčastnil hlasování."
+          ],
+          [
+            "27. 8. 2026",
+            "Babiš při jednání s předsedou Evropské rady Antóniem Costou odmítl škrty v kohezních a zemědělských fondech."
+          ],
+          [
+            "10. 9. 2026",
+            "Babiš jednal s premiéry V4 a Irska o návrhu budoucího víceletého rozpočtu EU."
+          ],
+          [
+            "6. 10. 2026",
+            "Ministři sedmi států včetně ČR přijali společné požadavky: dobrovolné krácení a zastropování, větší flexibilita a zachování podpory produkčního zemědělství."
+          ],
+          [
+            "26. 10. 2026",
+            "Rada EU přijala částečnou vyjednávací pozici k SZP; konečná výše stropu zůstala otevřena v horizontálním vyjednávání o rozpočtu."
+          ],
+          [
+            "Říjen–listopad 2026",
+            "Ve vyjednávacích podkladech se objevila kompromisní varianta stropu 300 000 € a možné dobrovolnosti. Není schválena."
+          ],
+          [
+            "26. 11. 2026",
+            "Babiš na mimořádném summitu Evropské rady znovu označil návrh rozpočtu EU za nepřijatelný pro ČR."
+          ],
+          [
+            "13. 12. 2026",
+            "Novinky doložily 18 případů Babišovy neúčasti či zdrženlivosti při vládních hlasováních kvůli možnému střetu zájmů a upozornily na jeho paralelní jednání o evropském rozpočtu."
+          ]
+        ]
+      },
+      "impact": {
+        "title": "Proč na změnách záleží Agrofertu",
+        "facts": [
+          "Téměř 80 společností Agrofertu podle vyjádření holdingu čerpá zemědělské dotace.",
+          "V ČR Agrofert podle Novinek obhospodařuje přibližně 133 000 hektarů.",
+          "V letech 2018–2021 činil podle výpočtu Novinek roční průměr evropských nárokových podpor firem Agrofertu více než 800 milionů Kč.",
+          "Strop 100 000 či 300 000 € se týká vymezené oblasti přímé příjmové podpory (DABIS), nikoli všech typů podpor; 800 mil. Kč nelze bez položkových dat mechanicky přepočítat na budoucí ztrátu.",
+          "Pokud by se limity počítaly za každou firmu zvlášť, jejich dopad by se odlišoval od souhrnného zastropování propojeného holdingu; právní znění ale není konečné.",
+          "Oponenti včetně Transparency International namítají možný střet zájmů při premiérově vlivu na dotace; Babiš tvrdí, že Agrofert již nevlastní a prospěch z něj nemá."
+        ],
+        "outcome": "Dosud není prokázána přímá individuální finanční výhoda ani osobní autorství navýšení limitu ze strany Andreje Babiše. O výsledku pravidel rozhodne následná evropská legislativa a konkrétní aplikace na příjemce."
+      },
+      "sources": [
+        {
+          "title": "Evropská komise – DABIS a původní limit 100 000 €",
+          "url": "https://agriculture.ec.europa.eu/media/news/cap-2028-2034-proposal-explained-fairer-better-targeted-income-support-farmers-2025-11-10_en"
+        },
+        {
+          "title": "Evropská komise – návrh 2028–2034",
+          "url": "https://agriculture.ec.europa.eu/common-agricultural-policy/cap-post-2027-next-eu-budget_en"
+        },
+        {
+          "title": "Společné stanovisko sedmi států včetně ČR – 6. října 2026",
+          "url": "https://agenceurope.eu/en/bulletin/article/13956/11/seven-central-and-eastern-european-countries-call-for-better-funded-cap-in-2028-2034-budget"
+        },
+        {
+          "title": "Rada EU – vyjednávací pozice z 26. 10. 2026, strop otevřen",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/10/26/mff-2028-2034-council-secures-negotiating-position-for-a-strong-and-future-oriented-common-agricultural-policy/"
+        },
+        {
+          "title": "Říjnová vyjednávací varianta 300 000 € – iDNES",
+          "url": "https://www.idnes.cz/ekonomika/domaci/zemedelstvi-szp-dotace.A261021_162745_ekonomika_drh"
+        },
+        {
+          "title": "Úřad vlády – Babišovo jednání s Costou 27. 8. 2026",
+          "url": "https://vlada.gov.cz/cz/media-centrum/aktualne/premier-andrej-babis-jednal-s-predsedou-evropske-rady-antoniem-costou-o-pristim-unijnim-rozpoctu-228515/"
+        },
+        {
+          "title": "Úřad vlády – evropský summit 26. 11. 2026",
+          "url": "https://vlada.gov.cz/cz/media-centrum/aktualne/premier-andrej-babis-se-v-bruselu-zucastnil-jednani-evropske-rady-o-pristim-evropskem-rozpoctu-230341/"
+        },
+        {
+          "title": "Novinky 13. 12. 2026 – Babiš v ČR o dotacích nehlasuje, v Bruselu vyjednává",
+          "url": "https://www.novinky.cz/clanek/ekonomika-doma-babis-o-dotacich-nehlasuje-v-bruselu-o-nich-vyjednava-40613422"
+        },
+        {
+          "title": "Novinky – Šebestyán a odpor k přísnému zastropování",
+          "url": "https://www.novinky.cz/clanek/ekonomika-brusel-chce-velkym-farmam-seskrtat-dotace-cesko-se-ostre-brani-40605618"
+        }
+      ]
     }
   ]
 }
