@@ -118,3 +118,12 @@ main{min-height:70vh}
 .article-list .archive-row{padding:16px 2px}
 .article-list .event-note{margin-top:5px}
 @media(max-width:680px){.hero.hero-simple{padding:28px 0 20px}.event-row,.archive-row{grid-template-columns:1fr;gap:4px;padding:17px 0}.event-date{padding:0}.event-title{font-size:16px}.event-source{gap:8px}.simple-feed .section-title h2{font-size:21px}}
+
+/* Lithium 2017: jeden souvislý archivní text, bez samostatné ohraničené karty */
+.lithium-highlight{color:#b42318!important;font-weight:800!important}
+.lithium-continuation{margin:8px 0 15px;padding:0;border:0;background:transparent;box-shadow:none}
+.lithium-continuation h4{font-size:15px;line-height:1.5;margin:12px 0 8px;color:#163844;font-weight:750}
+.lithium-comparison-item{margin:0 0 9px;color:#4f666e;font-size:13px;line-height:1.6;max-width:820px}
+.lithium-comparison-item strong{color:#163844}
+.lithium-references{font-size:12px;line-height:1.6;margin:11px 0 0}
+.lithium-references a{color:#096c71;text-decoration:underline;text-underline-offset:2px}
