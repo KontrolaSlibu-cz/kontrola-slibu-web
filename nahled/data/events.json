@@ -644,7 +644,7 @@
       "topic": "Historické výroky a rozpočtové sliby",
       "label": "Motoristé: vyrovnaný rozpočet do čtyř let vs. schodky 2026–2027",
       "headline": "Motoristé v roce 2025 slíbili do čtyř let vyrovnaný až přebytkový rozpočet; vláda schválila schodek 310 miliard na rok 2026 a 386 miliard na rok 2027",
-      "summary": "Volební program Motoristů sobě před volbami 2025 uváděl cíl dosáhnout „do čtyř let vyrovnaného až přebytkového rozpočtu“. Strana se v prosinci 2025 stala členem vládní koalice ANO, SPD a Motoristů. Schválený rozpočet na rok 2026 počítá se schodkem 310 miliard Kč a rozpočet na rok 2027 se schodkem 386 miliard Kč, tedy o 76 miliard vyšším. Jde o schválené plánované schodky státního rozpočtu, nikoli o skutečný výsledek hospodaření roku 2026 nebo 2027. Slib má čtyřletou lhůtu, a proto ho nelze k prosinci 2026 označit za definitivně nesplněný; dosavadní rozpočty však vykazují opačný směr než deklarovaný cíl. Je třeba odlišit schodek státního rozpočtu od deficitu celých veřejných financí v procentech HDP. Vláda navýšení zdůvodňuje investicemi a jinými potřebnými výdaji, kritici upozorňují na rizika pro rozpočtovou odpovědnost. Záznam datován podpisem rozpočtu 2027, nikoli dnem vzniku slibu.",
+      "summary": "Motoristé sobě ve volebním programu 2025 slíbili do čtyř let vyrovnaný až přebytkový státní rozpočet. Zveřejnili i konkrétní harmonogram schodků: rok 2026 −225 miliard Kč, rok 2027 −165 miliard Kč, rok 2028 −85 miliard Kč a rok 2029 přibližně 0 až −5 miliard Kč. Schválený státní rozpočet 2026 však plánuje deficit 310 miliard Kč (o 85 miliard vyšší proti programu) a rozpočet 2027 deficit 386 miliard Kč (o 221 miliard vyšší). Motoristé požadovali nižší návrh schodku 2027 a tvrdili, že některé úspory vyžadují nejprve legislativní změny. Jde o předvolební scénář proti schváleným rozpočtům, nikoli o uskutečněné výsledky hospodaření. Čtyřletý cíl zatím nelze k prosinci 2026 konečně vyhodnotit.",
       "source": "Motoristé sobě – volební program 2025; MF ČR – schválené rozpočty 2026 a 2027; Pražský hrad",
       "url": "https://motoristesobe.cz/wp-content/uploads/Volebni_program-2025_MOTORISTE-SOBE.pdf",
       "editorial_status": "Ověřeno: časově vymezený slib a schválené schodky; plnění čtyřletého cíle dosud nelze konečně vyhodnotit",
@@ -653,28 +653,28 @@
         "title": "Porovnání programu 2025 a rozpočtů",
         "items": [
           [
-            "Předvolební slib Motoristů (2025)",
-            "Vyrovnaný až přebytkový rozpočet do čtyř let",
-            "Termín podle programu přibližně 2029",
-            "Slib je časově vymezený. K prosinci 2026 není jeho závěrečné splnění ani nesplnění možné potvrdit."
+            "2026",
+            "Předvolební plán −225 mld. Kč",
+            "Schválený schodek −310 mld. Kč",
+            "Rozpočtový schodek o 85 mld. Kč vyšší než předvolební harmonogram Motoristů."
           ],
           [
-            "Státní rozpočet 2026",
-            "Schválený schodek 310 mld. Kč",
-            "Nejde o konečný účetní výsledek roku",
-            "Státní rozpočet není totéž co saldo sektoru veřejných institucí."
+            "2027",
+            "Předvolební plán −165 mld. Kč",
+            "Schválený schodek −386 mld. Kč",
+            "Rozpočtový schodek o 221 mld. Kč vyšší než předvolební harmonogram."
           ],
           [
-            "Státní rozpočet 2027",
-            "Schválený schodek 386 mld. Kč",
-            "O 76 mld. Kč více než plán 2026",
-            "Jde o plán pro rok 2027, skutečné hospodaření ještě neproběhlo."
+            "2028",
+            "Předvolební plán −85 mld. Kč",
+            "Rozpočet zatím neschválen",
+            "Cíl je budoucí a jeho plnění nelze nyní uzavřít."
           ],
           [
-            "Cesta k cíli",
-            "Zbývá několik let do konce čtyřletého horizontu",
-            "Vyžaduje doložitelnou trajektorii konsolidace",
-            "Zhoršení plánovaných schodků 2026–2027 samo o sobě neprokazuje, že čtyřletého cíle nelze dosáhnout."
+            "2029",
+            "Předvolební plán 0 až −5 mld. Kč",
+            "Rozpočet zatím neschválen",
+            "Čtyřletý příslib může být vyhodnocen až podle pozdějších rozhodnutí a skutečných výsledků."
           ]
         ],
         "sources": [
@@ -693,6 +693,14 @@
           {
             "title": "Oficiální podpis rozpočtu 2027 – Hrad",
             "url": "https://www.hrad.cz/cs/pro-media/tiskove-zpravy/aktualni-tiskove-zpravy/prezident-republiky-podepsal-zakon-o-statnim-rozpoctu-19758"
+          },
+          {
+            "title": "Motoristé: program 2025 – harmonogram schodků 2026–2029",
+            "url": "https://motoristesobe.cz/program2025"
+          },
+          {
+            "title": "Seznam Zprávy: Motoristé požadovali snížit návrh schodku na rok 2027",
+            "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-babis-resi-rozpocet-s-nespokojenymi-motoristy-mame-zastavit-dalnice-usadil-je-314555"
           }
         ]
       }
