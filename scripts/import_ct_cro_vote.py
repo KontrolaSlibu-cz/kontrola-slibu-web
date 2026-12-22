@@ -10,6 +10,7 @@ import zipfile
 import urllib.request
 from datetime import datetime
 from collections import Counter
+from pathlib import Path
 
 ID = "88876"
 DATE = datetime(2026, 10, 24)
@@ -69,6 +70,7 @@ def main():
         if start and DATE<start:continue
         if end and DATE>end:continue
         groups.setdefault(v[0],[]).append(org[3] or org[4])
+    supplements=json.loads(Path("data/psp_clubs_2026-10-24.json").read_text(encoding="utf-8"))["entries"]
     label={
        "A":"A", "B":"N","N":"N", "C":"Z","K":"Z","F":"0","@":"P", "M":"M",
        "W":"W"
@@ -82,9 +84,14 @@ def main():
         person=people_map[pid]
         first,last=person[3].strip(),person[2].strip()
         club=sorted(set(groups.get(pid,[])))
+        method="dated_PSP_membership"
         if len(club)!=1:
-            raise ValueError(f"No unique club for {first} {last} ({pid}) groups={club}")
-        out.append({"name":first+" "+last,"vote":label.get(code, "?"),"party":club[0],"psp_person_id":int(pid)})
+            extra=supplements.get(pid)
+            if not extra or extra["name"]!=first+" "+last:
+                raise ValueError(f"No unique dated club for {first} {last} ({pid}) groups={club} or fallback")
+            club=[extra["party"]]
+            method=extra["method"]
+        out.append({"name":first+" "+last,"vote":label.get(code, "?"),"party":club[0],"psp_person_id":int(pid),"club_method":method})
     out.sort(key=lambda x:(x["party"],x["name"]))
     counts=Counter(x["vote"] for x in out)
     print("VALIDATION counts",dict(counts),"names",len({x["name"] for x in out}),flush=True)
