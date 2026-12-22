@@ -1,6 +1,6 @@
 {
-  "archived_at": "2026-12-21",
-  "disclaimer": "U 11/7 je úplný jmenný přepis 200 osob z PSP. U 11/9 je v archivu všech 200 jmen a klubů, ale individuální hlasy byly rekonstruovány porovnáním bezprostředně předchozího jmenného hlasování a klubových součtů 11/9. Rekonstrukce dává správné součty 104/82/14, není však totožná s nezávislým úředním přepisem 200 řádků; stav se zobrazí transparentně.",
+  "archived_at": "2026-12-22",
+  "disclaimer": "U 11/7 je úplný jmenný přepis 200 osob z PSP. U 11/9 je v archivu všech 200 jmen a klubů, ale individuální hlasy byly rekonstruovány porovnáním bezprostředně předchozího jmenného hlasování a klubových součtů 11/9. Rekonstrukce dává správné součty 104/82/14, není však totožná s nezávislým úředním přepisem 200 řádků; stav se zobrazí transparentně. Nové hlasování 34/287 o návrhu na zamítnutí změny financování ČT a ČRo v 1. čtení má přesný úřední přepis všech 200 hlasů a jmennou klubovou příslušnost; pro znamená PRO zamítnutí.",
   "votes": [
     {
       "id": "babis",
@@ -2051,6 +2051,1434 @@
       "secondary_source": "https://sledovna.cz/hlasovani/86781/",
       "party_label": "Poslanecký klub uvedený v oficiálním záznamu k 5. 3. 2026; nemusí odpovídat individuálnímu stranickému členství.",
       "verification_status": "rekonstrukce dle oficiálních klubových součtů a seznamu 11/7; jmenný přepis 11/9 nezávisle neověřen po jednotlivcích"
+    },
+    {
+      "id": "ct-cro-first-reading-2026-10-24",
+      "vote_kind": "rejection_first_reading",
+      "name": "ČT a ČRo – zamítnutí v 1. čtení",
+      "subject": "Sněmovní tisk 231: návrh zamítnout v prvním čtení vládní změnu financování České televize a Českého rozhlasu. Hlas „pro“ znamenal pro zamítnutí návrhu; hlas „proti“ znamenal odmítnutí zamítnutí a umožnění pokračování v legislativním procesu. Zamítnutí nebylo přijato, zákon sám tím nebyl schválen.",
+      "date": "24. 10. 2026",
+      "time": "04:39",
+      "meeting": 34,
+      "number": 287,
+      "psp_id": 88876,
+      "totals": {
+        "0": 0,
+        "A": 81,
+        "N": 96,
+        "Z": 0,
+        "M": 0,
+        "P": 23
+      },
+      "people": [
+        {
+          "name": "Adam Vojtěch",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6491,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Alena Schillerová",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6545,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Aleš Juchelka",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6463,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Andrej Babiš",
+          "party": "ANO",
+          "vote": "P",
+          "psp_person_id": 6150,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Berenika Peštová",
+          "party": "ANO",
+          "vote": "P",
+          "psp_person_id": 6780,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "David Kasal",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6209,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "David Štolpa",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6484,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Drahoslav Ryba",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6782,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Eva Fialová",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6457,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "František Petrtýl",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6409,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Helena Válková",
+          "party": "ANO",
+          "vote": "P",
+          "psp_person_id": 6168,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Hubert Lang",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6738,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Igor Hendrych",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6758,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Ivana Mádlová",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6732,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Jan Richter",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6500,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Jana Berkovcová",
+          "party": "ANO",
+          "vote": "P",
+          "psp_person_id": 6723,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Jana Hanzlíková",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6753,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Jana Pastuchová",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6225,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Jaroslav Faltýnek",
+          "party": "ANO",
+          "vote": "P",
+          "psp_person_id": 6190,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Jiří Mašek",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6534,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Jiří Strýček",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6515,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Josef Váňa",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6946,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Kamal Farhan",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6447,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Karel Havlíček",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6621,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Ladislav Okleštěk",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6172,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Lenka Dražilová",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6431,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Lubomír Metnar",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6544,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Lubomír Wenzl",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6730,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Marek Novák",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6533,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Martin Kolovratník",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6211,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Michal Ratiborský",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6523,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Milan Brázdil",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6185,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Miloslav Janulík",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6201,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Miroslav Samaš",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6688,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Monika Oborná",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6475,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Ondřej Babka",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6623,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Patrik Nacher",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6487,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Pavel Růžička",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6520,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Petr Sadovský",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6518,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Petr Vrána",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6490,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Radek Vondráček",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6165,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Renata Oulehlová",
+          "party": "ANO",
+          "vote": "P",
+          "psp_person_id": 6770,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Robert Králíček",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6509,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Robert Stržínek",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6743,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Roman Kubíček",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6215,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Stanislav Fridrich",
+          "party": "ANO",
+          "vote": "P",
+          "psp_person_id": 6451,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Taťána Malá",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6468,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Tomáš Helebrant",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6756,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Tomáš Kohoutek",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6506,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Věra Adámková",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6254,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Zuzana Ožanová",
+          "party": "ANO",
+          "vote": "N",
+          "psp_person_id": 6474,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Barbora Rázga",
+          "party": "ANO 2011",
+          "vote": "N",
+          "psp_person_id": 7038,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "David Pražák",
+          "party": "ANO 2011",
+          "vote": "P",
+          "psp_person_id": 6527,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Denis Doksanský",
+          "party": "ANO 2011",
+          "vote": "N",
+          "psp_person_id": 7000,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Drahomír Blažej",
+          "party": "ANO 2011",
+          "vote": "N",
+          "psp_person_id": 6991,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "František Bureš",
+          "party": "ANO 2011",
+          "vote": "N",
+          "psp_person_id": 6995,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Jana Demjanová",
+          "party": "ANO 2011",
+          "vote": "N",
+          "psp_person_id": 7068,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Jana Murová",
+          "party": "ANO 2011",
+          "vote": "N",
+          "psp_person_id": 7025,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Jitka Volfová",
+          "party": "ANO 2011",
+          "vote": "N",
+          "psp_person_id": 7056,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Jiřina Klčová",
+          "party": "ANO 2011",
+          "vote": "N",
+          "psp_person_id": 7009,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Jiří Bouška",
+          "party": "ANO 2011",
+          "vote": "N",
+          "psp_person_id": 6993,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Jiří Kotlík",
+          "party": "ANO 2011",
+          "vote": "N",
+          "psp_person_id": 7108,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Jiří Penc",
+          "party": "ANO 2011",
+          "vote": "N",
+          "psp_person_id": 7067,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Jiří Svoboda",
+          "party": "ANO 2011",
+          "vote": "P",
+          "psp_person_id": 7033,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Karel Tureček",
+          "party": "ANO 2011",
+          "vote": "P",
+          "psp_person_id": 6240,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Karin Gajdová",
+          "party": "ANO 2011",
+          "vote": "N",
+          "psp_person_id": 7005,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Martin Kupec",
+          "party": "ANO 2011",
+          "vote": "N",
+          "psp_person_id": 7021,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Martin Záhoř",
+          "party": "ANO 2011",
+          "vote": "N",
+          "psp_person_id": 7062,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Miroslav Žbánek",
+          "party": "ANO 2011",
+          "vote": "N",
+          "psp_person_id": 7064,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Monika Hubíková",
+          "party": "ANO 2011",
+          "vote": "N",
+          "psp_person_id": 7007,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Otto Vopěnka",
+          "party": "ANO 2011",
+          "vote": "N",
+          "psp_person_id": 7060,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Patrik Pařil",
+          "party": "ANO 2011",
+          "vote": "N",
+          "psp_person_id": 7031,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Pavel Bartoň",
+          "party": "ANO 2011",
+          "vote": "N",
+          "psp_person_id": 6988,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Pavel Outrata",
+          "party": "ANO 2011",
+          "vote": "N",
+          "psp_person_id": 7029,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Petr Kowanda",
+          "party": "ANO 2011",
+          "vote": "N",
+          "psp_person_id": 7014,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Robert Plaga",
+          "party": "ANO 2011",
+          "vote": "P",
+          "psp_person_id": 6549,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Vladimír Kolek",
+          "party": "ANO 2011",
+          "vote": "N",
+          "psp_person_id": 7012,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Vlastimil Hebr",
+          "party": "ANO 2011",
+          "vote": "N",
+          "psp_person_id": 7066,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Václav Trojan",
+          "party": "ANO 2011",
+          "vote": "N",
+          "psp_person_id": 7053,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Zuzana Mrázová",
+          "party": "ANO 2011",
+          "vote": "N",
+          "psp_person_id": 7040,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Benjamin Činčila",
+          "party": "KDU-ČSL",
+          "vote": "A",
+          "psp_person_id": 6998,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Bohuslav Niemiec",
+          "party": "KDU-ČSL",
+          "vote": "A",
+          "psp_person_id": 7028,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "František Talíř",
+          "party": "KDU-ČSL",
+          "vote": "A",
+          "psp_person_id": 7052,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Hayato Okamura",
+          "party": "KDU-ČSL",
+          "vote": "P",
+          "psp_person_id": 6769,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Jan Bartošek",
+          "party": "KDU-ČSL",
+          "vote": "A",
+          "psp_person_id": 6178,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Jana Filipovičová",
+          "party": "KDU-ČSL",
+          "vote": "P",
+          "psp_person_id": 7004,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Jiří Horák",
+          "party": "KDU-ČSL",
+          "vote": "A",
+          "psp_person_id": 6803,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Jiří Vojáček",
+          "party": "KDU-ČSL",
+          "vote": "A",
+          "psp_person_id": 7055,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Marek Výborný",
+          "party": "KDU-ČSL",
+          "vote": "A",
+          "psp_person_id": 6513,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Marian Jurečka",
+          "party": "KDU-ČSL",
+          "vote": "A",
+          "psp_person_id": 6205,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Marie Kršková",
+          "party": "KDU-ČSL",
+          "vote": "A",
+          "psp_person_id": 7018,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Monika Brzesková",
+          "party": "KDU-ČSL",
+          "vote": "A",
+          "psp_person_id": 6994,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Petr Hladík",
+          "party": "KDU-ČSL",
+          "vote": "A",
+          "psp_person_id": 6881,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Róbert Teleky",
+          "party": "KDU-ČSL",
+          "vote": "A",
+          "psp_person_id": 6786,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Tom Philipp",
+          "party": "KDU-ČSL",
+          "vote": "A",
+          "psp_person_id": 6555,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Václav Pláteník",
+          "party": "KDU-ČSL",
+          "vote": "A",
+          "psp_person_id": 7036,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Filip Turek",
+          "party": "Motoristé sobě",
+          "vote": "N",
+          "psp_person_id": 7059,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Gabriela Sedláčková",
+          "party": "Motoristé sobě",
+          "vote": "N",
+          "psp_person_id": 7041,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Igor Červený",
+          "party": "Motoristé sobě",
+          "vote": "N",
+          "psp_person_id": 6996,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Jiří Barták",
+          "party": "Motoristé sobě",
+          "vote": "N",
+          "psp_person_id": 6987,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Libor Forman",
+          "party": "Motoristé sobě",
+          "vote": "N",
+          "psp_person_id": 7106,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Matěj Gregor",
+          "party": "Motoristé sobě",
+          "vote": "N",
+          "psp_person_id": 7006,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Miroslav Krejčí",
+          "party": "Motoristé sobě",
+          "vote": "N",
+          "psp_person_id": 7016,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Oto Klempíř",
+          "party": "Motoristé sobě",
+          "vote": "N",
+          "psp_person_id": 7010,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Petr Macinka",
+          "party": "Motoristé sobě",
+          "vote": "N",
+          "psp_person_id": 7022,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Renata Vesecká",
+          "party": "Motoristé sobě",
+          "vote": "N",
+          "psp_person_id": 7054,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Vladimír Pikora",
+          "party": "Motoristé sobě",
+          "vote": "N",
+          "psp_person_id": 7034,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Vojtěch Krňanský",
+          "party": "Motoristé sobě",
+          "vote": "N",
+          "psp_person_id": 7017,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Boris Šťastný",
+          "party": "ODS",
+          "vote": "N",
+          "psp_person_id": 5512,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Eva Decroix",
+          "party": "ODS",
+          "vote": "A",
+          "psp_person_id": 6727,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Ivan Adamec",
+          "party": "ODS",
+          "vote": "P",
+          "psp_person_id": 5700,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Jakub Janda",
+          "party": "ODS",
+          "vote": "A",
+          "psp_person_id": 6459,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Jan Bauer",
+          "party": "ODS",
+          "vote": "A",
+          "psp_person_id": 5379,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Jan Bureš",
+          "party": "ODS",
+          "vote": "A",
+          "psp_person_id": 5899,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Jan Skopeček",
+          "party": "ODS",
+          "vote": "A",
+          "psp_person_id": 6418,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Jana Bačíková",
+          "party": "ODS",
+          "vote": "A",
+          "psp_person_id": 6719,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Jana Černochová",
+          "party": "ODS",
+          "vote": "A",
+          "psp_person_id": 5903,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Jiří Havránek",
+          "party": "ODS",
+          "vote": "P",
+          "psp_person_id": 6755,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Karel Haas",
+          "party": "ODS",
+          "vote": "A",
+          "psp_person_id": 6751,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Libor Hoppe",
+          "party": "ODS",
+          "vote": "A",
+          "psp_person_id": 6693,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Libor Turek",
+          "party": "ODS",
+          "vote": "A",
+          "psp_person_id": 6787,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Lucie Bartošová",
+          "party": "ODS",
+          "vote": "A",
+          "psp_person_id": 6989,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Marek Benda",
+          "party": "ODS",
+          "vote": "A",
+          "psp_person_id": 4,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Martin Baxa",
+          "party": "ODS",
+          "vote": "A",
+          "psp_person_id": 6435,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Martin Kupka",
+          "party": "ODS",
+          "vote": "A",
+          "psp_person_id": 6538,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Pavel Karpíšek",
+          "party": "ODS",
+          "vote": "A",
+          "psp_person_id": 6603,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Pavel Žáček",
+          "party": "ODS",
+          "vote": "P",
+          "psp_person_id": 5226,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Petr Bendl",
+          "party": "ODS",
+          "vote": "A",
+          "psp_person_id": 346,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Petr Fiala",
+          "party": "ODS",
+          "vote": "A",
+          "psp_person_id": 6074,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Petr Sokol",
+          "party": "ODS",
+          "vote": "A",
+          "psp_person_id": 7045,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Renáta Zajíčková",
+          "party": "ODS",
+          "vote": "A",
+          "psp_person_id": 6793,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Vojtěch Munzar",
+          "party": "ODS",
+          "vote": "P",
+          "psp_person_id": 6486,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Vítězslav Schrek",
+          "party": "ODS",
+          "vote": "A",
+          "psp_person_id": 7039,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Zdenka Němečková Crkvenjaš",
+          "party": "ODS",
+          "vote": "A",
+          "psp_person_id": 6804,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Štěpán Slovák",
+          "party": "ODS",
+          "vote": "A",
+          "psp_person_id": 7043,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Andrea Hoffmannová",
+          "party": "Piráti",
+          "vote": "A",
+          "psp_person_id": 6905,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Barbora Pipášová",
+          "party": "Piráti",
+          "vote": "A",
+          "psp_person_id": 7035,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Eva Šrámková",
+          "party": "Piráti",
+          "vote": "A",
+          "psp_person_id": 7046,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Gabriela Svárovská",
+          "party": "Piráti",
+          "vote": "A",
+          "psp_person_id": 7049,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Hana Ančincová",
+          "party": "Piráti",
+          "vote": "A",
+          "psp_person_id": 6986,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Irena Ferčíková Konečná",
+          "party": "Piráti",
+          "vote": "A",
+          "psp_person_id": 7003,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Ivan Bartoš",
+          "party": "Piráti",
+          "vote": "A",
+          "psp_person_id": 6433,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Jan Lipavský",
+          "party": "Piráti",
+          "vote": "A",
+          "psp_person_id": 6537,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Jana Patková",
+          "party": "Piráti",
+          "vote": "A",
+          "psp_person_id": 7032,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Katerina Demetrashvili",
+          "party": "Piráti",
+          "vote": "A",
+          "psp_person_id": 6999,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Kateřina Stojanová",
+          "party": "Piráti",
+          "vote": "A",
+          "psp_person_id": 7048,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Lenka Martínková Španihelová",
+          "party": "Piráti",
+          "vote": "A",
+          "psp_person_id": 7023,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Martin Šmída",
+          "party": "Piráti",
+          "vote": "A",
+          "psp_person_id": 7065,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Michaela Moricová",
+          "party": "Piráti",
+          "vote": "P",
+          "psp_person_id": 7024,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Olga Richterová",
+          "party": "Piráti",
+          "vote": "A",
+          "psp_person_id": 6473,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Samuel Volpe",
+          "party": "Piráti",
+          "vote": "P",
+          "psp_person_id": 7057,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Vendula Svobodová",
+          "party": "Piráti",
+          "vote": "A",
+          "psp_person_id": 7051,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Veronika Kovářová",
+          "party": "Piráti",
+          "vote": "A",
+          "psp_person_id": 7013,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Zdeněk Hřib",
+          "party": "Piráti",
+          "vote": "A",
+          "psp_person_id": 6552,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Jan Hrnčíř",
+          "party": "SPD",
+          "vote": "N",
+          "psp_person_id": 6455,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Jan Síla",
+          "party": "SPD",
+          "vote": "N",
+          "psp_person_id": 6783,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Lucie Šafránková",
+          "party": "SPD",
+          "vote": "N",
+          "psp_person_id": 6479,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Marie Pošarová",
+          "party": "SPD",
+          "vote": "N",
+          "psp_person_id": 6745,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Radek Koten",
+          "party": "SPD",
+          "vote": "N",
+          "psp_person_id": 6508,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Barbora Urbanová",
+          "party": "STAN",
+          "vote": "A",
+          "psp_person_id": 6788,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Eliška Olšáková",
+          "party": "STAN",
+          "vote": "A",
+          "psp_person_id": 6766,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Jan Berki",
+          "party": "STAN",
+          "vote": "A",
+          "psp_person_id": 6722,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Jana Krutáková",
+          "party": "STAN",
+          "vote": "A",
+          "psp_person_id": 6466,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Josef Flek",
+          "party": "STAN",
+          "vote": "A",
+          "psp_person_id": 6750,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Lukáš Vlček",
+          "party": "STAN",
+          "vote": "A",
+          "psp_person_id": 6789,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Michaela Řehková",
+          "party": "STAN",
+          "vote": "P",
+          "psp_person_id": 6767,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Michaela Šebelová",
+          "party": "STAN",
+          "vote": "A",
+          "psp_person_id": 6763,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Pavla Pivoňka Vaňková",
+          "party": "STAN",
+          "vote": "A",
+          "psp_person_id": 6762,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Vít Rakušan",
+          "party": "STAN",
+          "vote": "A",
+          "psp_person_id": 6524,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Adriana Chochelová",
+          "party": "Starostové a nezávislí",
+          "vote": "A",
+          "psp_person_id": 6997,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Anežka Nedomová",
+          "party": "Starostové a nezávislí",
+          "vote": "A",
+          "psp_person_id": 7026,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Ester Weimerová",
+          "party": "Starostové a nezávislí",
+          "vote": "A",
+          "psp_person_id": 7061,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Jakub Krainer",
+          "party": "Starostové a nezávislí",
+          "vote": "A",
+          "psp_person_id": 7015,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Jan Papajanovský",
+          "party": "Starostové a nezávislí",
+          "vote": "A",
+          "psp_person_id": 7030,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Jan Sviták",
+          "party": "Starostové a nezávislí",
+          "vote": "A",
+          "psp_person_id": 7050,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Julie Smejkalová",
+          "party": "Starostové a nezávislí",
+          "vote": "A",
+          "psp_person_id": 7044,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Karel Dvořák",
+          "party": "Starostové a nezávislí",
+          "vote": "A",
+          "psp_person_id": 7002,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Lucie Sedmihradská",
+          "party": "Starostové a nezávislí",
+          "vote": "A",
+          "psp_person_id": 7042,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Matěj Hlavatý",
+          "party": "Starostové a nezávislí",
+          "vote": "A",
+          "psp_person_id": 7011,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Věra Kovářová",
+          "party": "Starostové a nezávislí",
+          "vote": "A",
+          "psp_person_id": 6214,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Zdena Kašparová",
+          "party": "Starostové a nezávislí",
+          "vote": "A",
+          "psp_person_id": 7008,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Irena Němcová",
+          "party": "Svoboda a přímá demokracie",
+          "vote": "P",
+          "psp_person_id": 7027,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Jaroslav Foldyna",
+          "party": "Svoboda a přímá demokracie",
+          "vote": "N",
+          "psp_person_id": 5911,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Jindřich Rajchl",
+          "party": "Svoboda a přímá demokracie",
+          "vote": "N",
+          "psp_person_id": 7037,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Josef Nerušil",
+          "party": "Svoboda a přímá demokracie",
+          "vote": "N",
+          "psp_person_id": 6664,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Libor Vondráček",
+          "party": "Svoboda a přímá demokracie",
+          "vote": "N",
+          "psp_person_id": 7058,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Miroslav Ševčík",
+          "party": "Svoboda a přímá demokracie",
+          "vote": "N",
+          "psp_person_id": 6064,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Radim Fiala",
+          "party": "Svoboda a přímá demokracie",
+          "vote": "N",
+          "psp_person_id": 5459,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Tomio Okamura",
+          "party": "Svoboda a přímá demokracie",
+          "vote": "N",
+          "psp_person_id": 6105,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Tomáš Doležal",
+          "party": "Svoboda a přímá demokracie",
+          "vote": "N",
+          "psp_person_id": 7001,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Zuzana Majerová",
+          "party": "Svoboda a přímá demokracie",
+          "vote": "N",
+          "psp_person_id": 6467,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Helena Langšádlová",
+          "party": "TOP 09",
+          "vote": "P",
+          "psp_person_id": 5943,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Jiří Pospíšil",
+          "party": "TOP 09",
+          "vote": "A",
+          "psp_person_id": 5273,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Marek Ženíšek",
+          "party": "TOP 09",
+          "vote": "P",
+          "psp_person_id": 6154,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Michal Kučera",
+          "party": "TOP 09",
+          "vote": "A",
+          "psp_person_id": 6216,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Zdeňka Blišťanová",
+          "party": "TOP 09",
+          "vote": "A",
+          "psp_person_id": 6992,
+          "club_method": "dated_psp_membership"
+        },
+        {
+          "name": "Jan Jakob",
+          "party": "TOP09",
+          "vote": "A",
+          "psp_person_id": 6687,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Matěj Ondřej Havel",
+          "party": "TOP09",
+          "vote": "A",
+          "psp_person_id": 6754,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Michal Zuna",
+          "party": "TOP09",
+          "vote": "A",
+          "psp_person_id": 6796,
+          "club_method": "dated_PSP_membership"
+        },
+        {
+          "name": "Vlastimil Válek",
+          "party": "TOP09",
+          "vote": "A",
+          "psp_person_id": 6482,
+          "club_method": "dated_PSP_membership"
+        }
+      ],
+      "complete": true,
+      "individual_verified": true,
+      "source": "https://www.psp.cz/sqw/hlasy.sqw?g=88876&o=10",
+      "bill_source": "https://www.psp.cz/sqw/historie.sqw?o=10&t=231",
+      "source_note": "Oficiální otevřená data PSP: hl-2025ps.zip (hl2025s.unl a hl2025h1.unl) + poslanci.zip; poslanecké kluby z datovaných členství k 24. 10. 2026, chybějící údaje doplněny z veřejného datovaného přehledu členství PSP a u jednotlivých reziduálních případů ze staršího záznamu. Individuální hlasy jsou přímo z úředního exportu, nikoli odhadem.",
+      "verification_status": "200 ze 200 individuálních hlasů ověřeno; 81 pro zamítnutí, 96 proti, 23 nepřihlášených; 34. schůze, 287. hlasování.",
+      "party_label": "Poslanecký klub při hlasování 24. 10. 2026, nikoli osobní stranické členství"
     }
   ]
 }
