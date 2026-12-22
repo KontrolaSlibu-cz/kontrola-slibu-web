@@ -1,0 +1,1021 @@
+{
+  "source": "Official PSP-derived memberships published by michalskop/cz-psp-data-2025-202x (analyses/wpca/outputs/wpca.json); old March roster used for explicit residual cases",
+  "as_of": "2026-10-24",
+  "entries": {
+    "4": {
+      "name": "Marek Benda",
+      "party": "ODS",
+      "method": "dated_psp_membership"
+    },
+    "346": {
+      "name": "Petr Bendl",
+      "party": "ODS",
+      "method": "dated_psp_membership"
+    },
+    "5226": {
+      "name": "Pavel Žáček",
+      "party": "ODS",
+      "method": "dated_psp_membership"
+    },
+    "5273": {
+      "name": "Jiří Pospíšil",
+      "party": "TOP 09",
+      "method": "dated_psp_membership"
+    },
+    "5379": {
+      "name": "Jan Bauer",
+      "party": "ODS",
+      "method": "dated_psp_membership"
+    },
+    "5459": {
+      "name": "Radim Fiala",
+      "party": "Svoboda a přímá demokracie",
+      "method": "dated_psp_membership"
+    },
+    "5512": {
+      "name": "Boris Šťastný",
+      "party": "Motoristé sobě",
+      "method": "dated_psp_membership"
+    },
+    "5700": {
+      "name": "Ivan Adamec",
+      "party": "ODS",
+      "method": "dated_psp_membership"
+    },
+    "5899": {
+      "name": "Jan Bureš",
+      "party": "ODS",
+      "method": "dated_psp_membership"
+    },
+    "5903": {
+      "name": "Jana Černochová",
+      "party": "ODS",
+      "method": "dated_psp_membership"
+    },
+    "5911": {
+      "name": "Jaroslav Foldyna",
+      "party": "Svoboda a přímá demokracie",
+      "method": "dated_psp_membership"
+    },
+    "5943": {
+      "name": "Helena Langšádlová",
+      "party": "TOP 09",
+      "method": "dated_psp_membership"
+    },
+    "6064": {
+      "name": "Miroslav Ševčík",
+      "party": "Svoboda a přímá demokracie",
+      "method": "dated_psp_membership"
+    },
+    "6074": {
+      "name": "Petr Fiala",
+      "party": "ODS",
+      "method": "dated_psp_membership"
+    },
+    "6105": {
+      "name": "Tomio Okamura",
+      "party": "Svoboda a přímá demokracie",
+      "method": "dated_psp_membership"
+    },
+    "6150": {
+      "name": "Andrej Babiš",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6154": {
+      "name": "Marek Ženíšek",
+      "party": "TOP 09",
+      "method": "dated_psp_membership"
+    },
+    "6165": {
+      "name": "Radek Vondráček",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6168": {
+      "name": "Helena Válková",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6172": {
+      "name": "Ladislav Okleštěk",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6178": {
+      "name": "Jan Bartošek",
+      "party": "KDU-ČSL",
+      "method": "dated_psp_membership"
+    },
+    "6185": {
+      "name": "Milan Brázdil",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6190": {
+      "name": "Jaroslav Faltýnek",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6201": {
+      "name": "Miloslav Janulík",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6205": {
+      "name": "Marian Jurečka",
+      "party": "KDU-ČSL",
+      "method": "dated_psp_membership"
+    },
+    "6209": {
+      "name": "David Kasal",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6211": {
+      "name": "Martin Kolovratník",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6214": {
+      "name": "Věra Kovářová",
+      "party": "Starostové a nezávislí",
+      "method": "dated_psp_membership"
+    },
+    "6215": {
+      "name": "Roman Kubíček",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6216": {
+      "name": "Michal Kučera",
+      "party": "TOP 09",
+      "method": "dated_psp_membership"
+    },
+    "6225": {
+      "name": "Jana Pastuchová",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6240": {
+      "name": "Karel Tureček",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6246": {
+      "name": "Josef Kott",
+      "party": "ANO",
+      "method": "march_roster_fallback"
+    },
+    "6254": {
+      "name": "Věra Adámková",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6409": {
+      "name": "František Petrtýl",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6418": {
+      "name": "Jan Skopeček",
+      "party": "ODS",
+      "method": "dated_psp_membership"
+    },
+    "6431": {
+      "name": "Lenka Dražilová",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6433": {
+      "name": "Ivan Bartoš",
+      "party": "Piráti",
+      "method": "dated_psp_membership"
+    },
+    "6435": {
+      "name": "Martin Baxa",
+      "party": "ODS",
+      "method": "dated_psp_membership"
+    },
+    "6447": {
+      "name": "Kamal Farhan",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6451": {
+      "name": "Stanislav Fridrich",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6455": {
+      "name": "Jan Hrnčíř",
+      "party": "Svoboda a přímá demokracie",
+      "method": "dated_psp_membership"
+    },
+    "6457": {
+      "name": "Eva Fialová",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6459": {
+      "name": "Jakub Janda",
+      "party": "ODS",
+      "method": "dated_psp_membership"
+    },
+    "6463": {
+      "name": "Aleš Juchelka",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6466": {
+      "name": "Jana Krutáková",
+      "party": "Starostové a nezávislí",
+      "method": "dated_psp_membership"
+    },
+    "6467": {
+      "name": "Zuzana Majerová",
+      "party": "Svoboda a přímá demokracie",
+      "method": "dated_psp_membership"
+    },
+    "6468": {
+      "name": "Taťána Malá",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6473": {
+      "name": "Olga Richterová",
+      "party": "Piráti",
+      "method": "dated_psp_membership"
+    },
+    "6474": {
+      "name": "Zuzana Ožanová",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6475": {
+      "name": "Monika Oborná",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6479": {
+      "name": "Lucie Šafránková",
+      "party": "Svoboda a přímá demokracie",
+      "method": "dated_psp_membership"
+    },
+    "6482": {
+      "name": "Vlastimil Válek",
+      "party": "TOP 09",
+      "method": "dated_psp_membership"
+    },
+    "6484": {
+      "name": "David Štolpa",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6486": {
+      "name": "Vojtěch Munzar",
+      "party": "ODS",
+      "method": "dated_psp_membership"
+    },
+    "6487": {
+      "name": "Patrik Nacher",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6490": {
+      "name": "Petr Vrána",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6491": {
+      "name": "Adam Vojtěch",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6500": {
+      "name": "Jan Richter",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6506": {
+      "name": "Tomáš Kohoutek",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6508": {
+      "name": "Radek Koten",
+      "party": "Svoboda a přímá demokracie",
+      "method": "dated_psp_membership"
+    },
+    "6509": {
+      "name": "Robert Králíček",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6513": {
+      "name": "Marek Výborný",
+      "party": "KDU-ČSL",
+      "method": "dated_psp_membership"
+    },
+    "6515": {
+      "name": "Jiří Strýček",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6518": {
+      "name": "Petr Sadovský",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6520": {
+      "name": "Pavel Růžička",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6523": {
+      "name": "Michal Ratiborský",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6524": {
+      "name": "Vít Rakušan",
+      "party": "Starostové a nezávislí",
+      "method": "dated_psp_membership"
+    },
+    "6527": {
+      "name": "David Pražák",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6533": {
+      "name": "Marek Novák",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6534": {
+      "name": "Jiří Mašek",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6537": {
+      "name": "Jan Lipavský",
+      "party": "ODS",
+      "method": "dated_psp_membership"
+    },
+    "6538": {
+      "name": "Martin Kupka",
+      "party": "ODS",
+      "method": "dated_psp_membership"
+    },
+    "6544": {
+      "name": "Lubomír Metnar",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6545": {
+      "name": "Alena Schillerová",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6549": {
+      "name": "Robert Plaga",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6552": {
+      "name": "Zdeněk Hřib",
+      "party": "Piráti",
+      "method": "dated_psp_membership"
+    },
+    "6555": {
+      "name": "Tom Philipp",
+      "party": "KDU-ČSL",
+      "method": "dated_psp_membership"
+    },
+    "6603": {
+      "name": "Pavel Karpíšek",
+      "party": "ODS",
+      "method": "dated_psp_membership"
+    },
+    "6621": {
+      "name": "Karel Havlíček",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6623": {
+      "name": "Ondřej Babka",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6664": {
+      "name": "Josef Nerušil",
+      "party": "Svoboda a přímá demokracie",
+      "method": "dated_psp_membership"
+    },
+    "6687": {
+      "name": "Jan Jakob",
+      "party": "TOP 09",
+      "method": "dated_psp_membership"
+    },
+    "6688": {
+      "name": "Miroslav Samaš",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6693": {
+      "name": "Libor Hoppe",
+      "party": "ODS",
+      "method": "dated_psp_membership"
+    },
+    "6719": {
+      "name": "Jana Bačíková",
+      "party": "ODS",
+      "method": "dated_psp_membership"
+    },
+    "6722": {
+      "name": "Jan Berki",
+      "party": "Starostové a nezávislí",
+      "method": "dated_psp_membership"
+    },
+    "6723": {
+      "name": "Jana Berkovcová",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6727": {
+      "name": "Eva Decroix",
+      "party": "ODS",
+      "method": "dated_psp_membership"
+    },
+    "6730": {
+      "name": "Lubomír Wenzl",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6732": {
+      "name": "Ivana Mádlová",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6738": {
+      "name": "Hubert Lang",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6743": {
+      "name": "Robert Stržínek",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6745": {
+      "name": "Marie Pošarová",
+      "party": "Svoboda a přímá demokracie",
+      "method": "dated_psp_membership"
+    },
+    "6750": {
+      "name": "Josef Flek",
+      "party": "Starostové a nezávislí",
+      "method": "dated_psp_membership"
+    },
+    "6751": {
+      "name": "Karel Haas",
+      "party": "ODS",
+      "method": "dated_psp_membership"
+    },
+    "6753": {
+      "name": "Jana Hanzlíková",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6754": {
+      "name": "Matěj Ondřej Havel",
+      "party": "TOP 09",
+      "method": "dated_psp_membership"
+    },
+    "6755": {
+      "name": "Jiří Havránek",
+      "party": "ODS",
+      "method": "dated_psp_membership"
+    },
+    "6756": {
+      "name": "Tomáš Helebrant",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6758": {
+      "name": "Igor Hendrych",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6762": {
+      "name": "Pavla Pivoňka Vaňková",
+      "party": "Starostové a nezávislí",
+      "method": "dated_psp_membership"
+    },
+    "6763": {
+      "name": "Michaela Šebelová",
+      "party": "Starostové a nezávislí",
+      "method": "dated_psp_membership"
+    },
+    "6766": {
+      "name": "Eliška Olšáková",
+      "party": "Starostové a nezávislí",
+      "method": "dated_psp_membership"
+    },
+    "6767": {
+      "name": "Michaela Řehková",
+      "party": "Starostové a nezávislí",
+      "method": "dated_psp_membership"
+    },
+    "6769": {
+      "name": "Hayato Okamura",
+      "party": "KDU-ČSL",
+      "method": "dated_psp_membership"
+    },
+    "6770": {
+      "name": "Renata Oulehlová",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6780": {
+      "name": "Berenika Peštová",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6782": {
+      "name": "Drahoslav Ryba",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6783": {
+      "name": "Jan Síla",
+      "party": "Svoboda a přímá demokracie",
+      "method": "dated_psp_membership"
+    },
+    "6786": {
+      "name": "Róbert Teleky",
+      "party": "KDU-ČSL",
+      "method": "dated_psp_membership"
+    },
+    "6787": {
+      "name": "Libor Turek",
+      "party": "ODS",
+      "method": "dated_psp_membership"
+    },
+    "6788": {
+      "name": "Barbora Urbanová",
+      "party": "Starostové a nezávislí",
+      "method": "dated_psp_membership"
+    },
+    "6789": {
+      "name": "Lukáš Vlček",
+      "party": "Starostové a nezávislí",
+      "method": "dated_psp_membership"
+    },
+    "6793": {
+      "name": "Renáta Zajíčková",
+      "party": "ODS",
+      "method": "dated_psp_membership"
+    },
+    "6796": {
+      "name": "Michal Zuna",
+      "party": "TOP 09",
+      "method": "dated_psp_membership"
+    },
+    "6803": {
+      "name": "Jiří Horák",
+      "party": "KDU-ČSL",
+      "method": "dated_psp_membership"
+    },
+    "6804": {
+      "name": "Zdenka Němečková Crkvenjaš",
+      "party": "ODS",
+      "method": "dated_psp_membership"
+    },
+    "6881": {
+      "name": "Petr Hladík",
+      "party": "KDU-ČSL",
+      "method": "dated_psp_membership"
+    },
+    "6905": {
+      "name": "Andrea Hoffmannová",
+      "party": "Piráti",
+      "method": "dated_psp_membership"
+    },
+    "6946": {
+      "name": "Josef Váňa",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6986": {
+      "name": "Hana Ančincová",
+      "party": "Piráti",
+      "method": "dated_psp_membership"
+    },
+    "6987": {
+      "name": "Jiří Barták",
+      "party": "Motoristé sobě",
+      "method": "dated_psp_membership"
+    },
+    "6988": {
+      "name": "Pavel Bartoň",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6989": {
+      "name": "Lucie Bartošová",
+      "party": "ODS",
+      "method": "dated_psp_membership"
+    },
+    "6990": {
+      "name": "Karel Beran",
+      "party": "Motoristé",
+      "method": "march_roster_fallback"
+    },
+    "6991": {
+      "name": "Drahomír Blažej",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6992": {
+      "name": "Zdeňka Blišťanová",
+      "party": "TOP 09",
+      "method": "dated_psp_membership"
+    },
+    "6993": {
+      "name": "Jiří Bouška",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6994": {
+      "name": "Monika Brzesková",
+      "party": "KDU-ČSL",
+      "method": "dated_psp_membership"
+    },
+    "6995": {
+      "name": "František Bureš",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "6996": {
+      "name": "Igor Červený",
+      "party": "Motoristé sobě",
+      "method": "dated_psp_membership"
+    },
+    "6997": {
+      "name": "Adriana Chochelová",
+      "party": "Starostové a nezávislí",
+      "method": "dated_psp_membership"
+    },
+    "6998": {
+      "name": "Benjamin Činčila",
+      "party": "KDU-ČSL",
+      "method": "dated_psp_membership"
+    },
+    "6999": {
+      "name": "Katerina Demetrashvili",
+      "party": "Piráti",
+      "method": "dated_psp_membership"
+    },
+    "7000": {
+      "name": "Denis Doksanský",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "7001": {
+      "name": "Tomáš Doležal",
+      "party": "Svoboda a přímá demokracie",
+      "method": "dated_psp_membership"
+    },
+    "7002": {
+      "name": "Karel Dvořák",
+      "party": "Starostové a nezávislí",
+      "method": "dated_psp_membership"
+    },
+    "7003": {
+      "name": "Irena Ferčíková Konečná",
+      "party": "Piráti",
+      "method": "dated_psp_membership"
+    },
+    "7004": {
+      "name": "Jana Filipovičová",
+      "party": "KDU-ČSL",
+      "method": "dated_psp_membership"
+    },
+    "7005": {
+      "name": "Karin Gajdová",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "7006": {
+      "name": "Matěj Gregor",
+      "party": "Motoristé sobě",
+      "method": "dated_psp_membership"
+    },
+    "7007": {
+      "name": "Monika Hubíková",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "7008": {
+      "name": "Zdena Kašparová",
+      "party": "Starostové a nezávislí",
+      "method": "dated_psp_membership"
+    },
+    "7009": {
+      "name": "Jiřina Klčová",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "7010": {
+      "name": "Oto Klempíř",
+      "party": "Motoristé sobě",
+      "method": "dated_psp_membership"
+    },
+    "7011": {
+      "name": "Matěj Hlavatý",
+      "party": "Starostové a nezávislí",
+      "method": "dated_psp_membership"
+    },
+    "7012": {
+      "name": "Vladimír Kolek",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "7013": {
+      "name": "Veronika Kovářová",
+      "party": "Piráti",
+      "method": "dated_psp_membership"
+    },
+    "7014": {
+      "name": "Petr Kowanda",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "7015": {
+      "name": "Jakub Krainer",
+      "party": "Starostové a nezávislí",
+      "method": "dated_psp_membership"
+    },
+    "7016": {
+      "name": "Miroslav Krejčí",
+      "party": "Motoristé sobě",
+      "method": "dated_psp_membership"
+    },
+    "7017": {
+      "name": "Vojtěch Krňanský",
+      "party": "Motoristé sobě",
+      "method": "dated_psp_membership"
+    },
+    "7018": {
+      "name": "Marie Kršková",
+      "party": "KDU-ČSL",
+      "method": "dated_psp_membership"
+    },
+    "7021": {
+      "name": "Martin Kupec",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "7022": {
+      "name": "Petr Macinka",
+      "party": "Motoristé sobě",
+      "method": "dated_psp_membership"
+    },
+    "7023": {
+      "name": "Lenka Martínková Španihelová",
+      "party": "Piráti",
+      "method": "dated_psp_membership"
+    },
+    "7024": {
+      "name": "Michaela Moricová",
+      "party": "Piráti",
+      "method": "dated_psp_membership"
+    },
+    "7025": {
+      "name": "Jana Murová",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "7026": {
+      "name": "Anežka Nedomová",
+      "party": "Starostové a nezávislí",
+      "method": "dated_psp_membership"
+    },
+    "7027": {
+      "name": "Irena Němcová",
+      "party": "Svoboda a přímá demokracie",
+      "method": "dated_psp_membership"
+    },
+    "7028": {
+      "name": "Bohuslav Niemiec",
+      "party": "KDU-ČSL",
+      "method": "dated_psp_membership"
+    },
+    "7029": {
+      "name": "Pavel Outrata",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "7030": {
+      "name": "Jan Papajanovský",
+      "party": "Starostové a nezávislí",
+      "method": "dated_psp_membership"
+    },
+    "7031": {
+      "name": "Patrik Pařil",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "7032": {
+      "name": "Jana Patková",
+      "party": "Piráti",
+      "method": "dated_psp_membership"
+    },
+    "7033": {
+      "name": "Jiří Svoboda",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "7034": {
+      "name": "Vladimír Pikora",
+      "party": "Motoristé sobě",
+      "method": "dated_psp_membership"
+    },
+    "7035": {
+      "name": "Barbora Pipášová",
+      "party": "Piráti",
+      "method": "dated_psp_membership"
+    },
+    "7036": {
+      "name": "Václav Pláteník",
+      "party": "KDU-ČSL",
+      "method": "dated_psp_membership"
+    },
+    "7037": {
+      "name": "Jindřich Rajchl",
+      "party": "Svoboda a přímá demokracie",
+      "method": "dated_psp_membership"
+    },
+    "7038": {
+      "name": "Barbora Rázga",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "7039": {
+      "name": "Vítězslav Schrek",
+      "party": "ODS",
+      "method": "dated_psp_membership"
+    },
+    "7040": {
+      "name": "Zuzana Mrázová",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "7041": {
+      "name": "Gabriela Sedláčková",
+      "party": "Motoristé sobě",
+      "method": "dated_psp_membership"
+    },
+    "7042": {
+      "name": "Lucie Sedmihradská",
+      "party": "Starostové a nezávislí",
+      "method": "dated_psp_membership"
+    },
+    "7043": {
+      "name": "Štěpán Slovák",
+      "party": "ODS",
+      "method": "dated_psp_membership"
+    },
+    "7044": {
+      "name": "Julie Smejkalová",
+      "party": "Starostové a nezávislí",
+      "method": "dated_psp_membership"
+    },
+    "7045": {
+      "name": "Petr Sokol",
+      "party": "ODS",
+      "method": "dated_psp_membership"
+    },
+    "7046": {
+      "name": "Eva Šrámková",
+      "party": "Piráti",
+      "method": "dated_psp_membership"
+    },
+    "7047": {
+      "name": "Markéta Šichtařová",
+      "party": "SPD",
+      "method": "march_roster_fallback"
+    },
+    "7048": {
+      "name": "Kateřina Stojanová",
+      "party": "Piráti",
+      "method": "dated_psp_membership"
+    },
+    "7049": {
+      "name": "Gabriela Svárovská",
+      "party": "Piráti",
+      "method": "dated_psp_membership"
+    },
+    "7050": {
+      "name": "Jan Sviták",
+      "party": "Starostové a nezávislí",
+      "method": "dated_psp_membership"
+    },
+    "7051": {
+      "name": "Vendula Svobodová",
+      "party": "Piráti",
+      "method": "dated_psp_membership"
+    },
+    "7052": {
+      "name": "František Talíř",
+      "party": "KDU-ČSL",
+      "method": "dated_psp_membership"
+    },
+    "7053": {
+      "name": "Václav Trojan",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "7054": {
+      "name": "Renata Vesecká",
+      "party": "Motoristé sobě",
+      "method": "dated_psp_membership"
+    },
+    "7055": {
+      "name": "Jiří Vojáček",
+      "party": "KDU-ČSL",
+      "method": "dated_psp_membership"
+    },
+    "7056": {
+      "name": "Jitka Volfová",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "7057": {
+      "name": "Samuel Volpe",
+      "party": "Piráti",
+      "method": "dated_psp_membership"
+    },
+    "7058": {
+      "name": "Libor Vondráček",
+      "party": "Svoboda a přímá demokracie",
+      "method": "dated_psp_membership"
+    },
+    "7059": {
+      "name": "Filip Turek",
+      "party": "Motoristé sobě",
+      "method": "dated_psp_membership"
+    },
+    "7060": {
+      "name": "Otto Vopěnka",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "7061": {
+      "name": "Ester Weimerová",
+      "party": "Starostové a nezávislí",
+      "method": "dated_psp_membership"
+    },
+    "7062": {
+      "name": "Martin Záhoř",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "7064": {
+      "name": "Miroslav Žbánek",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "7065": {
+      "name": "Martin Šmída",
+      "party": "Piráti",
+      "method": "dated_psp_membership"
+    },
+    "7066": {
+      "name": "Vlastimil Hebr",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "7067": {
+      "name": "Jiří Penc",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "7068": {
+      "name": "Jana Demjanová",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    },
+    "7106": {
+      "name": "Libor Forman",
+      "party": "Motoristé sobě",
+      "method": "dated_psp_membership"
+    },
+    "7108": {
+      "name": "Jiří Kotlík",
+      "party": "ANO 2011",
+      "method": "dated_psp_membership"
+    }
+  }
+}
