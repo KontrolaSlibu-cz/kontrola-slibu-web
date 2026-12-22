@@ -190,3 +190,19 @@ main{min-height:70vh}
 @media(max-width:720px){.eu-compare-cols{grid-template-columns:1fr;gap:12px}.eu-compare-cell{padding-left:12px}.eu-compare-cell-head{font-size:11px}.eu-compare-cell .archive-red-emphasis{font-size:18px}.eu-timeline-date{display:block;margin:0 0 2px}}
 
 .eu-compare-note{font-size:11px;line-height:1.55;color:#667880;margin:10px 0 0;padding:7px 10px;border-left:2px solid #aeb9bd;background:#f3f6f4}
+
+/* Archiv: přehled soudem nařízených omluv */
+.apology-dossier{max-width:820px;margin:12px 0 16px;font-size:13px;line-height:1.6;color:#4f666e}
+.apology-total{display:flex;align-items:center;gap:16px;border:1px solid #d8e0db;border-left:4px solid #b42318;border-radius:6px;padding:12px 16px;background:#fff}
+.apology-total strong{font-size:clamp(34px,6vw,48px);line-height:1}
+.apology-total span{font-size:16px;font-weight:750;color:#163844}
+.apology-other-count{margin:8px 0 16px}
+.apology-dossier h4{font-size:16px;color:#163844;margin:18px 0 4px}
+.apology-case,.apology-excluded{padding:10px 0;border-bottom:1px solid #d8e0db}
+.apology-case h5{font-size:15px;margin:0 0 5px;color:#163844}
+.apology-role{font-size:13px;font-weight:400;color:#5d7279}
+.apology-claim{margin:5px 0}
+.apology-claim span{font-weight:600;color:#163844}
+.apology-case p,.apology-excluded p{margin:5px 0}
+.apology-case .lithium-references,.apology-excluded .lithium-references{margin-top:7px}
+.apology-status{font-weight:700;color:#805500}

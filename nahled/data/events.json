@@ -2,6 +2,174 @@
   "note": "Testovací redakční seznam; tvrzení odráží obsah odkazovaného zpravodajství, nikoli vlastní nezávislé ověření dopisu.",
   "events": [
     {
+      "id": "2026-12-22-babis-soudni-omluvy",
+      "date": "2026-12-22",
+      "archive_only": true,
+      "topic": "Soudní spory a veřejné výroky",
+      "label": "Andrej Babiš – soudem nařízené omluvy",
+      "headline": "Kolikrát se musel Andrej Babiš omluvit na základě rozhodnutí soudu?",
+      "summary": "Přehled veřejně doložených soudních případů k 22. 12. 2026. Evidujeme každý samostatný spor pouze jednou, bez ohledu na počet posuzovaných výroků, soudních instancí nebo opakovaných omluv. Jde o občanskoprávní spory o ochranu osobnosti či dobré pověsti, nikoli o trestní odsouzení za lhaní ani nutně o prokázání úmyslu lhát. Přehled představuje dosud ověřené případy, nikoli úplný registr všech sporů.",
+      "source": "Ústavní soud; Nejvyšší soud; Krajský soud v Praze; Poslanecká sněmovna; ČTK a další uvedené zdroje",
+      "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-1127-23_1",
+      "editorial_status": "Ověřeno k 22. 12. 2026; pravomocné případy odděleny od nepravomocných a nedostatečně ověřených.",
+      "apology_dossier": {
+        "confirmed": [
+          {
+            "name": "Jana Filipová",
+            "role": "účastnice demonstrací",
+            "claim": "Protivládní demonstranti byli zaplacení.",
+            "details": "Výroky z roku 2018. Krajský soud v Praze rozhodl pravomocně 13. 7. 2022 (21 Co 266/2019-168). Babiš se omluvil v září 2022; první omluvu doplnil nesouhlasným komentářem. Filipová následně podala návrh na exekuci a Babiš se omluvil podruhé bez komentáře. Nejvyšší soud odmítl jeho dovolání 31. 1. 2023; Ústavní soud odmítl stížnost 29. 8. 2023.",
+            "sources": [
+              {
+                "title": "Ústavní soud – III. ÚS 1127/23",
+                "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-1127-23_1"
+              },
+              {
+                "title": "ČTK – další omluva a ústavní stížnost",
+                "url": "https://www.ceskenoviny.cz/zpravy/2410431"
+              }
+            ]
+          },
+          {
+            "name": "Lukáš Wagenknecht",
+            "role": "tehdejší senátor",
+            "claim": "Je udavačem a připravil ČR o 800 milionů Kč.",
+            "details": "Výroky z roku 2019. Krajský soud v Praze rozhodl pravomocně 1. 3. 2023. Písemná omluva byla doručena 17. 4. 2023. Soud naopak neuložil omluvu za označení psychopat, které vyhodnotil jako přípustný hodnotící soud.",
+            "sources": [
+              {
+                "title": "ČT24 / ČTK – pravomocný rozsudek, 1. 3. 2023",
+                "url": "https://ct24.ceskatelevize.cz/clanek/domaci/babis-se-musi-omluvit-senatoru-wagenknechtovi-za-narceni-ze-je-udavac-9504"
+              },
+              {
+                "title": "ČTK – omluva, 18. 4. 2023",
+                "url": "https://www.ceskenoviny.cz/zpravy/babis-se-omluvil-wagenknechtovi-za-oznaceni-udavac-jak-mu-naridil-soud/2353564"
+              }
+            ]
+          },
+          {
+            "name": "Pavla Holcová",
+            "role": "investigativní novinářka",
+            "claim": "Na Facebooku sdílel nepravdivý příspěvek podsouvající novinářce dohodu s Georgem Sorosem o šíření nepravdivých informací před volbami.",
+            "details": "Příspěvek z 2. 4. 2022. Krajský soud v Praze rozsudkem ze dne 25. 5. 2023 (27 Co 66/2023-291) uložil také zveřejnit omluvu. Babiš se omluvil v srpnu 2023. Nejvyšší soud v roce 2025 odmítl jeho dovolání; konstatoval, že příspěvek neměl ani minimální pravdivý základ a jeho satirická povaha nebyla zřejmá.",
+            "sources": [
+              {
+                "title": "Krajský soud – úplný anonymizovaný rozsudek",
+                "url": "https://www.investigace.cz/wp-content/uploads/2023/08/Rozsudek-k-publikovani-se-zvyraznenim.pdf"
+              },
+              {
+                "title": "Nejvyšší soud – 25 Cdo 3851/2023",
+                "url": "https://www.nsoud.cz/pro-verejnost-a-media/tiskove-zpravy/detail/nejvyssi-soud-odmitl-dovolani-ing-andreje-babise-ve-veci-ochrany-osobnosti"
+              },
+              {
+                "title": "ČT24 / ČTK – omluva",
+                "url": "https://ct24.ceskatelevize.cz/clanek/domaci/babis-se-omluvil-novinarce-holcove-naridil-mu-to-soud-2861"
+              }
+            ]
+          },
+          {
+            "name": "Miroslav Kalousek",
+            "role": "bývalý ministr",
+            "claim": "Rozkrádal ministerstvo obrany a zavinil úmrtí lidí v souvislosti s padáky.",
+            "details": "Výrok ve Sněmovně 11. 7. 2018. Nejvyšší soud rozsudkem z 5. 9. 2023 (25 Cdo 1637/2022-287) uložil písemnou i ústní omluvu. Pravdivost skutkového tvrzení nebyla prokázána. Babiš se 13. 10. 2023 omluvil ve Sněmovně. Ústavní soud zamítl jeho stížnost nálezem z 5. 3. 2025.",
+            "sources": [
+              {
+                "title": "Nejvyšší soud – rozhodnutí o omluvě",
+                "url": "https://www.nsoud.cz/pro-verejnost-a-media/tiskove-zpravy/detail/nejvyssi-soud-rozhodl-ve-veci-omluvy-za-vyroky-pronesene-na-pude-poslanecke-snemovny"
+              },
+              {
+                "title": "Ústavní soud – III. ÚS 3264/23",
+                "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-3264-23_1"
+              },
+              {
+                "title": "iROZHLAS – omluva ve Sněmovně",
+                "url": "https://www.irozhlas.cz/zpravy-domov/miroslav-kalousek-andrej-babis-omluva-poslanecka-snemovna_2310131118_ako"
+              }
+            ]
+          },
+          {
+            "name": "Hana Malurová",
+            "role": "manželka Zbyňka Stanjury",
+            "claim": "Prostřednictvím její osoby byl tunelován rozpočet Opavy.",
+            "details": "Výrok ve Sněmovně 29. 11. 2023. Po pravomocném rozhodnutí Krajského soudu v Praze se Babiš 3. 6. 2025 veřejně omluvil ve Sněmovně a označil své tvrzení za nepravdivé. Dne 9. 11. 2026 ČTK informovala, že Nejvyšší soud odmítl Babišovo dovolání jako nepřípustné.",
+            "sources": [
+              {
+                "title": "Poslanecká sněmovna – stenozáznam omluvy, 3. 6. 2025",
+                "url": "https://www.psp.cz/eknih/2021ps/stenprot/139schuz/bqbs/b11605001.htm"
+              },
+              {
+                "title": "ČTK – odmítnuté dovolání, 9. 11. 2026",
+                "url": "https://www.ceskenoviny.cz/zpravy/ns-odmitl-dovolani-babise-potvrdil-tak-omluvu-pro-manzelku-exministra-stanjury/2899433"
+              }
+            ]
+          }
+        ],
+        "pending": [
+          {
+            "name": "Karel Krejza",
+            "role": "poslanec ODS",
+            "status": "Nutno doověřit",
+            "claim": "Společně s Petrem Sisákem okradl lidi o dvě miliardy korun.",
+            "details": "Výrok z ledna 2022. Security Magazín dne 12. 8. 2024 informoval o soudem nařízené písemné omluvě a publikoval její fotografii. Samotný rozsudek ani jeho pravomocnost dosud nejsou nezávisle ověřeny, proto tento případ nezapočítáváme do počtu pravomocných omluv.",
+            "sources": [
+              {
+                "title": "Security Magazín, 12. 8. 2024",
+                "url": "https://www.securitymagazin.cz/security/sef-hnuti-ano-andrej-babis-se-pisemne-omluvil-poslanci-ods-za-ustecky-kraj-karlu-krejzovi-1404072464.html"
+              }
+            ]
+          },
+          {
+            "name": "Seznam.cz",
+            "role": "internetová společnost",
+            "status": "Nepravomocný rozsudek",
+            "claim": "Krátí daně či neplní daňové povinnosti.",
+            "details": "Krajský soud v Praze 17. 12. 2026 nepravomocně nařídil omluvu za některé nepravdivé výroky. V dalších bodech žalobě nevyhověl. Babiš i Seznam.cz oznámili úmysl podat odvolání. Babiš na tvrzeních o krácení daní trvá. Sledujeme další vývoj; do pravomocných případů zatím nezapočítáváme.",
+            "sources": [
+              {
+                "title": "ČTK – rozsudek a vyjádření obou stran",
+                "url": "https://www.ceskenoviny.cz/zpravy/2917041"
+              },
+              {
+                "title": "iROZHLAS – nepravomocný rozsudek",
+                "url": "https://www.irozhlas.cz/zpravy-domov/babis-se-do-tri-dnu-musi-omluvit-za-nektere-vyroky-o-firme-seznam-nepravomocne-o_2612171336_kvr"
+              }
+            ]
+          }
+        ],
+        "excluded": [
+          {
+            "name": "Bison & Rose",
+            "details": "Soudní spor skončil v červnu 2026 mimosoudní dohodou a zpětvzetím žaloby.",
+            "sources": [
+              {
+                "title": "ČT24 / ČTK, 16. 6. 2026",
+                "url": "https://ct24.ceskatelevize.cz/clanek/domaci/babis-uz-neceli-sporu-o-omluvu-firme-bison-rose-uzavrel-mimosoudni-dohodu-374623"
+              }
+            ]
+          },
+          {
+            "name": "Transparency International",
+            "details": "Žaloba týkající se ochrany dobrého jména byla v roce 2022 stažena.",
+            "sources": [
+              {
+                "title": "Transparency International – průběh případu",
+                "url": "https://www.transparency.cz/kauzy/andrej-babis/"
+              }
+            ]
+          },
+          {
+            "name": "Miroslav Novák",
+            "details": "Původně nařízenou omluvu odvolací soud v roce 2017 zrušil a žalobu zamítl.",
+            "sources": [
+              {
+                "title": "ČT24 – pravomocný rozsudek",
+                "url": "https://ct24.ceskatelevize.cz/clanek/domaci/babis-se-novakovi-nakonec-omlouvat-nemusi-zachranil-ho-odvolaci-soud-95033"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
       "id": "2026-04-14-motoriste-ct-cro-program",
       "date": "2026-04-14",
       "topic": "Střet zájmů, veřejné peníze a programové sliby",
