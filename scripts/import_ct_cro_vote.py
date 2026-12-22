@@ -81,7 +81,7 @@ def main():
         if pid not in people_map:raise ValueError("Unknown person "+pid)
         person=people_map[pid]
         first,last=person[3].strip(),person[2].strip()
-        club=groups.get(pid,[])
+        club=sorted(set(groups.get(pid,[])))
         if len(club)!=1:
             raise ValueError(f"No unique club for {first} {last} ({pid}) groups={club}")
         out.append({"name":first+" "+last,"vote":label.get(code, "?"),"party":club[0],"psp_person_id":int(pid)})
