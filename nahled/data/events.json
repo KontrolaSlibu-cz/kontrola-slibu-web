@@ -2,6 +2,36 @@
   "note": "Testovací redakční seznam; tvrzení odráží obsah odkazovaného zpravodajství, nikoli vlastní nezávislé ověření dopisu.",
   "events": [
     {
+      "id": "2026-12-20-prekupni-pravo-zemedelska-puda",
+      "date": "2026-12-20",
+      "published_at": "2026-12-22",
+      "label": "Předkupní právo k zemědělské půdě",
+      "headline": "Vláda slíbila předkupní právo, ministerstvo nyní připravuje oznamovací povinnost",
+      "summary": "Vláda ANO, SPD a Motoristů se v programovém prohlášení zavázala připravit zákon o předkupním právu na zemědělskou půdu pro aktivní zemědělce. Stejný závazek obsahoval již volební program ANO z roku 2021.\n\nMinisterstvo zemědělství nyní od zavedení předkupního práva ustupuje. Ministr Martin Šebestyán místo něj připravuje povinné oznamování zamýšleného prodeje půdy pachtýřům a zvažuje minimální délku pachtu a vyšší zdanění krátkodobých přeprodejů pozemků.\n\nV případě zavedení původního předkupního práva by mezi potenciální příjemce výhod patřil také Agrofert, který v ČR hospodaří přibližně na 133 000 hektarech, z nichž kolem 100 000 hektarů nevlastní.\n\nKonečné znění zákona ani jeho konkrétní ekonomické dopady dosud nejsou známy.",
+      "source": "ČTK / Deník N, 20. 12. 2026",
+      "url": "https://denikn.cz/minuta/2529341/",
+      "editorial_status": "V řešení – odklon od původního závazku; doloženo programovými dokumenty a vyjádřením ministra, konečný návrh dosud nedoložen",
+      "show_sources": true,
+      "sources": [
+        {
+          "title": "Programové prohlášení vlády",
+          "url": "https://vlada.gov.cz/cz/vlada/programove-prohlaseni/programove-prohlaseni-vlady-224629"
+        },
+        {
+          "title": "Volební program ANO 2021 – str. 37",
+          "url": "https://www.anobudelip.cz/file/edee/2021/ano-volebni-program.pdf#page=37"
+        },
+        {
+          "title": "ČTK – aktuální vývoj, 20. 12. 2026",
+          "url": "https://denikn.cz/minuta/2529341/"
+        },
+        {
+          "title": "Seznam Zprávy – výměry zemědělských holdingů",
+          "url": "https://www.seznamzpravy.cz/clanek/ekonomika-firmy-rhea-holding-chysta-jatka-za-25-miliardy-bude-konkurovat-agrofertu-312541"
+        }
+      ]
+    },
+    {
       "id": "2026-11-27-penam-dotace",
       "date": "2026-11-27",
       "topic": "Střet zájmů a Agrofert",
