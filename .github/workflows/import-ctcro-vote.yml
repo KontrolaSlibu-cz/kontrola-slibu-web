@@ -1,0 +1,16 @@
+name: Import jmenného hlasování ČT ČRo 34-287
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/import-ctcro-vote.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract official roll-call with validation
+        run: python3 scripts/import_ct_cro_vote.py
