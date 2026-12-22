@@ -1,7 +1,7 @@
 {
   "version": "2026-12-08-spd1",
-  "as_of": "2026-12-08",
-  "source_note": "514 kandidátních záznamů. Z toho 10 dříve obsahově prověřených, zbývajících 504 pouze automaticky tematicky roztříděno dne 30. 11. 2026. Tematické roztřídění NENÍ individuální ověření a neumožňuje změnit stav slibu. Doplněn program SPD 2025 jako samostatný soubor 16 prvních položek; původní evidence ANO a Motoristů zachována. U SPD je ověřeno znění, nikoli splnění.",
+  "as_of": "2026-12-22",
+  "source_note": "514 kandidátních záznamů. Z toho 10 dříve obsahově prověřených, zbývajících 504 pouze automaticky tematicky roztříděno dne 30. 11. 2026. Tematické roztřídění NENÍ individuální ověření a neumožňuje změnit stav slibu. Doplněn program SPD 2025 jako samostatný soubor 16 prvních položek; původní evidence ANO a Motoristů zachována. U SPD je ověřeno znění, nikoli splnění. Dne 22. 12. 2026 doplněn 1 individuálně ověřený vládní závazek ke předkupnímu právu k zemědělské půdě (nejde o výslovný citát z programu ANO 2025).",
   "party_sources": {
     "ANO": "https://www.anobudelip.cz/file/edee/ke-stazeni/volebni-program-2025.pdf",
     "Motoristé sobě": "https://motoristesobe.cz/wp-content/uploads/Volebni_program-2025_MOTORISTE-SOBE.pdf",
@@ -15,6 +15,62 @@
     "nelze_vyhodnotit": "Nelze zatím vyhodnotit"
   },
   "promises": [
+    {
+      "id": "ANO-VLADA-2026-PREKUPNI-PUDA",
+      "party": "ANO",
+      "topic": "Zemědělství – předkupní právo k půdě",
+      "page": null,
+      "source_kind": "Programové prohlášení vlády ANO, SPD a Motoristů, 5. 1. 2026",
+      "source_label": "Programové prohlášení vlády",
+      "quote": "Připravíme zákon o předkupním právu na zemědělskou půdu pro aktivní zemědělce.",
+      "source_url": "https://vlada.gov.cz/cz/vlada/programove-prohlaseni/programove-prohlaseni-vlady-224629",
+      "kind": "OVĚŘENÝ_VLÁDNÍ_ZÁVAZEK",
+      "status": "v_reseni",
+      "status_reason": "Vládní slib z 5. 1. 2026; v roce 2026 ministerstvo připravovalo varianty od zákonného předkupního práva pachtýře po oznamovací povinnost. V prosinci 2026 ministr Šebestyán popsal připravovanou mírnější variantu s ohlašovací povinností, minimální délkou pachtu a daňovým znevýhodněním spekulativního prodeje. Dosud není doložen přijatý účinný obecný zákon zavádějící slibované předkupní právo. Předkupní právo by získal pachtýř (uživatel půdy), nikoli pronajímatel (vlastník).",
+      "checked_at": "2026-12-22",
+      "reviewed": true,
+      "review_state": "obsahove_overeno",
+      "review_note": "Výslovný závazek doložen v programu ANO 2021 a ve vládním programovém prohlášení 2026. V citovaném volebním programu ANO 2025 není v tuto chvíli stejně konkrétní slib individuálně doložen; nepřipisovat jej bez důkazu roku 2025. Věcný obsah je veřejně ověřen, nikoli výsledek plnění.",
+      "monitoring_topics": [
+        "Zemědělství",
+        "Ochrana vlastnických práv",
+        "Střet zájmů a Agrofert"
+      ],
+      "monitoring_focus": [
+        "Zda vznikne zákonné předkupní právo aktivního zemědělce k propachtovanému pozemku, nebo bude nahrazeno pouze ohlašovací povinností.",
+        "Kdo bude oprávněnou osobou, pořadí pachtýř / sousední zemědělec / stát či obec a vymezení aktivního zemědělce.",
+        "Zda právo získají i velké zemědělské společnosti a propojené holdingy; možné dopady pro Agrofert a menší farmy.",
+        "Dopad na vlastníky půdy: předkupní nabídka, cena, smluvní volnost, náklady, lhůty a výjimky.",
+        "Datum předložení vládě a Sněmovně, připomínkové řízení, hlasování poslanců, finální znění a datum účinnosti.",
+        "Případné právní výhrady, zejména ochrana vlastnictví; vyjádření opozice, zemědělců a MZe."
+      ],
+      "evidence": [
+        {
+          "label": "Vláda ČR – programové prohlášení schválené 5. 1. 2026",
+          "url": "https://vlada.gov.cz/cz/vlada/programove-prohlaseni/programove-prohlaseni-vlady-224629"
+        },
+        {
+          "label": "ANO – volební program 2021, explicitní slib na str. 37",
+          "url": "https://www.anobudelip.cz/file/edee/2021/ano-volebni-program.pdf#page=37"
+        },
+        {
+          "label": "MZe – ministr Šebestyán popisuje podobu připravovaného návrhu na konci roku 2026",
+          "url": "https://mze.gov.cz/public/portal/mze/tiskovy-servis/vystoupeni-v-mediich/rok-v-cele-resortu-zemedelstvi"
+        },
+        {
+          "label": "iROZHLAS – důsledky pro velké podniky a Agrofert, 29. 6. 2026",
+          "url": "https://www.irozhlas.cz/zpravy-domov/predkupni-pravo-zemedelstvi-pronajem-pudy-pacht-zahranicni-vlastnici-spekulanti_2606290620_jab"
+        },
+        {
+          "label": "ASZ ČR – výhrady zemědělců k tvrdému předkupnímu právu",
+          "url": "https://www.asz.cz/clanek/16782/zemedelci-odmitli-predkupni-pravo-k-pude-ministerstvo-vaha/"
+        },
+        {
+          "label": "ANO 2025 – obecnější slib ochrany zemědělské půdy",
+          "url": "https://www.anobudelip.cz/file/edee/ke-stazeni/volebni-program-2025.pdf#page=25"
+        }
+      ]
+    },
     {
       "id": "ANO-P001-D01",
       "party": "ANO",
@@ -16861,8 +16917,8 @@
     }
   ],
   "first_reviewed_set": {
-    "count": 10,
-    "description": "První tematická sada: ověřeno původní znění a existence uvedených podkladů; jen některé procesní kroky jsou již prokázány. Nejde o definitivní hodnocení všech závazků.",
+    "count": 11,
+    "description": "Výchozí obsahově ověřená sada a nově dohledané individuálně prověřené vládní závazky. Jde o evidenci, nikoli o definitivní hodnocení výsledků.",
     "ids": [
       "ANO-P004-R01",
       "ANO-P196-D01",
@@ -16873,7 +16929,8 @@
       "MOT-P122-R01",
       "MOT-P087-D01",
       "MOT-P095-D01",
-      "MOT-P108-D01"
+      "MOT-P108-D01",
+      "ANO-VLADA-2026-PREKUPNI-PUDA"
     ]
   },
   "monitoring_summary": {
@@ -16882,7 +16939,7 @@
     "screened_remaining": 504,
     "individual_newly_verified": 0,
     "reviewed_from_prior": 10,
-    "total_records": 530,
+    "total_records": 531,
     "new_outcome_status_changes": 0,
     "disclaimer": "Nebylo individuálně ověřeno splnění či porušení zbývajících 504 položek. Nové zdroje poskytují redakční podněty, nikoli automatická hodnocení.",
     "spd_program_entries_added": 16
