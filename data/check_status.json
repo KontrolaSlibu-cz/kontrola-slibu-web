@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-22T07:18:51Z",
+  "last_checked": "2026-12-23T07:18:39Z",
   "mode": "zdrojovy_monitor",
   "sources": 15,
   "checked_ok": 13,
@@ -8,7 +8,7 @@
   "initial_baselines": 0,
   "errors": [
     "psp-tisky: URLError: <urlopen error timed out>",
-    "mz-portal: HTTPError: HTTP Error 404: Not Found"
+    "mz-portal: URLError: <urlopen error [Errno 104] Connection reset by peer>"
   ],
   "note": "Detekce změny stránky není ověření faktu ani automatická aktualizace článku."
 }
