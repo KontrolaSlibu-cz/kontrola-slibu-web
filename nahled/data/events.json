@@ -2,6 +2,215 @@
   "note": "Testovací redakční seznam; tvrzení odráží obsah odkazovaného zpravodajství, nikoli vlastní nezávislé ověření dopisu.",
   "events": [
     {
+      "id": "2016-09-23-fau-babis",
+      "date": "2016-09-23",
+      "published_at": "2026-12-23",
+      "archive_only": true,
+      "label": "Kauza FAU (2016–2026)",
+      "headline": "Naši klekli na tu FAU Přerov",
+      "summary": "V září 2016, kdy byl Andrej Babiš ministrem financí a Alena Schillerová jeho náměstkyní pro daně a cla, vydaly Finanční správa a Celní správa vůči společnosti FAU zajišťovací příkazy, které byly okamžitě vykonány. Společnost následně skončila v konkurzu. Správní soudy později zajišťovací příkazy obou institucí zrušily pro nezákonnost.\n\nHodnota zajišťovacích příkazů: přes 540 milionů Kč. Požadované odškodnění: 1,2 miliardy Kč (podle HN z 8. 8. 2023; požadovaná, nikoli ověřená přiznaná či vyplacená náhrada).\n\nSouvislost s Agrofertem: Společnost FAU vlastnila sklad pohonných hmot a železniční vlečku uvnitř areálu přerovské chemičky Precheza, součásti holdingu Agrofert. Podle tehdejších mediálních zjištění měla Precheza o tento majetek zájem.\n\nNahrávka Andreje Babiše: Dne 27. 8. 2017 zveřejnila anonymní skupina Šuman nahrávku, na níž Babiš říká: „Ty naši klekli na tu FAU Přerov, takže ta je v insolvenci, obstavené účty, vagony.“ Přesné okolnosti pořízení záznamu nejsou známé. Odkaz na dobový videozáznam a následné vysvětlení Andreje Babiše jsou uvedeny níže.\n\nZávěr: Nezákonnost zajišťovacích příkazů byla potvrzena soudy. Osobní pokyn Andreje Babiše k likvidaci společnosti ve prospěch Agrofertu však nebyl pravomocně prokázán a Babiš takové jednání odmítá. Zrušení příkazů neznamená neexistenci daňové povinnosti; NSS v samostatném řízení potvrdil doměření DPH. Zprošťující trestní rozsudek dosud není pravomocný. Konečný výsledek trestního řízení, případné odškodnění a osobní odpovědnost zůstávají předmětem monitoringu.",
+      "source": "Stream.cz – dobová nahrávka, 27. 8. 2017",
+      "url": "https://www.stream.cz/domaci-1240685-1/nasi-klekli-na-tu-fau-prerov-babis-na-nahravce-mluvi-o-firme-kterou-znicila-financni-sprava-63848163",
+      "editorial_status": "Stav k 22. 12. 2026: neuzavřený případ. Doloženo soudními rozhodnutími a uvedenými zdroji.",
+      "sources": [
+        {
+          "title": "Přehrát nahrávku Andreje Babiše – zveřejněna 27. 8. 2017",
+          "url": "https://www.stream.cz/domaci-1240685-1/nasi-klekli-na-tu-fau-prerov-babis-na-nahravce-mluvi-o-firme-kterou-znicila-financni-sprava-63848163"
+        },
+        {
+          "title": "Seznam Zprávy – Babišovo následné vysvětlení, 3. 9. 2017",
+          "url": "https://www.seznamzpravy.cz/clanek/nasi-klekli-na-fau-andrej-babis-rika-jak-to-vedel-36478"
+        },
+        {
+          "title": "NSS – rozsudek 4 Afs 140/2017-54, 30. 11. 2017",
+          "url": "https://www.zakonyprolidi.cz/judikat/nsscr/4-afs-140-2017-54"
+        },
+        {
+          "title": "NSS – rozsudek 10 Afs 172/2018-42, 28. 3. 2019",
+          "url": "https://www.zakonyprolidi.cz/judikat/nsscr/10-afs-172-2018-42"
+        },
+        {
+          "title": "NSS – souhrn případu 6 Afs 39/2021-27",
+          "url": "https://www.nssoud.cz/stazeni-dokumentu?filepath=SOUDNI_VYKON%2F2021%2F0039_6Afs_2100027_20210330091706_20210330114014_prevedeno.pdf"
+        },
+        {
+          "title": "HN – souvislost s Prechezou, 22. 9. 2017",
+          "url": "https://domaci.hn.cz/c1-65890270-soud-zrusil-zajistovaci-prikazy-na-340-milionu-proti-opavske-firme-fau"
+        },
+        {
+          "title": "Finanční správa – stanovisko k rozsudku NSS",
+          "url": "https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2017/stanovisko-financni-spravy-k-rozsudku-nejvyssiho-spravniho-soudu-ve-veci-spolecnosti-fau-s-r-o"
+        },
+        {
+          "title": "Seznam Zprávy – vyjádření Milana Poulíčka, 19. 6. 2023",
+          "url": "https://www.seznamzpravy.cz/clanek/domaci-kauzy-babis-zaklekl-nebyl-duvod-ale-my-jsme-museli-priznal-reditel-celniku-232542"
+        },
+        {
+          "title": "HN – požadavek na odškodnění, 8. 8. 2023",
+          "url": "https://archiv.hn.cz/c1-67231950-na-fau-jsme-zaklekli-opravnene-jen-trochu-nesikovne-rika-financni-sprava-firma-po-ni-chce-miliardu"
+        },
+        {
+          "title": "NSS – rozsudek 6 Afs 255/2022-95, 4. 6. 2024",
+          "url": "https://www.zakonyprolidi.cz/judikat/nsscr/6-afs-255-2022-95"
+        },
+        {
+          "title": "HN – dopis Celní správy Schillerové, 16. 7. 2024",
+          "url": "https://archiv.hn.cz/c1-67342560-mela-schillerova-informace-ktere-mit-nemela-pravnici-upozornuji-na-dopis-od-celniku-ktery-predchazel-bdquo-zakleknuti-ldquo-na-firmu-fau"
+        },
+        {
+          "title": "ČT24 / ČTK – zprošťující rozsudek, 22. 6. 2026",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/soud-zprostil-13-lidi-a-dve-firmy-v-kauze-ctvrtmiliardoveho-kraceni-dani-374825"
+        },
+        {
+          "title": "ČT24 – stanoviska Babiše a Schillerové, 27. 9. 2026",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/kauza-fau-opozice-tepe-postup-uradu-z-doby-kdy-byl-babis-ministrem-378012"
+        },
+        {
+          "title": "ČTK – odvolání státního zástupce, 5. 10. 2026",
+          "url": "https://www.ceskenoviny.cz/zpravy/pripad-fau-miri-k-vrchnimu-souduzalobce-se-proti-zprostujicimu-rozsudku-odvolal/2883185"
+        },
+        {
+          "title": "Seznam Zprávy – prodej areálu, 23. 10. 2026",
+          "url": "https://www.seznamzpravy.cz/clanek/domaci-kauzy-novi-sousede-uprostred-babisovy-chemicky-zakleknutou-firmu-strida-jina-318308"
+        },
+        {
+          "title": "NSS – rozsudek rozšířeného senátu 9 Afs 123/2023, 3. 11. 2026",
+          "url": "https://vyhledavac.nssoud.cz/DokumentOriginal/Text/787048"
+        }
+      ],
+      "timeline": {
+        "items": [
+          [
+            "23.–30. 9. 2016",
+            "Vydání zajišťovacích příkazů a okamžitá exekuce."
+          ],
+          [
+            "11. 10. 2016",
+            "Zahájení insolvenčního řízení."
+          ],
+          [
+            "14. 12. 2016",
+            "Prohlášení konkurzu na majetek FAU."
+          ],
+          [
+            "14. 6. 2017",
+            "Krajský soud ruší příkazy Finanční správy."
+          ],
+          [
+            "27. 8. 2017",
+            "Zveřejnění Babišovy nahrávky."
+          ],
+          [
+            "30. 11. 2017",
+            "NSS potvrzuje nezákonnost příkazů Finanční správy."
+          ],
+          [
+            "28. 3. 2019",
+            "NSS potvrzuje zrušení příkazů Celní správy."
+          ],
+          [
+            "19. 6. 2023",
+            "Bývalý generální ředitel Celní správy Milan Poulíček potvrzuje, že se Babiš na případ osobně dotazoval."
+          ],
+          [
+            "4. 6. 2024",
+            "NSS v samostatném daňovém řízení potvrzuje doměření DPH."
+          ],
+          [
+            "16. 7. 2024",
+            "HN informují o dopisu s daňovými údaji FAU zaslaném Aleně Schillerové. Oslovení právníci upozornili na možné porušení mlčenlivosti."
+          ],
+          [
+            "22. 6. 2026",
+            "Soud nepravomocně zprošťuje FAU a další obžalované obžaloby."
+          ],
+          [
+            "27. 9. 2026",
+            "Schillerová uvádí, že nemá v úmyslu zahájit šetření postupu Finanční správy."
+          ],
+          [
+            "5. 10. 2026",
+            "Oznámeno odvolání státního zástupce proti zprošťujícímu rozsudku."
+          ],
+          [
+            "23. 10. 2026",
+            "Seznam Zprávy informují o prodeji areálu a dalšího majetku Eurobit Terminal za 122 milionů Kč."
+          ],
+          [
+            "3. 11. 2026",
+            "NSS potvrzuje, že zrušení příkazů samo o sobě nezakládá povinnost vrátit prostředky započtené na následně doměřenou daň."
+          ]
+        ],
+        "note": "Vývoj trestního řízení, náhrady škody a případné osobní odpovědnosti dále sledujeme.",
+        "sources": [
+          {
+            "title": "Přehrát nahrávku Andreje Babiše – zveřejněna 27. 8. 2017",
+            "url": "https://www.stream.cz/domaci-1240685-1/nasi-klekli-na-tu-fau-prerov-babis-na-nahravce-mluvi-o-firme-kterou-znicila-financni-sprava-63848163"
+          },
+          {
+            "title": "Seznam Zprávy – Babišovo následné vysvětlení, 3. 9. 2017",
+            "url": "https://www.seznamzpravy.cz/clanek/nasi-klekli-na-fau-andrej-babis-rika-jak-to-vedel-36478"
+          },
+          {
+            "title": "NSS – rozsudek 4 Afs 140/2017-54, 30. 11. 2017",
+            "url": "https://www.zakonyprolidi.cz/judikat/nsscr/4-afs-140-2017-54"
+          },
+          {
+            "title": "NSS – rozsudek 10 Afs 172/2018-42, 28. 3. 2019",
+            "url": "https://www.zakonyprolidi.cz/judikat/nsscr/10-afs-172-2018-42"
+          },
+          {
+            "title": "NSS – souhrn případu 6 Afs 39/2021-27",
+            "url": "https://www.nssoud.cz/stazeni-dokumentu?filepath=SOUDNI_VYKON%2F2021%2F0039_6Afs_2100027_20210330091706_20210330114014_prevedeno.pdf"
+          },
+          {
+            "title": "HN – souvislost s Prechezou, 22. 9. 2017",
+            "url": "https://domaci.hn.cz/c1-65890270-soud-zrusil-zajistovaci-prikazy-na-340-milionu-proti-opavske-firme-fau"
+          },
+          {
+            "title": "Finanční správa – stanovisko k rozsudku NSS",
+            "url": "https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2017/stanovisko-financni-spravy-k-rozsudku-nejvyssiho-spravniho-soudu-ve-veci-spolecnosti-fau-s-r-o"
+          },
+          {
+            "title": "Seznam Zprávy – vyjádření Milana Poulíčka, 19. 6. 2023",
+            "url": "https://www.seznamzpravy.cz/clanek/domaci-kauzy-babis-zaklekl-nebyl-duvod-ale-my-jsme-museli-priznal-reditel-celniku-232542"
+          },
+          {
+            "title": "HN – požadavek na odškodnění, 8. 8. 2023",
+            "url": "https://archiv.hn.cz/c1-67231950-na-fau-jsme-zaklekli-opravnene-jen-trochu-nesikovne-rika-financni-sprava-firma-po-ni-chce-miliardu"
+          },
+          {
+            "title": "NSS – rozsudek 6 Afs 255/2022-95, 4. 6. 2024",
+            "url": "https://www.zakonyprolidi.cz/judikat/nsscr/6-afs-255-2022-95"
+          },
+          {
+            "title": "HN – dopis Celní správy Schillerové, 16. 7. 2024",
+            "url": "https://archiv.hn.cz/c1-67342560-mela-schillerova-informace-ktere-mit-nemela-pravnici-upozornuji-na-dopis-od-celniku-ktery-predchazel-bdquo-zakleknuti-ldquo-na-firmu-fau"
+          },
+          {
+            "title": "ČT24 / ČTK – zprošťující rozsudek, 22. 6. 2026",
+            "url": "https://ct24.ceskatelevize.cz/clanek/domaci/soud-zprostil-13-lidi-a-dve-firmy-v-kauze-ctvrtmiliardoveho-kraceni-dani-374825"
+          },
+          {
+            "title": "ČT24 – stanoviska Babiše a Schillerové, 27. 9. 2026",
+            "url": "https://ct24.ceskatelevize.cz/clanek/domaci/kauza-fau-opozice-tepe-postup-uradu-z-doby-kdy-byl-babis-ministrem-378012"
+          },
+          {
+            "title": "ČTK – odvolání státního zástupce, 5. 10. 2026",
+            "url": "https://www.ceskenoviny.cz/zpravy/pripad-fau-miri-k-vrchnimu-souduzalobce-se-proti-zprostujicimu-rozsudku-odvolal/2883185"
+          },
+          {
+            "title": "Seznam Zprávy – prodej areálu, 23. 10. 2026",
+            "url": "https://www.seznamzpravy.cz/clanek/domaci-kauzy-novi-sousede-uprostred-babisovy-chemicky-zakleknutou-firmu-strida-jina-318308"
+          },
+          {
+            "title": "NSS – rozsudek rozšířeného senátu 9 Afs 123/2023, 3. 11. 2026",
+            "url": "https://vyhledavac.nssoud.cz/DokumentOriginal/Text/787048"
+          }
+        ]
+      }
+    },
+    {
       "id": "2026-12-22-babis-soudni-omluvy",
       "date": "2026-12-22",
       "archive_only": true,
