@@ -2,6 +2,320 @@
   "note": "Testovací redakční seznam; tvrzení odráží obsah odkazovaného zpravodajství, nikoli vlastní nezávislé ověření dopisu.",
   "events": [
     {
+      "id": "2026-12-23-ministerstvo-kultury-motoriste",
+      "date": "2026-12-23",
+      "archive_only": true,
+      "label": "Ministerstvo kultury pod vedením Motoristů",
+      "headline": "Personální zásahy a ztráta důvěry části kulturní veřejnosti",
+      "summary": "Období: prosinec 2025 – prosinec 2026. Během prvního roku působení Oty Klempíře v čele Ministerstva kultury došlo k personálním změnám ve významných kulturních institucích, omezení finanční podpory některých kulturních organizací a změnám dotačních podmínek. Spor mezi vedením ministerstva a částí kulturní veřejnosti vyústil v požadavek na odvolání ministra.",
+      "source": "Otevřený dopis kulturních organizací premiérovi (13. 12. 2026)",
+      "url": "https://www.culturenet.cz/stalo-se/otevreny-dopis-iniciativy-kultura-jedna-spolecne-predsedovi-vlady-k-situaci-v-ceske-kulture/",
+      "editorial_status": "Stav k 23. 12. 2026 · doloženo uvedenými zdroji",
+      "archive_sections": [
+        {
+          "heading": "Odvolávání ředitelů kulturních institucí",
+          "paragraphs": [
+            "19. 3. 2026 – Alicja Knast, ředitelka Národní galerie Praha. Ministr uvedl potřebu dalšího odborného rozvoje a posílení prestiže galerie.",
+            "2. 9. 2026 – Pavel Lazar, ředitel ostravského industriálního muzea MUSEum+. Ministerstvo uvedlo obavy o řádnou realizaci projektu a odchody klíčových pracovníků.",
+            "26. 10. 2026 – Petr Dvořák, předseda představenstva Státního fondu audiovize.",
+            "4. 12. 2026 – Kateřina Churtajeva, ředitelka Národního institutu pro kulturu, jmenovaná v červenci 2025 na šestiletý mandát. Ministr oznámil potřebu změny vedení.",
+            "7. 12. 2026 – Eduard Stehlík, ředitel Památníku Lidice."
+          ],
+          "highlights": [
+            "19. 3. 2026",
+            "2. 9. 2026",
+            "26. 10. 2026",
+            "4. 12. 2026",
+            "7. 12. 2026"
+          ]
+        },
+        {
+          "heading": "Odvolání historika Eduarda Stehlíka kvůli veřejným výrokům",
+          "paragraphs": [
+            "Ministr jako důvod uvedl Stehlíkovy veřejné výroky kritizující představitele současné vlády, v nichž hovořil o možnosti jejich budoucího souzení za vlastizradu. Premiér Andrej Babiš následně vyjádřil souhlas s jeho odvoláním.",
+            "Dne 15. prosince 2026 ministerstvo podalo na Stehlíka trestní oznámení kvůli podezření na pochybení při zadávání zakázek. Stehlík podezření odmítl a uvedl, že předchozí kontroly ministerstva žádná pochybení nezjistily.",
+            "Případ otevřel otázku hranic svobody projevu představitelů státních kulturních institucí a jejich nezávislosti na politickém vedení resortu."
+          ],
+          "highlights": [
+            "Ministr jako důvod uvedl Stehlíkovy veřejné výroky"
+          ]
+        },
+        {
+          "heading": "Omezení financování kultury",
+          "paragraphs": [
+            "Výdaje Ministerstva kultury bez prostředků EU a finančních mechanismů: 2025 – 19,66 mld. Kč; 2026 – 17,23 mld. Kč. Meziroční pokles o 2,43 miliardy Kč, tedy o 12,4 %.",
+            "Divadlo Alfred ve dvoře obdrželo místo předchozích 3 milionů přibližně 2 miliony Kč a v červnu a září 2026 zůstalo uzavřené. Některým profesionálním tanečním souborům byla snížena státní podpora přibližně o 20 %. Nižší objem peněz vedl také k rezignacím některých členů odborných dotačních komisí.",
+            "Celkový rozpočet ministerstva včetně evropských prostředků: 2025 – 21,52 mld. Kč; 2026 – 17,60 mld. Kč; 2027 – 19,29 mld. Kč. Část rozdílu souvisí s ukončováním evropských programů a mimořádného financování. Již předchozí vláda navrhovala na rok 2026 celkem 18,78 mld. Kč; konečný rozpočet je přibližně o 1,17 mld. Kč nižší."
+          ],
+          "highlights": [
+            "pokles o 2,43 miliardy Kč, tedy o 12,4 %",
+            "o 20 %",
+            "o 1,17 mld. Kč nižší"
+          ]
+        },
+        {
+          "heading": "Politický obsah a dotační podmínky",
+          "paragraphs": [
+            "Ministerstvo upravilo podmínky poskytování dotací na rok 2027. Nová pravidla omezují podporu kulturních periodik, která se pravidelně věnují politickému zpravodajství nebo komentářům.",
+            "Ministr změny zdůvodňuje snahou zabránit financování politické propagace z prostředků určených na kulturu. Zástupci kulturních organizací naopak upozorňují na riziko politického ovlivňování redakčního obsahu, ekonomického tlaku a autocenzury."
+          ],
+          "highlights": []
+        },
+        {
+          "heading": "Pozastavení filmových pobídek",
+          "paragraphs": [
+            "Dne 4. prosince 2026 Státní fond audiovize pozastavil na dobu neurčitou příjem nových žádostí o filmové pobídky. Důvodem byla kombinace mimořádného množství žádostí, chybějícího střednědobého finančního výhledu na roky 2028 a 2029 a nejistoty ohledně připravovaných legislativních změn.",
+            "Zástupci filmového průmyslu varovali před možným přesunem zahraničních produkcí do jiných zemí a ztrátou investic. Dne 21. prosince 2026 vláda schválila návrh střednědobého výhledu s částkou 2,178 miliardy Kč na každý z uvedených let. Návrh ještě podléhá schválení Poslaneckou sněmovnou."
+          ],
+          "highlights": [
+            "pozastavil na dobu neurčitou příjem nových žádostí o filmové pobídky"
+          ]
+        },
+        {
+          "heading": "Výzva k odvolání ministra",
+          "paragraphs": [
+            "13. prosince 2026 iniciativa Kultura jedná společně zveřejnila otevřený dopis premiérovi Andreji Babišovi s požadavkem na změnu vedení Ministerstva kultury. Upozornila mimo jiné na to, že ministerstvo nedodrželo termín 30. listopadu pro představení akčního plánu státní kulturní politiky.",
+            "17. prosince se zástupci přibližně 130 kulturních organizací sešli s premiérem a ministrem kultury. Na požadavku odvolání Oty Klempíře setrvali. Motoristé ministrovi vyjádřili plnou podporu; premiér přislíbil projednání situace na koaliční radě.",
+            "Ministerstvo současně oznámilo zahájení pravidelných jednání se zástupci kulturního sektoru od ledna 2027."
+          ],
+          "highlights": [
+            "130 kulturních organizací"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "ČT24 – přehled personálních změn",
+          "url": "https://ct24.ceskatelevize.cz/clanek/kultura/rok-ministra-klempire-odvolal-uz-nekolik-reditelu-kritici-chteji-i-jeho-konec-380306"
+        },
+        {
+          "title": "MK – odvolání předsedy představenstva SFA",
+          "url": "https://www.mk.gov.cz/novinky-a-media-cs-4/6617cs-odvolani-predsedy-predstavenstva-sfa"
+        },
+        {
+          "title": "ČT24 – odvolání Eduarda Stehlíka",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/klempir-odvolal-historika-stehlika-z-funkce-reditele-pamatniku-lidice-380274"
+        },
+        {
+          "title": "ČT24 – trestní oznámení a reakce Stehlíka",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/ministerstvo-kultury-podalo-trestni-oznameni-na-stehlika-380488"
+        },
+        {
+          "title": "Seznam Zprávy – změny dotačního systému",
+          "url": "https://www.seznamzpravy.cz/clanek/kultura-ministerstvo-kultury-vyhlasilo-pres-40-dotacnich-vyzev-pro-rok-2027-317658"
+        },
+        {
+          "title": "Asociace živé literatury – vyjádření k dotačním podmínkám",
+          "url": "https://advojka.cz/a2-article/ministerstvo-kultury-hodla-vyrazovat-vybrana-periodika-z-dotacniho-rizeni/"
+        },
+        {
+          "title": "Ministerstvo financí – návrh rozpočtu na rok 2026 z roku 2025",
+          "url": "https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2025/vlada-schvalila-navrh-statniho-rozpoctu-na-rok-202-61433"
+        },
+        {
+          "title": "Ministerstvo financí – rozpočet 2026 (národní zdroje, srovnání s rokem 2025)",
+          "url": "https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/snemovna-schvalila-zakon-o-statnim-rozpoctu-2026-63269"
+        },
+        {
+          "title": "Ministerstvo financí – rozpočet 2027 (včetně evropských prostředků)",
+          "url": "https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/poslanecka-snemovna-schvalila-statni-rozpocet-na-r-66085"
+        },
+        {
+          "title": "Státní fond audiovize – pozastavení příjmu žádostí",
+          "url": "https://sfa.gov.cz/data/article/2026/12/Vyjadreni-SFA-k-zastaveni-prijmu-zadosti-o-zapis-pobidkoveho-projektu.pdf"
+        },
+        {
+          "title": "Vláda – výsledek jednání 21. 12. 2026, bod 36",
+          "url": "https://vlada.gov.cz/cz/media-centrum/aktualne/vysledky-jednani-vlady-21--prosince-2026-230784/"
+        },
+        {
+          "title": "ČTK – střednědobé výhledy fondu",
+          "url": "https://www.ceskenoviny.cz/zpravy/2918488"
+        },
+        {
+          "title": "Otevřený dopis kulturních organizací",
+          "url": "https://www.culturenet.cz/stalo-se/otevreny-dopis-iniciativy-kultura-jedna-spolecne-predsedovi-vlady-k-situaci-v-ceske-kulture/"
+        },
+        {
+          "title": "HN – jednání s premiérem a stanovisko Motoristů",
+          "url": "https://domaci.hn.cz/c1-67975230-klempir-nemuze-pokracovat-ve-funkci-rikaji-zastupci-kulturnich-organizaci-babis-chce-vec-resit-na-koalicni-rade"
+        },
+        {
+          "title": "MK – výzva k zapojení do pracovních skupin",
+          "url": "https://www.mk.gov.cz/novinky-a-media-cs-4/6631cs-vyzva-ministerstva-kultury-k-zapojeni-do-oborovych-pracovnich-skupin"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-ministerstvo-zivotniho-prostredi-motoriste",
+      "date": "2026-12-23",
+      "archive_only": true,
+      "label": "Ministerstvo životního prostředí pod vedením Motoristů",
+      "headline": "Oslabování odborných kapacit a změny ve vedení institucí",
+      "summary": "Období: prosinec 2025 – prosinec 2026. Po převzetí Ministerstva životního prostředí Motoristy došlo k rozsáhlým organizačním změnám, snižování počtu zaměstnanců, omezení financování některých oblastí ochrany přírody a personálním změnám v podřízených institucích. Před negativními dopady varují zaměstnanci resortu, vědecké společnosti a ekologické organizace.",
+      "source": "Reportéři ČT – odchody odborníků a chaos (8. 12. 2026)",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/odchody-odborniku-a-chaos-reporteri-ct-mapovali-rok-motoristu-v-cele-zivotniho-prostredi-380291",
+      "editorial_status": "Stav k 23. 12. 2026 · doloženo uvedenými zdroji",
+      "archive_sections": [
+        {
+          "heading": "Zrušení sekce ochrany klimatu",
+          "paragraphs": [
+            "18. prosince 2025 oznámil pověřený ministr Petr Macinka zrušení sekce ochrany klimatu v rámci nové organizační struktury od 1. ledna 2026. Ministerstvo v únoru 2026 uvedlo, že agendy zrušených útvarů byly převedeny do jiných částí organizační struktury a nadále jsou vykonávány."
+          ],
+          "highlights": []
+        },
+        {
+          "heading": "Rozsah personálních změn",
+          "paragraphs": [
+            "Podle údajů MŽP zveřejněných 19. října 2026 bylo zrušeno 94 systemizovaných pracovních míst, vytvořeno 29 nových. Čistý úbytek: 65 systemizovaných míst. Zanikly dvě sekce, dvanáct odborů a jedenáct oddělení; část byla nahrazena či reorganizována.",
+            "Skutečný počet úvazků: 704 k 1. lednu 2026 a 662,5 na začátku října, tedy úbytek 41,5 úvazku.",
+            "Odchody zaměstnanců: 70 za celý rok 2024; 73 za celý rok 2025; 95 od začátku roku 2026 do 7. října. Za zhruba devět měsíců tak resort opustilo více zaměstnanců než v kterémkoli ze dvou předchozích celých let. Ne každý odchod znamenal propuštění. Část míst byla znovu obsazena.",
+            "Ministerstvo změny zdůvodňuje především rozpočtovými omezeními."
+          ],
+          "highlights": [
+            "94 systemizovaných pracovních míst",
+            "65 systemizovaných míst",
+            "úbytek 41,5 úvazku",
+            "95 od začátku roku 2026 do 7. října"
+          ]
+        },
+        {
+          "heading": "Snížení rozpočtu z národních zdrojů",
+          "paragraphs": [
+            "Výdaje bez prostředků EU a finančních mechanismů: 2025 – 7,66 mld. Kč; 2026 – 4,93 mld. Kč. Meziroční pokles o 2,73 miliardy Kč, tedy o 35,7 %.",
+            "Celkový rozpočet včetně evropských prostředků: 2025 – 21,34 mld. Kč; 2026 – 20,43 mld. Kč; 2027 – 20,88 mld. Kč. Původní návrh předchozí vlády na rok 2026 počítal s 20,96 mld. Kč. Konečný rozpočet byl oproti němu přibližně o 531 milionů Kč nižší."
+          ],
+          "highlights": [
+            "pokles o 2,73 miliardy Kč, tedy o 35,7 %",
+            "o 531 milionů Kč nižší"
+          ]
+        },
+        {
+          "heading": "9. března 2026 – změna vedení KRNAP",
+          "paragraphs": [
+            "Ministr Igor Červený odvolal po vzájemné dohodě dlouholetého ředitele Robina Böhnische, který Správu Krkonošského národního parku vedl od roku 2018. Konkrétní důvody odchodu nebyly zveřejněny. Následně byl do čela správy jmenován Petr Moravec, odborník na lesní těžbu a těžební technologie."
+          ],
+          "highlights": []
+        },
+        {
+          "heading": "18. června 2026 – jmenování sponzora Motoristů do čela ČIŽP",
+          "paragraphs": [
+            "Ministr Červený jmenoval ředitelem České inspekce životního prostředí Mgr. Pavla Straku, právníka a realitního podnikatele. V roce 2025 kandidoval ve volbách do Sněmovny na 5. místě jihomoravské kandidátky Motoristů. Podle Obnovitelně.cz straně v září 2025 poskytl dva dary po 100 000 Kč, celkem 200 000 Kč.",
+            "Vzdělání: podle oficiálního životopisu ČIŽP studoval právo na Masarykově univerzitě v Brně a studium dokončil v Bratislavě. Titul Mgr. Profesní praxe: právnické a vedoucí pozice v soukromých firmách, práce pro mezinárodní advokátní kancelář v Bratislavě (správní právo, mezinárodní transakce a obnovitelné zdroje energie), vedení právního oddělení a působení ve vedení realitní společnosti.",
+            "Výběrové řízení: první řízení skončilo bez výběru uchazeče; ve druhém jej čtyřčlenná komise doporučila jako nejvhodnějšího ze šesti kandidátů. Ministr vyzdvihl zkušenosti ve správním právu a právu životního prostředí.",
+            "Co životopis nedokládá: konkrétní délku a rozsah odborné praxe v ochraně přírody, zkušenosti s výkonem environmentální inspekce, veřejnou správou nebo řízením státního kontrolního úřadu. Zveřejněné údaje nedovolují samostatně posoudit splnění všech kvalifikačních předpokladů. Nelze z nich ale vyvozovat, že Straka zákonné požadavky nesplnil.",
+            "Ekologické organizace vyjádřily obavy o odborné vedení a nezávislost inspekce, která má kontrolovat dodržování právních předpisů v oblasti životního prostředí."
+          ],
+          "highlights": [
+            "celkem 200 000 Kč",
+            "Vzdělání:",
+            "Profesní praxe:",
+            "Co životopis nedokládá:"
+          ]
+        },
+        {
+          "heading": "3. listopadu 2026 – odvolání náměstků KRNAP",
+          "paragraphs": [
+            "Nový ředitel Petr Moravec odvolal dva dlouholeté náměstky, Jakuba Kašpara a Luďka Khola. Personální změny a nejistota ohledně dalšího směřování parku vedly k vyhlášení stávkové pohotovosti odborářů. Moravec uvedl, že má jinou představu o fungování náměstků."
+          ],
+          "highlights": []
+        },
+        {
+          "heading": "17. prosince 2026 – nahrazení vědecké rady MŽP",
+          "paragraphs": [
+            "Ministr představil novou Radu pro výzkum, vývoj a inovace, která nahrazuje dosavadní vědeckou radu. Z původních 26 členů pokračuje v nové 28členné radě pouze jeden, zaměstnanec ministerstva Jan Kříž.",
+            "Nová rada zahrnuje vedle vědců rovněž zástupce podnikatelských organizací, samospráv a státní správy. Ministr změnu zdůvodňuje potřebou většího praktického využití výzkumu. Kritici upozorňují na možné oslabení nezávislé odborné oponentury."
+          ],
+          "highlights": [
+            "pouze jeden"
+          ]
+        },
+        {
+          "heading": "Dopady na fungování ministerstva",
+          "paragraphs": [
+            "Reportéři ČT 8. prosince 2026 přinesli výpovědi současných i bývalých zaměstnanců o problémech s fungováním resortu. Podle zjištění reportáže ministerstvo v některých případech nestíhá včas vydávat povolení k přeshraniční přepravě odpadů; prostředky vyčleněné na program obnovy přirozených funkcí krajiny klesly ze 700 milionů Kč na nulu.",
+            "Respondenti varují, že nedostatek odborných kapacit může ohrozit plnění závazků ČR vůči EU a čerpání evropských prostředků. Potenciální ztráty v řádu desítek miliard korun představují riziko, nikoli již vzniklou a potvrzenou škodu. Ministr kritiku odmítá a tvrdí, že ministerstvo své povinnosti plní."
+          ],
+          "highlights": [
+            "ze 700 milionů Kč na nulu"
+          ]
+        },
+        {
+          "heading": "Výzva vědeckých společností premiérovi",
+          "paragraphs": [
+            "20. listopadu 2026 zaslalo devět odborných společností sdružujících přibližně 10 000 odborníků a zájemců o přírodu společné stanovisko premiérovi Andreji Babišovi. Upozornily na oslabování odborných institucí, nejistotu financování péče o krajinu a narušování kontinuity ochrany přírody. Požadují zachování odborných kapacit, nezávislé odborné rozhodování a řádné plnění povinností státu.",
+            "14. prosince 2026 vyzvala organizace Greenpeace premiéra Andreje Babiše k odvolání ministra Červeného."
+          ],
+          "highlights": [
+            "devět odborných společností",
+            "10 000 odborníků a zájemců o přírodu"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "MŽP – oficiální odpověď k organizačním změnám (3. 2. 2026)",
+          "url": "https://mzp.gov.cz/system/files/2026-03/MZP_2026_290_353_odpoved-260203.pdf"
+        },
+        {
+          "title": "Obnovitelně.cz – MŽP přiznalo rozsah reorganizace",
+          "url": "https://www.obnovitelne.cz/clanek/4918/desitky-mist-zmizely-lide-odchazeji-mzp-priznalo-rozsah-reorganizace"
+        },
+        {
+          "title": "Ministerstvo financí – návrh rozpočtu na rok 2026 z roku 2025",
+          "url": "https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2025/vlada-schvalila-navrh-statniho-rozpoctu-na-rok-202-61433"
+        },
+        {
+          "title": "Ministerstvo financí – rozpočet 2026 (národní zdroje, srovnání s rokem 2025)",
+          "url": "https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/snemovna-schvalila-zakon-o-statnim-rozpoctu-2026-63269"
+        },
+        {
+          "title": "Ministerstvo financí – rozpočet 2027 (včetně evropských prostředků)",
+          "url": "https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/poslanecka-snemovna-schvalila-statni-rozpocet-na-r-66085"
+        },
+        {
+          "title": "ČT24 – odvolání Robina Böhnische",
+          "url": "https://ct24.ceskatelevize.cz/clanek/regiony/kralovehradecky-kraj/reditel-krnap-robin-bohnisch-po-dohode-s-ministrem-zivotniho-prostredi-konci-371123"
+        },
+        {
+          "title": "ČIŽP – oficiální životopis Pavla Straky (PDF)",
+          "url": "https://www.cizp.gov.cz/sites/cizp.cz/files/2026-06/Straka%20Pavel_0.pdf"
+        },
+        {
+          "title": "ČT24 – jmenování Pavla Straky a výběrové řízení",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/reditelem-cizp-se-stal-volebni-kandidat-motoristu-pavel-straka-374696"
+        },
+        {
+          "title": "Obnovitelně.cz – kandidatura a sponzorské dary",
+          "url": "https://www.obnovitelne.cz/clanek/4744/novy-reditel-cizp-sponzoroval-motoristy-co-dalsiho-o-nem-vime"
+        },
+        {
+          "title": "iROZHLAS – odvolání náměstků KRNAP",
+          "url": "https://www.irozhlas.cz/zpravy-domov/reditel-spravy-krkonosskeho-narodniho-parku-petr-moravec-odvolal-sve-dva_2611040614_tkp"
+        },
+        {
+          "title": "ČT24 – nová rada MŽP",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/brifink-ministra-cerveneho-k-fungovani-vedecke-rady-na-mzp-380558"
+        },
+        {
+          "title": "Související archivní záznam – Obměna vědecké rady MŽP",
+          "url": "https://abysenezapomnelo.cz/nahled/?hledat=Obm%C4%9Bna%20v%C4%9Bdeck%C3%A9%20rady%20M%C5%BDP#clanky"
+        },
+        {
+          "title": "Přehrát videoreportáž Reportérů ČT",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/odchody-odborniku-a-chaos-reporteri-ct-mapovali-rok-motoristu-v-cele-zivotniho-prostredi-380291"
+        },
+        {
+          "title": "Česká společnost ornitologická – společné stanovisko vědeckých společností",
+          "url": "https://www.birdlife.cz/stat-nesmi-rezignovat-na-ochranu-prirody-upozornuji-odborne-spolecnosti-a-vyzyvaji-vladu-k-odpovednosti/"
+        },
+        {
+          "title": "Greenpeace – výzva k odvolání ministra",
+          "url": "https://www.greenpeace.org/czech/tiskova-zprava/25713/rozklad-ochrany-prirody-policejni-vysetrovani-pochybne-personalni-kroky-greenpeace-vyzyva-premiera-babise-aby-odvolal-ministra-cerveneho/"
+        }
+      ]
+    },
+    {
       "id": "2016-09-23-fau-babis",
       "date": "2016-09-23",
       "published_at": "2026-12-23",
