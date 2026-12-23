@@ -2,6 +2,241 @@
   "note": "Testovací redakční seznam; tvrzení odráží obsah odkazovaného zpravodajství, nikoli vlastní nezávislé ověření dopisu.",
   "events": [
     {
+      "id": "2026-12-23-ministerstvo-obrany-spd",
+      "date": "2026-12-23",
+      "archive_only": true,
+      "label": "Ministerstvo obrany pod vedením SPD",
+      "headline": "Oslabování obranyschopnosti České republiky pod vedením SPD",
+      "summary": "V době pokračující ruské agrese proti Ukrajině, rostoucích bezpečnostních hrozeb a snahy evropských států posilovat vlastní obranyschopnost se české Ministerstvo obrany potýká s rozpočtovými omezeními, kontroverzními personálními změnami a kritikou ze strany prezidenta republiky i našich spojenců.",
+      "source": "Vláda ČR – hodnocení prvního roku vládnutí (prosinec 2026)",
+      "url": "https://vlada.gov.cz/assets/media-centrum/aktualne/Plneni-programoveho-prohlaseni-vlady-za-rok-2026.pdf",
+      "editorial_status": "Stav k 23. 12. 2026 · doloženo uvedenými zdroji; podezření z účelových personálních změn nejsou prokázána",
+      "archive_sections": [
+        {
+          "heading": "1. Snižování plánovaných výdajů na obranu",
+          "paragraphs": [
+            "Ministrem obrany se 15. prosince 2025 stal Jaromír Zůna, nominovaný hnutím SPD.",
+            "Současná vláda snížila plánovaný rozpočet Ministerstva obrany na rok 2026 oproti návrhu předchozí vlády o 21 miliard Kč.",
+            "Ministerstvo tento krok zdůvodnilo zejména odložením financování připravovaných modernizačních projektů do následujícího roku.",
+            "V prosinci 2026 přitom samotná vláda ve svém hodnocení prvního roku vládnutí odhadla celkové letošní obranné výdaje pouze na 1,79 % HDP.",
+            "Generální tajemník NATO Mark Rutte následně upozornil premiéra Andreje Babiše, že podle aliančního odhadu bude Česká republika s výdaji ve výši 1,86 % HDP na posledním místě v NATO.",
+            "Pro rok 2027 vláda plánuje výdaje na obranu ve výši 2,04 % HDP. Údaje české vlády a NATO vycházejí z odlišných metodik a jde o odhady, nikoli konečné roční čerpání."
+          ],
+          "highlights": [
+            "o 21 miliard Kč",
+            "1,79 % HDP",
+            "1,86 % HDP",
+            "na posledním místě v NATO",
+            "2,04 % HDP"
+          ]
+        },
+        {
+          "heading": "2. Omezení rozvoje Vojenského zpravodajství",
+          "paragraphs": [
+            "Rozpočtové škrty zasáhly také Vojenské zpravodajství. Rozpočet na rok 2026 – návrh ze srpna 2025 za Fialovy vlády: 9,024 mld. Kč; schválený rozpočet za Babišovy vlády: 7,933 mld. Kč. Rozdíl: −1,091 mld. Kč (−12,1 %). Jde o porovnání původního návrhu a schváleného rozpočtu, nikoli skutečných meziročních výdajů.",
+            "Ministerstvo obrany potvrdilo, že úspory zasáhly také provozní výdaje této zpravodajské služby.",
+            "V červnu 2026 došlo rovněž k výměně vedení technické sekce Vojenského zpravodajství. Generála Václava Žida nahradil plukovník Jan Bouda. Politická motivace této změny nebyla doložena.",
+            "Ředitelem Vojenského zpravodajství nadále zůstává Petr Bartovský, jmenovaný ještě za předchozí vlády."
+          ],
+          "highlights": [
+            "9,024 mld. Kč",
+            "7,933 mld. Kč",
+            "−1,091 mld. Kč (−12,1 %)"
+          ]
+        },
+        {
+          "heading": "3. Odchody a odvolávání zkušených generálů",
+          "paragraphs": [
+            "V průběhu roku 2026 došlo k několika významným personálním změnám v Armádě ČR.",
+            "Miroslav Feix – ukončil služební poměr.",
+            "Roman Hyťha – skončil v armádě poté, co mu NBÚ nevydal novou bezpečnostní prověrku. Řízení bylo zahájeno ještě za předchozí vlády.",
+            "Miroslav Hofírek – byl přeřazen na jinou funkci; jeho bezpečnostní prověrka je podle médií přezkoumávána.",
+            "Radek Haratek – byl odvolán z velení informačních a kybernetických sil.",
+            "Jedná se o zkušené důstojníky, kteří působili mimo jiné ve speciálních silách, zahraničních misích či západních vojenských strukturách.",
+            "Bývalý náčelník Generálního štábu Karel Řehka upozornil na podezření z možného zneužívání bezpečnostních prověrek k odstraňování nepohodlných osob.",
+            "NBÚ toto podezření odmítá. Politická motivace jednotlivých případů dosud nebyla prokázána a Ministerstvo obrany odmítá tvrzení o účelovém odstraňování generálů."
+          ],
+          "highlights": [
+            "Miroslav Feix",
+            "Roman Hyťha",
+            "Miroslav Hofírek",
+            "Radek Haratek",
+            "Politická motivace jednotlivých případů dosud nebyla prokázána"
+          ]
+        },
+        {
+          "heading": "4. Náměstci ministra bez bezpečnostních prověrek",
+          "paragraphs": [
+            "Zatímco někteří zkušení armádní důstojníci čelí přezkoumávání bezpečnostních prověrek, dva političtí náměstci ministra obrany sami podle naposledy zveřejněných informací potřebnou prověrkou dlouhodobě nedisponují.",
+            "Jedná se o Radovana Vícha (SPD) a Reného Schreiera (za ANO).",
+            "Dne 27. října 2026 ministr Zůna na jednání Výboru pro obranu podle médií avizoval, že oba náměstci získají prověrky do konce listopadu.",
+            "Ještě 7. prosince však ministerstvo potvrdilo, že bezpečnostní řízení nebyla ukončena.",
+            "Předseda senátního výboru pro zahraniční věci, obranu a bezpečnost Pavel Fischer proto požádal ministra o vysvětlení.",
+            "Zvláště znepokojivé je vyjádření náměstka Radovana Vícha pro Radiožurnál, který v souvislosti s otázkou bezpečnostních rizik uvedl: „Tady žádná hybridní válka není.“",
+            "Takový postoj je v rozporu s dlouhodobými varováními českých bezpečnostních institucí před nepřátelským působením cizích mocností."
+          ],
+          "highlights": [
+            "Radovana Vícha (SPD)",
+            "Reného Schreiera (za ANO)",
+            "„Tady žádná hybridní válka není.“"
+          ]
+        },
+        {
+          "heading": "5. Zpomalení modernizace armády",
+          "paragraphs": [
+            "Dne 2. listopadu 2026 schválila vláda novou Koncepci výstavby Armády ČR do roku 2040.",
+            "Samotná koncepce přitom upozorňuje, že při plánované úrovni financování bude možné do roku 2030 rozvíjet vojenské schopnosti pouze v omezeném rozsahu.",
+            "Také náčelník Generálního štábu Miroslav Hlaváč při projednávání rozpočtu upozornil na zpomalení rozvoje schopností armády."
+          ],
+          "highlights": [
+            "do roku 2030 rozvíjet vojenské schopnosti pouze v omezeném rozsahu",
+            "zpomalení rozvoje schopností armády"
+          ]
+        },
+        {
+          "heading": "6. Kritika prezidenta republiky",
+          "paragraphs": [
+            "Prezident Petr Pavel na konci listopadu 2026 označil působení ministra Zůny v poslední době za destruktivní a škodící České republice.",
+            "Kritizoval zejména personální změny, fungování ministerstva a vliv politického náměstka Radovana Vícha.",
+            "Dne 4. prosince 2026 se situací zabýval také premiér Andrej Babiš. Podle něj by měl ministr věnovat více času řízení resortu.",
+            "Předseda SPD Tomio Okamura případnou výměnu ministra odmítl."
+          ],
+          "highlights": [
+            "destruktivní a škodící České republice"
+          ]
+        },
+        {
+          "heading": "7. Nedostatečné výsledky parlamentní kontroly",
+          "paragraphs": [
+            "Odpovědnost za kontrolu fungování resortu obrany nese také Poslanecká sněmovna.",
+            "Významné kontrolní funkce zastávají představitelé opozice: Josef Flek (STAN) – předseda Výboru pro obranu; Jana Černochová (ODS) – předsedkyně Výboru pro bezpečnost.",
+            "Oba jsou současně členy Stálé komise pro kontrolu činnosti Vojenského zpravodajství.",
+            "Přesto docházelo k odkládání jednání obranného výboru kvůli nepřítomnosti ministra. Dne 10. září 2026 na tuto situaci upozornila ve Sněmovně sama Jana Černochová.",
+            "Oba opoziční poslanci opakovaně kritizovali rozpočtové škrty a vznášeli dotazy na vedení resortu. Veřejně dostupné informace však zatím neumožňují doložit, že parlamentní kontrola vedla k dostatečnému objasnění všech kontroverzních personálních změn a podezření souvisejících s bezpečnostními prověrkami.",
+            "Kontrolní úloha opozice by neměla končit veřejnou kritikou. Musí směřovat také k důslednému vyžadování odpovědí, prověřování rozhodnutí vlády a využívání dostupných parlamentních nástrojů."
+          ],
+          "highlights": [
+            "Josef Flek (STAN)",
+            "Jana Černochová (ODS)",
+            "Kontrolní úloha opozice by neměla končit veřejnou kritikou."
+          ]
+        },
+        {
+          "heading": "Závěr",
+          "paragraphs": [
+            "V době rostoucích bezpečnostních hrozeb potřebuje Česká republika stabilní, odborně řízené a dostatečně financované ministerstvo obrany.",
+            "Omezování plánovaných investic, ztráta zkušených odborníků, nejasnosti kolem bezpečnostních prověrek a nedostatečně účinná parlamentní kontrola představují závažná rizika.",
+            "Bezpečnost České republiky nesmí být podřízena stranickým zájmům ani osobním sporům. Její ochrana je odpovědností vlády i parlamentu."
+          ],
+          "highlights": [
+            "Bezpečnost České republiky nesmí být podřízena stranickým zájmům ani osobním sporům. Její ochrana je odpovědností vlády i parlamentu."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vláda ČR – oficiální hodnocení prvního roku vlády, výdaje na obranu 1,79 % HDP",
+          "url": "https://vlada.gov.cz/assets/media-centrum/aktualne/Plneni-programoveho-prohlaseni-vlady-za-rok-2026.pdf"
+        },
+        {
+          "title": "Ministerstvo obrany – rozpočet 2026 a vyčíslení úspor",
+          "url": "https://mocr.mo.gov.cz/informacni-servis/zpravodajstvi/zakladni-informace-k-rozpoctu-mo-na-rok-2026-262251"
+        },
+        {
+          "title": "Ministerstvo financí – návrh rozpočtu 2026 ze srpna 2025, příloha č. 4",
+          "url": "https://mf.gov.cz/assets/attachments/2025-08-31_SR-2026-C-05-navrh-zakona-o-SR-priloha-4.pdf"
+        },
+        {
+          "title": "Ministerstvo financí – schválené rozpočtové ukazatele 2026, 11. 3. 2026",
+          "url": "https://mf.gov.cz/assets/attachments/2026-03-11_P04-Priloha-k-navrhu-zakona-o-SR-2026-PSP-11-03-2026.pdf"
+        },
+        {
+          "title": "MF – schválený státní rozpočet 2027",
+          "url": "https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/poslanecka-snemovna-schvalila-statni-rozpocet-na-r-66085"
+        },
+        {
+          "title": "ČT24 – Rutteho kritika českých výdajů (16. 12. 2026)",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/cesko-bude-letos-nejhorsi-v-nato-napsal-rutte-babisovi-380540"
+        },
+        {
+          "title": "iROZHLAS – změna vedení technické sekce Vojenského zpravodajství",
+          "url": "https://www.irozhlas.cz/zpravy-domov/pohyb-v-cele-vojenske-tajne-sluzby-na-misi-vyrazi-general-ktery-ridil-kyberudery_2606210500_hrk"
+        },
+        {
+          "title": "Vojenské zpravodajství – vedení služby",
+          "url": "https://vzcr.gov.cz/kdo-jsme-35"
+        },
+        {
+          "title": "HlídacíPes – prověrky a personální změny v armádě",
+          "url": "https://hlidacipes.org/proverka-jako-zbran-na-dustojniky-z-armady-mizi-lide-z-okruhu-karla-rehky/"
+        },
+        {
+          "title": "Seznam Zprávy – generálové, vyjádření Řehky a reakce NBÚ (14. 12. 2026)",
+          "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-prozapadni-specialove-z-vysokych-postu-v-armade-mizi-lide-spojeni-s-rehkou-322664"
+        },
+        {
+          "title": "MO – stanovisko k odchodu Miroslava Feixe",
+          "url": "https://mocr.mo.gov.cz/informacni-servis/na-pravou-miru/na-pravou-miru-k-ukonceni-sluzebniho-pomeru-generala-miroslava-feixe-v-armade-cr-267087/"
+        },
+        {
+          "title": "MO – stanovisko k přeřazení Miroslava Hofírka",
+          "url": "https://mocr.mo.gov.cz/informacni-servis/zpravodajstvi/pravda-o-ustanoveni-generala-miroslava-hofirka-do-funkce-zastupce-velitele-pozemnich-sil-267141/"
+        },
+        {
+          "title": "iROZHLAS – chybějící prověrky náměstků a výrok Vícha (9. 11. 2026)",
+          "url": "https://www.irozhlas.cz/zpravy-domov/sedm-ministerskych-namestku-stale-nema-bezpecnostni-proverku-ceka-hlavne-obrana_2611090500_nel"
+        },
+        {
+          "title": "CONTROL – prověrky náměstků a vyjádření ministerstva (8. 12. 2026)",
+          "url": "https://www.boldnews.cz/zunuv-slib-neplati-namestci-vich-a-schreier-jsou-dal-bez-proverky"
+        },
+        {
+          "title": "Pavel Fischer – dopis ministrovi obrany",
+          "url": "https://www.pavelfischer.cz/21396-fischer-zada-ministra-obrany-o-informace-k-bezpecnostnim-proverkam-jeho-namestku/"
+        },
+        {
+          "title": "Ministerstvo obrany – koncepce výstavby armády 2040",
+          "url": "https://ikp.mo.gov.cz/aktualita/vlada-schvalila-novou-koncepci-vystavby-armady-cr-do-roku-2040"
+        },
+        {
+          "title": "Koncepce výstavby Armády ČR 2040 – oficiální dokument, kapitola 6",
+          "url": "https://www.mo.gov.cz/assets/dokumenty-a-legislativa/dokumenty/299_26_kvacr_aktualizace_rijen_v2_final_hires.pdf"
+        },
+        {
+          "title": "CZ DEFENCE – projednání rozpočtu 2027, vyjádření náčelníka GŠ a postoj opozice",
+          "url": "https://www.czdefence.cz/clanek/ministr-obrany-pred-cleny-vyboru-pro-obranu-hajil-navrh-rozpoctu-na-rok-2027"
+        },
+        {
+          "title": "ČT24 – schůzka premiéra s prezidentem a kritika ministra (4. 12. 2026)",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/pavel-bude-jednat-s-babisem-resit-maji-antimonopolni-urad-ci-bezpecnost-380194"
+        },
+        {
+          "title": "HN – Okamura odmítá výměnu ministra Zůny",
+          "url": "https://archiv.hn.cz/c1-67969360-konec-ministra-zuny-na-obrane-v-zadnem-pripade-rekl-sef-spd-okamura"
+        },
+        {
+          "title": "Poslanecká sněmovna – funkce Jany Černochové",
+          "url": "https://www.psp.cz/sqw/detail.sqw?id=5903&o=10"
+        },
+        {
+          "title": "Poslanecká sněmovna – funkce Josefa Fleka",
+          "url": "https://www.psp.cz/sqw/detail.sqw?id=6750"
+        },
+        {
+          "title": "Poslanecká sněmovna – stenozáznam vystoupení Černochové, 10. 9. 2026",
+          "url": "https://psp.cz/eknih/2025ps/stenprot/030schuz/bqbs/b10718901.htm"
+        },
+        {
+          "title": "Novinky – odložená jednání výboru a vysvětlení Josefa Fleka",
+          "url": "https://www.novinky.cz/clanek/domaci-zuna-ma-letet-do-ciny-okamura-tam-byl-nedavno-poslanci-z-obranneho-vyboru-jsou-nastvani-40595251"
+        },
+        {
+          "title": "Security Magazín – projednávání rozpočtu 2026 a kritika Fleka a Černochové",
+          "url": "https://www.securitymagazin.cz/defence/vybor-pro-obranu-rozpocet-mo-2026-1404074047.html"
+        }
+      ]
+    },
+    {
       "id": "2026-12-23-neopravnena-cinnost-pro-cizi-moc",
       "date": "2026-12-23",
       "label": "§ 318a trestního zákoníku",
