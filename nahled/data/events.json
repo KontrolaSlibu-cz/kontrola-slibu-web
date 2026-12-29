@@ -2,6 +2,97 @@
   "note": "Testovací redakční seznam; tvrzení odráží obsah odkazovaného zpravodajství, nikoli vlastní nezávislé ověření dopisu.",
   "events": [
     {
+      "id": "2026-12-01-stavebni-zakon-ustavni-soud",
+      "date": "2026-12-01",
+      "event_updated_at": "2026-12-21",
+      "label": "Stavební zákon",
+      "headline": "Novela stavebního zákona napadena u Ústavního soudu",
+      "summary": "Dne 1. prosince 2026 podalo 49 senátorů napříč politickými kluby, včetně senátorů ANO, návrh na zrušení novely stavebního zákona č. 215/2026 Sb. Prezident novelu podepsal navzdory výhradám. Andrej Babiš následně slíbil stavební povolení na rodinný dům do 30 dnů.",
+      "source": "Ústavní soud – Pl. ÚS 31/26",
+      "url": "https://usoud.cz/projednavane-plenarni-veci?cHash=c7872bf79dc65eabd75136006c3f7b86&tx_odroom%5Bdetail%5D=6215",
+      "editorial_status": "Stav k 28. 12. 2026 – rozhodnutí ve věci samé dosud nedoloženo",
+      "archive_sections": [
+        {
+          "heading": "Výhrady senátorů",
+          "paragraphs": [
+            "Novelu předložili poslanci koalice ANO, SPD a Motoristů. Senát ji zamítl, Sněmovna jeho stanovisko 9. září 2026 přehlasovala.",
+            "Senátoři požadují zrušení celé novely kvůli způsobu přijetí, případně vybraných ustanovení v 18 okruzích. Namítají nedostatky legislativního procesu, oslabení postavení obcí a závaznosti územních plánů, omezení ochrany vlastníků sousedních nemovitostí, rozšíření možností vyvlastnění, omezení soudního přezkumu a možné zvýhodnění velkých investorů.",
+            "Výhrady se týkají také fikce souhlasu (nečinnost ve stanovené lhůtě se za zákonných podmínek považuje za souhlas) a fikce povolení (za zákonem stanovených podmínek může povolení vzniknout uplynutím lhůty). Jde o námitky navrhovatelů, nikoli závěry soudu."
+          ],
+          "highlights": []
+        },
+        {
+          "heading": "Stanovisko prezidenta Petra Pavla",
+          "paragraphs": [
+            "Prezident novelu podepsal 17. září 2026 přesto, že měl výhrady k jejímu obsahu i způsobu přijetí. Pražský hrad upozornil zejména na rozšíření fikce souhlasu, zjednodušení podmínek dodatečného povolování černých staveb a možné oslabení ochrany veřejných zájmů."
+          ],
+          "highlights": [
+            "přesto, že měl výhrady k jejímu obsahu i způsobu přijetí"
+          ]
+        },
+        {
+          "heading": "Stanovisko vlády a slib premiéra",
+          "paragraphs": [
+            "Koalice očekává zrychlení výstavby a zjednodušení povolovacích procesů podle principu jednoho úřadu, jednoho řízení a jednoho razítka.",
+            "Dne 14. prosince 2026 při hodnocení prvního roku vládnutí Andrej Babiš uvedl: „pokud někdo bude chtít si postavit rodinný domek, tak získá povolení do 30 dnů a bude tam jen jedno razítko“. Uvedl také, že od 1. ledna 2028 bude možné stavět objekty do 60 m² bez povolení; podrobné podmínky nerozvedl.",
+            "Podle § 196 dosavadního stavebního zákona č. 283/2021 Sb. již existovala lhůta 30 dnů pro rozhodnutí o jednoduché stavbě a 60 dnů v ostatních případech, s možností zákonného prodloužení. Samotná třicetidenní zákonná lhůta tedy není novinkou současné reformy. Rozhodující bude skutečná délka povolování v praxi."
+          ],
+          "highlights": [
+            "získá povolení do 30 dnů",
+            "Samotná třicetidenní zákonná lhůta tedy není novinkou současné reformy."
+          ]
+        },
+        {
+          "heading": "Časová osa",
+          "paragraphs": [
+            "9. 9. 2026 – Sněmovna přehlasovala Senát.",
+            "17. 9. 2026 – Prezident novelu podepsal.",
+            "18. 11. 2026 – Vyhlášení novely ve Sbírce zákonů.",
+            "1. 12. 2026 – Účinnost vybraných ustanovení a podání návrhu 49 senátorů.",
+            "14. 12. 2026 – Babišův slib povolení do 30 dnů.",
+            "21. 12. 2026 – Vláda schválila vstup do řízení před Ústavním soudem.",
+            "1. 1. 2027 – Obecná účinnost novely; další vybraná ustanovení od 1. 1. 2028."
+          ],
+          "highlights": []
+        },
+        {
+          "heading": "Aktuální stav",
+          "paragraphs": [
+            "Ústavní soud vede řízení pod spisovou značkou Pl. ÚS 31/26. Soudcem zpravodajem je Josef Baxa. K 28. prosinci 2026 nebylo doloženo rozhodnutí ve věci samé. Samotné podání návrhu účinnost zákona nepozastavuje."
+          ],
+          "highlights": [
+            "Pl. ÚS 31/26"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Ústavní soud – evidence řízení",
+          "url": "https://usoud.cz/projednavane-plenarni-veci?cHash=c7872bf79dc65eabd75136006c3f7b86&tx_odroom%5Bdetail%5D=6215"
+        },
+        {
+          "title": "Pražský hrad – stanovisko prezidenta",
+          "url": "https://www.hrad.cz/cs/pro-media/tiskove-zpravy/aktualni-tiskove-zpravy/prezident-republiky-podepsal-dva-zakony-a-jeden-vratil-poslanecke-snemovne-19554"
+        },
+        {
+          "title": "Úřad vlády – tisková konference 14. 12. 2026",
+          "url": "https://vlada.gov.cz/cz/media-centrum/tiskove-konference/tiskova-konference-po-jednani-vlady-a-jejim-prvnim-roce-vladnuti--14--prosince-2026-230628/"
+        },
+        {
+          "title": "Výsledky jednání vlády 21. 12. 2026",
+          "url": "https://vlada.gov.cz/cz/media-centrum/aktualne/vysledky-jednani-vlady-21--prosince-2026-230784/"
+        },
+        {
+          "title": "e-Sbírka – novela č. 215/2026 Sb.",
+          "url": "https://e-sbirka.gov.cz/sb/2026/215/2027-01-01"
+        },
+        {
+          "title": "MMR – nejčastější dotazy",
+          "url": "https://stavebnizakon.gov.cz/transformace-stavebni-spravy/nejcastejsi-dotazy/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-23-neopravnena-cinnost-pro-cizi-moc",
       "date": "2026-12-21",
       "label": "§ 318a trestního zákoníku",
