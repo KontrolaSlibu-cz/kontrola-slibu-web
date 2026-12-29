@@ -13,21 +13,41 @@
       "editorial_status": "Stav k 28. 12. 2026 – rozhodnutí ve věci samé dosud nedoloženo",
       "archive_sections": [
         {
-          "heading": "Výhrady senátorů",
+          "heading": "Hlavní výhrady senátorů",
           "paragraphs": [
             "Novelu předložili poslanci koalice ANO, SPD a Motoristů. Senát ji zamítl, Sněmovna jeho stanovisko 9. září 2026 přehlasovala.",
-            "Senátoři požadují zrušení celé novely kvůli způsobu přijetí, případně vybraných ustanovení v 18 okruzích. Namítají nedostatky legislativního procesu, oslabení postavení obcí a závaznosti územních plánů, omezení ochrany vlastníků sousedních nemovitostí, rozšíření možností vyvlastnění, omezení soudního přezkumu a možné zvýhodnění velkých investorů.",
-            "Výhrady se týkají také fikce souhlasu (nečinnost ve stanovené lhůtě se za zákonných podmínek považuje za souhlas) a fikce povolení (za zákonem stanovených podmínek může povolení vzniknout uplynutím lhůty). Jde o námitky navrhovatelů, nikoli závěry soudu."
+            "Senátoři požadují zrušení celé novely kvůli způsobu přijetí, případně vybraných ustanovení v 18 okruzích."
+          ],
+          "bullets": [
+            "Nedostatky legislativního procesu a nedostatečné posouzení dopadů reformy.",
+            "Oslabení postavení obcí a závaznosti územních plánů.",
+            "Omezení procesní ochrany vlastníků sousedních nemovitostí.",
+            "Rozšíření možností vyvlastňování.",
+            "Omezení soudního přezkumu.",
+            "Rozšíření fikce souhlasu (nečinnost ve stanovené lhůtě se za zákonných podmínek považuje za souhlas) a zavedení fikce povolení staveb (za zákonem stanovených podmínek může povolení vzniknout uplynutím lhůty).",
+            "Možné zvýhodnění velkých investorů a developerů."
+          ],
+          "after_paragraphs": [
+            "Jedná se o námitky navrhovatelů, nikoliv o potvrzené porušení ústavního pořádku."
           ],
           "highlights": []
         },
         {
           "heading": "Stanovisko prezidenta Petra Pavla",
           "paragraphs": [
-            "Prezident novelu podepsal 17. září 2026 přesto, že měl výhrady k jejímu obsahu i způsobu přijetí. Pražský hrad upozornil zejména na rozšíření fikce souhlasu, zjednodušení podmínek dodatečného povolování černých staveb a možné oslabení ochrany veřejných zájmů."
+            "Prezident Petr Pavel novelu podepsal 17. září 2026, přestože měl výhrady k jejímu obsahu i způsobu přijetí.",
+            "Pražský hrad označil za problematické zejména:"
+          ],
+          "bullets": [
+            "Rozšíření fikce souhlasu (nečinnost ve stanovené lhůtě se za zákonných podmínek považuje za souhlas).",
+            "Zjednodušení podmínek pro dodatečné povolování černých staveb.",
+            "Možné oslabení ochrany veřejných zájmů."
+          ],
+          "after_paragraphs": [
+            "Prezident tedy zákon nevetoval, ale své výhrady veřejně oznámil."
           ],
           "highlights": [
-            "přesto, že měl výhrady k jejímu obsahu i způsobu přijetí"
+            "přestože měl výhrady k jejímu obsahu i způsobu přijetí"
           ]
         },
         {
@@ -44,15 +64,51 @@
         },
         {
           "heading": "Časová osa",
-          "paragraphs": [
-            "9. 9. 2026 – Sněmovna přehlasovala Senát.",
-            "17. 9. 2026 – Prezident novelu podepsal.",
-            "18. 11. 2026 – Vyhlášení novely ve Sbírce zákonů.",
-            "1. 12. 2026 – Účinnost vybraných ustanovení a podání návrhu 49 senátorů.",
-            "14. 12. 2026 – Babišův slib povolení do 30 dnů.",
-            "21. 12. 2026 – Vláda schválila vstup do řízení před Ústavním soudem.",
-            "1. 1. 2027 – Obecná účinnost novely; další vybraná ustanovení od 1. 1. 2028."
-          ],
+          "paragraphs": [],
+          "table": {
+            "headers": [
+              "Datum",
+              "Událost"
+            ],
+            "rows": [
+              [
+                "9. 9. 2026",
+                "Poslanecká sněmovna přehlasovala zamítavé stanovisko Senátu."
+              ],
+              [
+                "17. 9. 2026",
+                "Prezident Petr Pavel novelu podepsal navzdory výhradám."
+              ],
+              [
+                "18. 11. 2026",
+                "Novela vyhlášena ve Sbírce zákonů pod číslem 215/2026 Sb."
+              ],
+              [
+                "1. 12. 2026",
+                "Vybraná ustanovení novely nabyla účinnosti."
+              ],
+              [
+                "1. 12. 2026",
+                "Skupina 49 senátorů podala návrh na zrušení novely."
+              ],
+              [
+                "14. 12. 2026",
+                "Andrej Babiš slíbil stavební povolení na rodinný dům do 30 dnů."
+              ],
+              [
+                "21. 12. 2026",
+                "Vláda schválila vstup do řízení před Ústavním soudem."
+              ],
+              [
+                "1. 1. 2027",
+                "Obecná účinnost novely."
+              ],
+              [
+                "1. 1. 2028",
+                "Účinnost dalších vybraných ustanovení novely."
+              ]
+            ]
+          },
           "highlights": []
         },
         {
