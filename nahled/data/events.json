@@ -2,6 +2,156 @@
   "note": "Testovací redakční seznam; tvrzení odráží obsah odkazovaného zpravodajství, nikoli vlastní nezávislé ověření dopisu.",
   "events": [
     {
+      "id": "2026-12-29-motoriste-financovani-kampane",
+      "date": "2026-12-29",
+      "label": "Financování volební kampaně Motoristů",
+      "headline": "Motoristé opakovaně porušili zákon při vykazování financování volební kampaně",
+      "summary": "Úřad pro dohled nad hospodařením politických stran a politických hnutí (ÚDHPSH) zjistil, že Motoristé sobě ve zprávě o financování kampaně před sněmovními volbami 2025 neuvedli výdaje a bezúplatná plnění za nejméně 280 839 Kč. Další dvě položky se nepodařilo vyčíslit. Úřad v průběhu kontroly opakovaně vyžadoval doplnění podkladů a získával informace od dalších subjektů. V několika případech se získané doklady rozcházely s původními vysvětleními.",
+      "source": "ÚDHPSH – kontrolní protokol č. j. UDH–03961/2026",
+      "url": "https://udh.gov.cz/wp-content/uploads/2026/12/UDH-3961_2026-protokol-o-kontrole.pdf",
+      "event_date_note": "29. 12. 2026 – zveřejnění zjištění v médiích; protokol je datován 18. 11. 2026.",
+      "editorial_status": "Stav k 31. 12. 2026 · kontrolní zjištění doložena, rozhodnutí o případné pokutě nedohledáno",
+      "archive_sections": [
+        {
+          "heading": "Základní zjištění",
+          "paragraphs": [
+            "Motoristé vykázali celkové výdaje na volební kampaň ve výši 53 581 948,68 Kč. Podle kontroly ve zprávě chyběly výdaje a bezúplatná plnění za nejméně 280 839 Kč.",
+            "Úřad popsal sedm případů nevykázaných plnění či výdajů, z nichž dva nebylo možné vyčíslit. Zjištěných 280 839 Kč proto není konečná částka. Kontrola nezjistila překročení zákonného limitu 90 milionů Kč na kampaň."
+          ],
+          "highlights": [
+            "53 581 948,68 Kč",
+            "nejméně 280 839 Kč",
+            "sedm případů",
+            "dva nebylo možné vyčíslit",
+            "nezjistila překročení zákonného limitu 90 milionů Kč"
+          ]
+        },
+        {
+          "heading": "Přehled nevykázaných výdajů",
+          "paragraphs": [],
+          "table": {
+            "headers": [
+              "Výdaj či bezúplatné plnění",
+              "Poskytovatel / plátce",
+              "Částka"
+            ],
+            "rows": [
+              [
+                "Vyhlídkové lety a doprava kandidáta vrtulníky",
+                "Heli4U s.r.o., případně kandidát",
+                "167 000 Kč"
+              ],
+              [
+                "Zvláštní vlak na Osoblažské úzkokolejce",
+                "KTS servis s.r.o.",
+                "64 600 Kč"
+              ],
+              [
+                "Poukazy na zapůjčení automobilů Lexus",
+                "C & K člen skupiny AUTO UH a.s.",
+                "27 000 Kč"
+              ],
+              [
+                "Reklama kandidáta na LCD ploše",
+                "Jiný kandidát strany",
+                "11 979 Kč"
+              ],
+              [
+                "Beseda v restauraci Ondráš",
+                "Kandidát strany",
+                "10 260 Kč"
+              ],
+              [
+                "Poskytnutí prostor Hostince U Kosteleckých v Pardubicích",
+                "Kostelecký a spol., v.o.s.",
+                "Nevyčísleno"
+              ],
+              [
+                "Zábor náměstí Svobody v Teplicích",
+                "Krajský předseda a kandidát strany",
+                "Nevyčísleno"
+              ],
+              [
+                "CELKEM",
+                "Pět vyčíslených položek",
+                "Nejméně 280 839 Kč"
+              ]
+            ]
+          },
+          "after_paragraphs": [
+            "Zdroj: kontrolní protokol ÚDHPSH, tabulka 4 na straně 26. Bezúplatná plnění zahrnují hodnotu služeb nebo věcí poskytnutých bez úhrady ze strany Motoristů; nejedná se vždy o peněžní výdaj přímo z účtu strany."
+          ],
+          "highlights": []
+        },
+        {
+          "heading": "Rozpory při objasňování výdajů",
+          "paragraphs": [
+            "Vrtulníky: společnost Heli4U původně označovala některé lety za soukromé lety svého jednatele. Úřad pomocí letových záznamů zjistil souvislost letů s volebními akcemi. U části nákladů na dopravu kandidáta nebylo jednoznačně doloženo, kdo je uhradil.",
+            "Zvláštní vlak: vlak na akci 31. 8. 2025 objednal krajský manažer kampaně Motoristů. Společnost KTS servis, která jej uhradila, původně uváděla, že šlo o soukromou firemní akci pro zaměstnance. Získané doklady však prokázaly jeho využití pro volební kampaň; Motoristé pochybení uznali.",
+            "Poukazy Lexus: na akci v Teplicích 1. 10. 2025 byly losovány tři poukazy na šestidenní zapůjčení automobilů. Motoristé původně popírali jejich existenci; organizátorská agentura poskytla kopie poukazů a dodavatel vozů jejich poskytnutí potvrdil. Přestože nebyly využity, podle úřadu měly hodnotu jako součást propagace."
+          ],
+          "highlights": [
+            "původně popírali jejich existenci",
+            "Získané doklady však prokázaly jeho využití pro volební kampaň"
+          ]
+        },
+        {
+          "heading": "Průběh kontroly",
+          "paragraphs": [
+            "Kontrola začala 12. 5. 2026. Úřad ji 7. 8. 2026 rozšířil na hospodaření strany v roce 2025. Poslední kontrolní úkon byl dokončen 10. 11. 2026 a protokol byl vyhotoven 18. 11. 2026.",
+            "Úřad musel stranu třikrát vyzvat k doplnění podkladů a jednou výzvu opakovat. Protože řadu skutečností nebylo možné objasnit prostřednictvím Motoristů, vyžádal si součinnost od dalších 11 subjektů, některých opakovaně."
+          ],
+          "highlights": [
+            "třikrát vyzvat k doplnění podkladů a jednou výzvu opakovat",
+            "dalších 11 subjektů"
+          ]
+        },
+        {
+          "heading": "Reakce Motoristů",
+          "paragraphs": [
+            "Mluvčí Lukáš Koutník uvedl, že strana se závěry kontroly souhlasí. Poukázal na nízký podíl nevykázaných položek na celkových výdajích a na to, že nebyl překročen zákonný limit.",
+            "Předseda Motoristů Petr Macinka reagoval podle serveru Domácí politika na sociálních sítích slovy: „Chybně jsme vykázali strašlivých 0,52 % z celkových nákladů volební kampaně. Hrozní jsme.“"
+          ],
+          "highlights": [
+            "„Chybně jsme vykázali strašlivých 0,52 % z celkových nákladů volební kampaně. Hrozní jsme.“"
+          ]
+        },
+        {
+          "heading": "Porušení zákona a aktuální stav",
+          "paragraphs": [
+            "Kontrolní úřad konstatoval porušení § 16d odst. 3 písm. a) zákona č. 247/1995 Sb., ve znění účinném do 31. 12. 2025, a v několika případech také § 16b odst. 4 téhož zákona. K 31. 12. 2026 nebylo dohledáno veřejné rozhodnutí o případné pokutě.",
+            "Transparentnost financování politických stran není pouze otázkou procentuálního podílu nevykázaných výdajů. Úplná evidence má veřejnosti umožnit zjistit, kdo a v jakém rozsahu financuje politické strany a jejich volební kampaně."
+          ],
+          "highlights": [
+            "porušení § 16d odst. 3 písm. a)",
+            "nebylo dohledáno veřejné rozhodnutí o případné pokutě"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "ÚDHPSH – originální kontrolní protokol UDH–03961/2026 (41 stran)",
+          "url": "https://udh.gov.cz/wp-content/uploads/2026/12/UDH-3961_2026-protokol-o-kontrole.pdf"
+        },
+        {
+          "title": "Seznam Zprávy – závěry kontroly, 29. 12. 2026",
+          "url": "https://www.seznamzpravy.cz/clanek/domaci-dohledovy-urad-motoriste-ve-zprave-o-kampani-neuvedli-vsechny-vydaje-323920"
+        },
+        {
+          "title": "Metro / ČTK – vyjádření Motoristů, 29. 12. 2026",
+          "url": "https://www.metro.cz/kraje/jihomoravsky-kraj/dohledovy-urad-nasel-v-kampani-motoristu-pochybeni-za-nejmene-280-839-korun-pokuta-zatim-nepadla.A261229_154533_metro-brno-zpravy_air"
+        },
+        {
+          "title": "Domácí politika – reakce Petra Macinky",
+          "url": "https://domacipolitika.cz/zpravy/motoriste-z-kampane-nevykazali-nejmene-280-839-korun/"
+        },
+        {
+          "title": "e-Sbírka – volební zákon č. 247/1995 Sb. (znění pro volby 2025)",
+          "url": "https://e-sbirka.gov.cz/sb/1995/247/2025-01-01"
+        }
+      ]
+    },
+    {
       "id": "2026-12-01-stavebni-zakon-ustavni-soud",
       "date": "2026-12-01",
       "event_updated_at": "2026-12-21",
